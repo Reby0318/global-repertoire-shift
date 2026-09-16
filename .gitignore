@@ -1,0 +1,13 @@
+# Cached source pages - re-fetchable in one command:
+#   python3 scripts/01_fetch_charts.py
+data/raw/*
+!data/raw/.gitkeep
+
+*.twbx
+*.hyper
+~$*
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

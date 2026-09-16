@@ -1,0 +1,10 @@
+SPOTIFY COUNTRY CHARTS - CLEANING LOG
+==============================================
+Chart pages parsed        : 76
+Table rows seen           : 14,049
+Dropped - no track ID     : 0
+Pages unparsed            : 0
+Rows written              : 14,049
+Countries                 : 75
+Distinct tracks           : 7,328
+Distinct artists          : 3,470

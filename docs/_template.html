@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Global Charts — Where Local Music Wins, and Where It Doesn't</title>
+<meta name="description" content="A single day's Spotify charts across 72 countries: 81% of charting tracks appear in only one country, and no market is majority-supplied by globally shared repertoire.">
+<style>
+
+:root{
+  color-scheme: light;
+  --surface-0:#f7f6f3; --surface-1:#fcfcfb; --surface-2:#efeee9;
+  --border:#dedcd4; --border-strong:#c6c3b8;
+  --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#78766f;
+  --series-1:#2a78d6; --series-2:#eb6834; --series-3:#1baf7a;
+  --series-4:#eda100; --series-7:#4a3aa7;
+  --accent:#2a78d6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --surface-0:#141413; --surface-1:#1a1a19; --surface-2:#232322;
+    --border:#33332f; --border-strong:#4a4a45;
+    --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#96958b;
+    --series-1:#3987e5; --series-2:#d95926; --series-3:#199e70;
+    --series-4:#c98500; --series-7:#9085e9;
+    --accent:#3987e5;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --surface-0:#141413; --surface-1:#1a1a19; --surface-2:#232322;
+  --border:#33332f; --border-strong:#4a4a45;
+  --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#96958b;
+  --series-1:#3987e5; --series-2:#d95926; --series-3:#199e70;
+  --series-4:#c98500; --series-7:#9085e9;
+  --accent:#3987e5;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--surface-0); color:var(--text-primary);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 24px}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+
+/* ---------- header ---------- */
+header{border-bottom:1px solid var(--border); background:var(--surface-1)}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:16px;
+     padding:14px 0; font-size:14px}
+.nav .brand{font-weight:650; letter-spacing:-.01em}
+.nav nav{display:flex; gap:20px; flex-wrap:wrap}
+.nav nav a{color:var(--text-secondary)}
+
+.hero{padding:72px 0 56px; border-bottom:1px solid var(--border); background:var(--surface-1)}
+.eyebrow{font-size:13px; text-transform:uppercase; letter-spacing:.09em;
+         color:var(--text-muted); font-weight:600; margin-bottom:18px}
+h1{font-size:clamp(34px,5.4vw,54px); line-height:1.08; letter-spacing:-.028em;
+   margin:0 0 20px; font-weight:680}
+.sub{font-size:20px; line-height:1.55; color:var(--text-secondary); max-width:660px; margin:0 0 32px}
+.meta{display:flex; gap:28px; flex-wrap:wrap; font-size:14px; color:var(--text-muted);
+      padding-top:24px; border-top:1px solid var(--border)}
+.meta b{color:var(--text-primary); font-weight:600; display:block; font-size:15px}
+.cta{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:30px}
+.btn{display:inline-block; padding:11px 20px; border-radius:8px; font-size:15px;
+     font-weight:550; border:1px solid var(--border-strong); color:var(--text-primary)}
+.btn:hover{border-color:var(--accent); border-bottom-color:var(--accent)}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+.btn.primary:hover{opacity:.9}
+.btn.pending{color:var(--text-muted); border-style:dashed; cursor:default}
+.btn.pending:hover{border-color:var(--border-strong)}
+
+/* ---------- sections ---------- */
+section{padding:64px 0; border-bottom:1px solid var(--border)}
+h2{font-size:clamp(26px,3.4vw,34px); letter-spacing:-.022em; line-height:1.2;
+   margin:0 0 8px; font-weight:660}
+h3{font-size:20px; letter-spacing:-.012em; margin:40px 0 6px; font-weight:620}
+.lede{color:var(--text-secondary); font-size:18px; margin:0 0 34px; max-width:680px}
+p{margin:0 0 18px; max-width:680px}
+.small{font-size:14px; color:var(--text-muted); max-width:680px}
+
+/* ---------- stats ---------- */
+.stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1px;
+       background:var(--border); border:1px solid var(--border); border-radius:10px;
+       overflow:hidden; margin:32px 0}
+.stat{background:var(--surface-1); padding:22px}
+.stat .n{font-size:32px; font-weight:660; letter-spacing:-.03em; line-height:1.1;
+         font-variant-numeric:tabular-nums}
+.stat .l{font-size:13.5px; color:var(--text-secondary); margin-top:8px; line-height:1.45}
+.stat .was{font-size:12.5px; color:var(--text-muted); margin-top:6px}
+
+/* ---------- figures ---------- */
+figure{margin:34px 0; background:var(--surface-1); border:1px solid var(--border);
+       border-radius:10px; padding:22px 20px 16px}
+figure h4{margin:0 0 4px; font-size:16.5px; font-weight:620; letter-spacing:-.01em}
+figure .fsub{margin:0 0 16px; font-size:14px; color:var(--text-secondary)}
+figcaption{margin-top:12px; font-size:13px; color:var(--text-muted); line-height:1.5}
+.chart{width:100%; height:auto; display:block; overflow:visible}
+.grid{stroke:var(--border); stroke-width:1}
+.axis-y{fill:var(--text-muted); font-size:11.5px; text-anchor:end; font-variant-numeric:tabular-nums}
+.axis-x{fill:var(--text-muted); font-size:11.5px; text-anchor:middle; font-variant-numeric:tabular-nums}
+.callout{fill:var(--text-primary); font-size:13px; font-weight:620}
+.value{fill:var(--text-primary); font-size:13.5px; font-weight:600; font-variant-numeric:tabular-nums}
+.bar-label{fill:#fff; font-size:12px; font-weight:620; text-anchor:middle}
+.bar-title{fill:var(--text-secondary); font-size:13px; font-weight:600}
+.dot{opacity:0; transition:opacity .12s}
+.pt:hover .dot{opacity:1}
+.pt{cursor:crosshair}
+.keys{display:flex; gap:18px; flex-wrap:wrap; margin:14px 0 2px; font-size:13px;
+      color:var(--text-secondary)}
+.key{display:flex; align-items:center; gap:7px}
+.key i{width:11px; height:11px; border-radius:3px; display:inline-block}
+
+/* ---------- tables ---------- */
+.tw{overflow-x:auto; margin:26px 0; border:1px solid var(--border); border-radius:10px}
+table{border-collapse:collapse; width:100%; font-size:14.5px; background:var(--surface-1)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--border);
+      white-space:nowrap}
+th{background:var(--surface-2); font-weight:620; font-size:13px;
+   text-transform:uppercase; letter-spacing:.045em; color:var(--text-secondary)}
+tbody tr:last-child td{border-bottom:none}
+td.num{text-align:right; font-variant-numeric:tabular-nums}
+
+/* ---------- callout box ---------- */
+.box{background:var(--surface-1); border:1px solid var(--border);
+     border-left:3px solid var(--accent); border-radius:8px; padding:20px 22px; margin:30px 0}
+.box p{margin:0; max-width:none}
+.box p+p{margin-top:12px}
+
+ul{max-width:680px; padding-left:22px}
+li{margin-bottom:10px}
+li::marker{color:var(--text-muted)}
+
+footer{padding:48px 0 64px; font-size:14px; color:var(--text-muted)}
+footer a{color:var(--text-secondary)}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:48px 0}
+  .meta{gap:18px}
+}
+
+.value .dim{fill:var(--text-muted); font-weight:400}
+.keys{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <span class="brand">No Global Charts</span>
+    <nav>
+      <a href="#finding">The finding</a>
+      <a href="#markets">Markets</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Global Repertoire Shift · Music Industry Business Intelligence</div>
+    <h1>There is no global music market. There are blocs.</h1>
+    <p class="sub">A single day's Spotify charts across {{n_countries}} countries shows that
+      the worldwide hit is close to a myth — and that "global release strategy" is really
+      five or six separate regional strategies wearing one name.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Read the analysis</a>
+      <a class="btn" href="https://github.com/Reby0318/global-repertoire-shift">Code &amp; data</a>
+      <a class="btn" href="https://reby0318.github.io/music-market-intelligence/">Companion study</a>
+    </div>
+    <div class="meta">
+      <div><b>{{n_countries}}</b> country charts</div>
+      <div><b>{{n_tracks}}</b> distinct tracks</div>
+      <div><b>{{pct_one_country}}%</b> chart in one country only</div>
+      <div><b>{{n_twenty}}</b> tracks reach 20+ countries</div>
+    </div>
+  </div>
+</div>
+
+<section id="finding">
+  <div class="wrap">
+    <h2>The finding</h2>
+    <p class="lede">Music is treated as a borderless business. The charts say otherwise.</p>
+
+    <p>Taking every track on the Spotify daily chart in {{n_countries}} countries and matching
+      them by Spotify track ID — so a song is recognised as the same song whatever the language
+      or script — <strong>{{pct_one_country}}% of charting tracks appear in exactly one
+      country</strong>. Only {{n_twenty}} tracks out of {{n_tracks}}, or {{pct_twenty}}%, chart
+      in twenty or more.</p>
+
+    <figure>
+      <h4>How far tracks actually travel</h4>
+      <p class="fsub">Number of countries a charting track appears in</p>
+      {{chart_breadth}}
+      <figcaption>The worldwide hit is a rounding error. Hover any bar for exact counts.</figcaption>
+    </figure>
+
+    <div class="box">
+      <p><strong>Not one of the {{n_countries}} markets is majority-supplied by globally shared
+        repertoire.</strong></p>
+      <p>The highest share anywhere is {{max_global_share}}% ({{max_global_country}}). Markets are
+        instead <strong>self-supplying</strong> ({{n_self}} of them), drawing mostly on music that
+        charts nowhere else, or <strong>bloc-supplied</strong> ({{n_bloc}}), sharing repertoire
+        with a handful of neighbours that usually speak the same language. {{n_mixed}} sit
+        between the two.</p>
+    </div>
+
+    <figure>
+      <h4>Where each market's music comes from</h4>
+      <p class="fsub">Share of charting tracks by how widely they travel</p>
+      <div class="keys">
+        <span class="key"><i style="background:var(--series-1)"></i>Local only (1 country)</span>
+        <span class="key"><i style="background:var(--series-2)"></i>Shared with a bloc (2–19)</span>
+        <span class="key"><i style="background:var(--series-3)"></i>Globally shared (20+)</span>
+      </div>
+      {{chart_mix}}
+      <figcaption>Turkey, Japan and Nigeria supply themselves. El Salvador barely charts anything
+        unique — but its repertoire is not global either; it is Spanish-language repertoire shared
+        across Latin America. The UK and Australia look "international" largely because the
+        Anglophone bloc is the one exporting.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="markets">
+  <div class="wrap">
+    <h2>The most self-supplying markets</h2>
+    <p class="lede">These are the markets where a global release plan does least work —
+      and where local A&amp;R and local licensing matter most.</p>
+
+    <figure>
+      <h4>Share of the chart that charts nowhere else</h4>
+      <p class="fsub">Top 14 markets</p>
+      {{chart_most_local}}
+      <figcaption>Turkey and Greece are almost entirely closed systems. Nigeria, Vietnam,
+        Morocco and Japan are not far behind.</figcaption>
+    </figure>
+
+    <figure>
+      <h4>The most import-dependent markets</h4>
+      <p class="fsub">Lowest share of uniquely local repertoire</p>
+      {{chart_least_local}}
+      <figcaption>Read with care. Australia and the UK import from the Anglophone bloc;
+        El Salvador and Honduras import from the Spanish-language bloc. Low local share means
+        a market is <em>bloc-integrated</em>, not that it listens to everything.</figcaption>
+    </figure>
+
+    <h3>By region</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Region</th><th>Markets</th><th>Local only</th><th>Bloc-shared</th><th>Catalog</th></tr></thead>
+      <tbody>{{region_rows}}</tbody>
+    </table></div>
+    <p class="small">Regions follow the groupings IFPI uses in its Global Music Report, so these
+      can be read against published industry growth figures — Latin America grew 17.1% in 2025,
+      the Middle East and North Africa 15.2%, Sub-Saharan Africa 15.2%.</p>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="wrap">
+    <h2>Catalog is global, new music is local</h2>
+    <p class="lede">The tracks that do travel are mostly old.</p>
+
+    <p>Across all {{n_countries}} markets, <strong>44% of chart slots are held by tracks that have
+      been charting for more than a year</strong>, and only 2.2% by tracks less than a week old.
+      The tracks with the widest reach are largely catalog — the eight most widely charting songs
+      in this snapshot are below.</p>
+
+    <div class="tw"><table>
+      <thead><tr><th>Track</th><th>Artist</th><th>Countries</th><th>Days on chart</th></tr></thead>
+      <tbody>{{top_global_rows}}</tbody>
+    </table></div>
+
+    <figure>
+      <h4>Markets most dominated by catalog</h4>
+      <p class="fsub">Share of chart slots held by tracks charting over a year</p>
+      {{chart_catalog}}
+      <figcaption>Japan replays proven music more than any other market measured.</figcaption>
+    </figure>
+
+    <div class="box">
+      <p><strong>This corroborates the companion study, using entirely different data.</strong></p>
+      <p><a href="https://reby0318.github.io/music-market-intelligence/">Signal vs. Noise</a> found
+        catalog crowding new music off the US Billboard chart, and flagged its single biggest
+        limitation as being a US-only view. The same pattern appears here across
+        {{n_countries}} countries on a different platform, with a different measure. It is not
+        a US phenomenon.</p>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <h2>Method, and what it cannot tell you</h2>
+
+    <p><strong>Data.</strong> The current Spotify daily chart for {{n_countries}} countries plus
+      the worldwide chart, collected from the public mirror at kworb.net, which publishes
+      Spotify's country charts as plain HTML, requires no account, and whose robots.txt permits
+      crawling. 14,049 chart rows, {{n_tracks}} distinct tracks, parsed with a four-step Python
+      pipeline using only the standard library.</p>
+
+    <p><strong>Why track IDs.</strong> Deciding whether a song charting in Taiwan is the same song
+      charting in Brazil cannot be done on title text — scripts, translations, remix suffixes and
+      punctuation all break it. Every chart row carries a Spotify track ID, so matching is exact.</p>
+
+    <p><strong>Why not artist nationality.</strong> There is no free, reliable dataset of where an
+      artist is from, and guessing from language would misclassify the many artists who record
+      across languages. Instead this measures repertoire the way the charts reveal it:
+      <strong>how many countries a track charts in</strong>. It needs no metadata and behaves
+      identically in every script.</p>
+
+    <h3>Limitations</h3>
+    <ul>
+      <li><strong>This is one day.</strong> A snapshot, not a trend. It shows the structure of
+        the market, not its direction of travel. Repeated collection over months would turn it
+        into a time series — that is the obvious next step.</li>
+      <li><strong>Spotify is not the world.</strong> It is weak or absent in China, Russia is
+        served differently, and in several African and Asian markets YouTube carries far more
+        listening. Those markets are under-represented here.</li>
+      <li><strong>"Local" means charts nowhere else</strong> — a behavioural definition, not a
+        nationality one. A British artist charting only in Japan counts as Japanese local
+        repertoire by this measure.</li>
+      <li><strong>Chart depth varies.</strong> Most countries publish about 195 rows; Cyprus,
+        Luxembourg and Malta publish partial charts and were excluded below a 100-row floor.</li>
+      <li><strong>Days on chart is a proxy for age</strong>, not a release date. A re-entering
+        catalog track may show fewer days than its true age.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Rebecca Wu</strong> — classically trained musician · Master of Music ·
+      MBA candidate in Information Technology and Business Analytics.</p>
+    <p>
+      <a href="https://github.com/Reby0318/global-repertoire-shift">Repository</a> ·
+      <a href="https://reby0318.github.io">Portfolio</a> ·
+      <a href="https://reby0318.github.io/music-market-intelligence/">Signal vs. Noise</a> ·
+      <a href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a>
+    </p>
+    <p class="small">Chart data via kworb.net, which mirrors Spotify's public country charts,
+      used for non-commercial research. Spotify is a trademark of Spotify AB, which is not
+      affiliated with this project. Industry figures from IFPI's <em>Global Music Report 2026</em>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

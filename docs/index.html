@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Global Charts — Where Local Music Wins, and Where It Doesn't</title>
+<meta name="description" content="A single day's Spotify charts across 72 countries: 81% of charting tracks appear in only one country, and no market is majority-supplied by globally shared repertoire.">
+<style>
+
+:root{
+  color-scheme: light;
+  --surface-0:#f7f6f3; --surface-1:#fcfcfb; --surface-2:#efeee9;
+  --border:#dedcd4; --border-strong:#c6c3b8;
+  --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#78766f;
+  --series-1:#2a78d6; --series-2:#eb6834; --series-3:#1baf7a;
+  --series-4:#eda100; --series-7:#4a3aa7;
+  --accent:#2a78d6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --surface-0:#141413; --surface-1:#1a1a19; --surface-2:#232322;
+    --border:#33332f; --border-strong:#4a4a45;
+    --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#96958b;
+    --series-1:#3987e5; --series-2:#d95926; --series-3:#199e70;
+    --series-4:#c98500; --series-7:#9085e9;
+    --accent:#3987e5;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --surface-0:#141413; --surface-1:#1a1a19; --surface-2:#232322;
+  --border:#33332f; --border-strong:#4a4a45;
+  --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#96958b;
+  --series-1:#3987e5; --series-2:#d95926; --series-3:#199e70;
+  --series-4:#c98500; --series-7:#9085e9;
+  --accent:#3987e5;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--surface-0); color:var(--text-primary);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 24px}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+
+/* ---------- header ---------- */
+header{border-bottom:1px solid var(--border); background:var(--surface-1)}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:16px;
+     padding:14px 0; font-size:14px}
+.nav .brand{font-weight:650; letter-spacing:-.01em}
+.nav nav{display:flex; gap:20px; flex-wrap:wrap}
+.nav nav a{color:var(--text-secondary)}
+
+.hero{padding:72px 0 56px; border-bottom:1px solid var(--border); background:var(--surface-1)}
+.eyebrow{font-size:13px; text-transform:uppercase; letter-spacing:.09em;
+         color:var(--text-muted); font-weight:600; margin-bottom:18px}
+h1{font-size:clamp(34px,5.4vw,54px); line-height:1.08; letter-spacing:-.028em;
+   margin:0 0 20px; font-weight:680}
+.sub{font-size:20px; line-height:1.55; color:var(--text-secondary); max-width:660px; margin:0 0 32px}
+.meta{display:flex; gap:28px; flex-wrap:wrap; font-size:14px; color:var(--text-muted);
+      padding-top:24px; border-top:1px solid var(--border)}
+.meta b{color:var(--text-primary); font-weight:600; display:block; font-size:15px}
+.cta{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:30px}
+.btn{display:inline-block; padding:11px 20px; border-radius:8px; font-size:15px;
+     font-weight:550; border:1px solid var(--border-strong); color:var(--text-primary)}
+.btn:hover{border-color:var(--accent); border-bottom-color:var(--accent)}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+.btn.primary:hover{opacity:.9}
+.btn.pending{color:var(--text-muted); border-style:dashed; cursor:default}
+.btn.pending:hover{border-color:var(--border-strong)}
+
+/* ---------- sections ---------- */
+section{padding:64px 0; border-bottom:1px solid var(--border)}
+h2{font-size:clamp(26px,3.4vw,34px); letter-spacing:-.022em; line-height:1.2;
+   margin:0 0 8px; font-weight:660}
+h3{font-size:20px; letter-spacing:-.012em; margin:40px 0 6px; font-weight:620}
+.lede{color:var(--text-secondary); font-size:18px; margin:0 0 34px; max-width:680px}
+p{margin:0 0 18px; max-width:680px}
+.small{font-size:14px; color:var(--text-muted); max-width:680px}
+
+/* ---------- stats ---------- */
+.stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1px;
+       background:var(--border); border:1px solid var(--border); border-radius:10px;
+       overflow:hidden; margin:32px 0}
+.stat{background:var(--surface-1); padding:22px}
+.stat .n{font-size:32px; font-weight:660; letter-spacing:-.03em; line-height:1.1;
+         font-variant-numeric:tabular-nums}
+.stat .l{font-size:13.5px; color:var(--text-secondary); margin-top:8px; line-height:1.45}
+.stat .was{font-size:12.5px; color:var(--text-muted); margin-top:6px}
+
+/* ---------- figures ---------- */
+figure{margin:34px 0; background:var(--surface-1); border:1px solid var(--border);
+       border-radius:10px; padding:22px 20px 16px}
+figure h4{margin:0 0 4px; font-size:16.5px; font-weight:620; letter-spacing:-.01em}
+figure .fsub{margin:0 0 16px; font-size:14px; color:var(--text-secondary)}
+figcaption{margin-top:12px; font-size:13px; color:var(--text-muted); line-height:1.5}
+.chart{width:100%; height:auto; display:block; overflow:visible}
+.grid{stroke:var(--border); stroke-width:1}
+.axis-y{fill:var(--text-muted); font-size:11.5px; text-anchor:end; font-variant-numeric:tabular-nums}
+.axis-x{fill:var(--text-muted); font-size:11.5px; text-anchor:middle; font-variant-numeric:tabular-nums}
+.callout{fill:var(--text-primary); font-size:13px; font-weight:620}
+.value{fill:var(--text-primary); font-size:13.5px; font-weight:600; font-variant-numeric:tabular-nums}
+.bar-label{fill:#fff; font-size:12px; font-weight:620; text-anchor:middle}
+.bar-title{fill:var(--text-secondary); font-size:13px; font-weight:600}
+.dot{opacity:0; transition:opacity .12s}
+.pt:hover .dot{opacity:1}
+.pt{cursor:crosshair}
+.keys{display:flex; gap:18px; flex-wrap:wrap; margin:14px 0 2px; font-size:13px;
+      color:var(--text-secondary)}
+.key{display:flex; align-items:center; gap:7px}
+.key i{width:11px; height:11px; border-radius:3px; display:inline-block}
+
+/* ---------- tables ---------- */
+.tw{overflow-x:auto; margin:26px 0; border:1px solid var(--border); border-radius:10px}
+table{border-collapse:collapse; width:100%; font-size:14.5px; background:var(--surface-1)}
+th,td{padding:11px 14px; text-align:left; border-bottom:1px solid var(--border);
+      white-space:nowrap}
+th{background:var(--surface-2); font-weight:620; font-size:13px;
+   text-transform:uppercase; letter-spacing:.045em; color:var(--text-secondary)}
+tbody tr:last-child td{border-bottom:none}
+td.num{text-align:right; font-variant-numeric:tabular-nums}
+
+/* ---------- callout box ---------- */
+.box{background:var(--surface-1); border:1px solid var(--border);
+     border-left:3px solid var(--accent); border-radius:8px; padding:20px 22px; margin:30px 0}
+.box p{margin:0; max-width:none}
+.box p+p{margin-top:12px}
+
+ul{max-width:680px; padding-left:22px}
+li{margin-bottom:10px}
+li::marker{color:var(--text-muted)}
+
+footer{padding:48px 0 64px; font-size:14px; color:var(--text-muted)}
+footer a{color:var(--text-secondary)}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:48px 0}
+  .meta{gap:18px}
+}
+
+.value .dim{fill:var(--text-muted); font-weight:400}
+.keys{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <span class="brand">No Global Charts</span>
+    <nav>
+      <a href="#finding">The finding</a>
+      <a href="#markets">Markets</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Global Repertoire Shift · Music Industry Business Intelligence</div>
+    <h1>There is no global music market. There are blocs.</h1>
+    <p class="sub">A single day's Spotify charts across 72 countries shows that
+      the worldwide hit is close to a myth — and that "global release strategy" is really
+      five or six separate regional strategies wearing one name.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Read the analysis</a>
+      <a class="btn" href="https://github.com/Reby0318/global-repertoire-shift">Code &amp; data</a>
+      <a class="btn" href="https://reby0318.github.io/music-market-intelligence/">Companion study</a>
+    </div>
+    <div class="meta">
+      <div><b>72</b> country charts</div>
+      <div><b>7,279</b> distinct tracks</div>
+      <div><b>81.4%</b> chart in one country only</div>
+      <div><b>57</b> tracks reach 20+ countries</div>
+    </div>
+  </div>
+</div>
+
+<section id="finding">
+  <div class="wrap">
+    <h2>The finding</h2>
+    <p class="lede">Music is treated as a borderless business. The charts say otherwise.</p>
+
+    <p>Taking every track on the Spotify daily chart in 72 countries and matching
+      them by Spotify track ID — so a song is recognised as the same song whatever the language
+      or script — <strong>81.4% of charting tracks appear in exactly one
+      country</strong>. Only 57 tracks out of 7,279, or 0.78%, chart
+      in twenty or more.</p>
+
+    <figure>
+      <h4>How far tracks actually travel</h4>
+      <p class="fsub">Number of countries a charting track appears in</p>
+      <svg viewBox="0 0 720 184" class="chart" role="img" aria-label="Track reach distribution">
+<text x="138" y="21.5" class="axis-y">1 country only</text>
+<rect x="150" y="0" width="450.0" height="34" rx="4" fill="var(--series-1)"><title>1 country only: 5,925 tracks (81.4%)</title></rect>
+<text x="610.0" y="21.5" class="value">5,925 <tspan class="dim">(81%)</tspan></text>
+<text x="138" y="67.5" class="axis-y">2–5 countries</text>
+<rect x="150" y="46" width="73.1" height="34" rx="4" fill="var(--series-2)"><title>2–5 countries: 963 tracks (13.2%)</title></rect>
+<text x="233.1" y="67.5" class="value">963 <tspan class="dim">(13%)</tspan></text>
+<text x="138" y="113.5" class="axis-y">6–19 countries</text>
+<rect x="150" y="92" width="25.4" height="34" rx="4" fill="var(--series-3)"><title>6–19 countries: 334 tracks (4.6%)</title></rect>
+<text x="185.4" y="113.5" class="value">334 <tspan class="dim">(5%)</tspan></text>
+<text x="138" y="159.5" class="axis-y">20+ countries</text>
+<rect x="150" y="138" width="4.3" height="34" rx="4" fill="var(--series-4)"><title>20+ countries: 57 tracks (0.8%)</title></rect>
+<text x="164.3" y="159.5" class="value">57 <tspan class="dim">(1%)</tspan></text>
+</svg>
+      <figcaption>The worldwide hit is a rounding error. Hover any bar for exact counts.</figcaption>
+    </figure>
+
+    <div class="box">
+      <p><strong>Not one of the 72 markets is majority-supplied by globally shared
+        repertoire.</strong></p>
+      <p>The highest share anywhere is 28.0% (Switzerland). Markets are
+        instead <strong>self-supplying</strong> (28 of them), drawing mostly on music that
+        charts nowhere else, or <strong>bloc-supplied</strong> (32), sharing repertoire
+        with a handful of neighbours that usually speak the same language. 12 sit
+        between the two.</p>
+    </div>
+
+    <figure>
+      <h4>Where each market's music comes from</h4>
+      <p class="fsub">Share of charting tracks by how widely they travel</p>
+      <div class="keys">
+        <span class="key"><i style="background:var(--series-1)"></i>Local only (1 country)</span>
+        <span class="key"><i style="background:var(--series-2)"></i>Shared with a bloc (2–19)</span>
+        <span class="key"><i style="background:var(--series-3)"></i>Globally shared (20+)</span>
+      </div>
+      <svg viewBox="0 0 720 510" class="chart" role="img" aria-label="Repertoire mix by market">
+<text x="138" y="17.5" class="axis-y">Turkey</text>
+<rect x="150.0" y="0" width="545.1" height="26" rx="3" fill="var(--series-1)"><title>Turkey — Local only: 98.4%</title></rect>
+<text x="422.6" y="17.5" class="bar-label">98%</text>
+<rect x="697.1" y="0" width="4.1" height="26" rx="3" fill="var(--series-2)"><title>Turkey — Shared with a bloc: 1.1%</title></rect>
+<rect x="703.2" y="0" width="0.8" height="26" rx="3" fill="var(--series-3)"><title>Turkey — Globally shared: 0.5%</title></rect>
+<text x="138" y="53.5" class="axis-y">Nigeria</text>
+<rect x="150.0" y="36" width="528.4" height="26" rx="3" fill="var(--series-1)"><title>Nigeria — Local only: 95.4%</title></rect>
+<text x="414.2" y="53.5" class="bar-label">95%</text>
+<rect x="680.4" y="36" width="18.0" height="26" rx="3" fill="var(--series-2)"><title>Nigeria — Shared with a bloc: 3.6%</title></rect>
+<rect x="700.4" y="36" width="3.6" height="26" rx="3" fill="var(--series-3)"><title>Nigeria — Globally shared: 1%</title></rect>
+<text x="138" y="89.5" class="axis-y">Russia</text>
+<rect x="150.0" y="72" width="514.0" height="26" rx="3" fill="var(--series-1)"><title>Russia — Local only: 92.8%</title></rect>
+<text x="407.0" y="89.5" class="bar-label">93%</text>
+<rect x="666.0" y="72" width="35.3" height="26" rx="3" fill="var(--series-2)"><title>Russia — Shared with a bloc: 6.7%</title></rect>
+<rect x="703.2" y="72" width="0.8" height="26" rx="3" fill="var(--series-3)"><title>Russia — Globally shared: 0.5%</title></rect>
+<text x="138" y="125.5" class="axis-y">Vietnam</text>
+<rect x="150.0" y="108" width="512.3" height="26" rx="3" fill="var(--series-1)"><title>Vietnam — Local only: 92.5%</title></rect>
+<text x="406.2" y="125.5" class="bar-label">92%</text>
+<rect x="664.3" y="108" width="23.0" height="26" rx="3" fill="var(--series-2)"><title>Vietnam — Shared with a bloc: 4.5%</title></rect>
+<rect x="689.3" y="108" width="14.7" height="26" rx="3" fill="var(--series-3)"><title>Vietnam — Globally shared: 3%</title></rect>
+<text x="138" y="161.5" class="axis-y">Japan</text>
+<rect x="150.0" y="144" width="503.4" height="26" rx="3" fill="var(--series-1)"><title>Japan — Local only: 90.9%</title></rect>
+<text x="401.7" y="161.5" class="bar-label">91%</text>
+<rect x="655.4" y="144" width="43.0" height="26" rx="3" fill="var(--series-2)"><title>Japan — Shared with a bloc: 8.1%</title></rect>
+<rect x="700.4" y="144" width="3.6" height="26" rx="3" fill="var(--series-3)"><title>Japan — Globally shared: 1%</title></rect>
+<text x="138" y="197.5" class="axis-y">Brazil</text>
+<rect x="150.0" y="180" width="398.3" height="26" rx="3" fill="var(--series-1)"><title>Brazil — Local only: 72%</title></rect>
+<text x="349.2" y="197.5" class="bar-label">72%</text>
+<rect x="550.3" y="180" width="86.4" height="26" rx="3" fill="var(--series-2)"><title>Brazil — Shared with a bloc: 15.9%</title></rect>
+<text x="593.5" y="197.5" class="bar-label">16%</text>
+<rect x="638.7" y="180" width="65.8" height="26" rx="3" fill="var(--series-3)"><title>Brazil — Globally shared: 12.2%</title></rect>
+<text x="138" y="233.5" class="axis-y">France</text>
+<rect x="150.0" y="216" width="309.4" height="26" rx="3" fill="var(--series-1)"><title>France — Local only: 56%</title></rect>
+<text x="304.7" y="233.5" class="bar-label">56%</text>
+<rect x="461.4" y="216" width="167.0" height="26" rx="3" fill="var(--series-2)"><title>France — Shared with a bloc: 30.4%</title></rect>
+<text x="544.9" y="233.5" class="bar-label">30%</text>
+<rect x="630.4" y="216" width="73.6" height="26" rx="3" fill="var(--series-3)"><title>France — Globally shared: 13.6%</title></rect>
+<text x="138" y="269.5" class="axis-y">Mexico</text>
+<rect x="150.0" y="252" width="157.6" height="26" rx="3" fill="var(--series-1)"><title>Mexico — Local only: 28.7%</title></rect>
+<text x="228.8" y="269.5" class="bar-label">29%</text>
+<rect x="309.6" y="252" width="354.4" height="26" rx="3" fill="var(--series-2)"><title>Mexico — Shared with a bloc: 64.1%</title></rect>
+<text x="486.8" y="269.5" class="bar-label">64%</text>
+<rect x="666.0" y="252" width="38.0" height="26" rx="3" fill="var(--series-3)"><title>Mexico — Globally shared: 7.2%</title></rect>
+<text x="138" y="305.5" class="axis-y">Germany</text>
+<rect x="150.0" y="288" width="84.2" height="26" rx="3" fill="var(--series-1)"><title>Germany — Local only: 15.5%</title></rect>
+<text x="192.1" y="305.5" class="bar-label">16%</text>
+<rect x="236.2" y="288" width="330.5" height="26" rx="3" fill="var(--series-2)"><title>Germany — Shared with a bloc: 59.8%</title></rect>
+<text x="401.4" y="305.5" class="bar-label">60%</text>
+<rect x="568.7" y="288" width="135.3" height="26" rx="3" fill="var(--series-3)"><title>Germany — Globally shared: 24.7%</title></rect>
+<text x="636.3" y="305.5" class="bar-label">25%</text>
+<text x="138" y="341.5" class="axis-y">United States</text>
+<rect x="150.0" y="324" width="44.1" height="26" rx="3" fill="var(--series-1)"><title>United States — Local only: 8.3%</title></rect>
+<rect x="196.1" y="324" width="374.4" height="26" rx="3" fill="var(--series-2)"><title>United States — Shared with a bloc: 67.7%</title></rect>
+<text x="383.4" y="341.5" class="bar-label">68%</text>
+<rect x="572.6" y="324" width="131.4" height="26" rx="3" fill="var(--series-3)"><title>United States — Globally shared: 24%</title></rect>
+<text x="638.3" y="341.5" class="bar-label">24%</text>
+<text x="138" y="377.5" class="axis-y">Canada</text>
+<rect x="150.0" y="360" width="18.0" height="26" rx="3" fill="var(--series-1)"><title>Canada — Local only: 3.6%</title></rect>
+<rect x="170.0" y="360" width="403.3" height="26" rx="3" fill="var(--series-2)"><title>Canada — Shared with a bloc: 72.9%</title></rect>
+<text x="371.7" y="377.5" class="bar-label">73%</text>
+<rect x="575.3" y="360" width="128.1" height="26" rx="3" fill="var(--series-3)"><title>Canada — Globally shared: 23.4%</title></rect>
+<text x="639.4" y="377.5" class="bar-label">23%</text>
+<text x="138" y="413.5" class="axis-y">United Kingdom</text>
+<rect x="150.0" y="396" width="15.2" height="26" rx="3" fill="var(--series-1)"><title>United Kingdom — Local only: 3.1%</title></rect>
+<rect x="167.2" y="396" width="395.5" height="26" rx="3" fill="var(--series-2)"><title>United Kingdom — Shared with a bloc: 71.5%</title></rect>
+<text x="365.0" y="413.5" class="bar-label">72%</text>
+<rect x="564.8" y="396" width="139.2" height="26" rx="3" fill="var(--series-3)"><title>United Kingdom — Globally shared: 25.4%</title></rect>
+<text x="634.4" y="413.5" class="bar-label">25%</text>
+<text x="138" y="449.5" class="axis-y">Australia</text>
+<rect x="150.0" y="432" width="6.3" height="26" rx="3" fill="var(--series-1)"><title>Australia — Local only: 1.5%</title></rect>
+<rect x="158.3" y="432" width="417.8" height="26" rx="3" fill="var(--series-2)"><title>Australia — Shared with a bloc: 75.5%</title></rect>
+<text x="367.2" y="449.5" class="bar-label">76%</text>
+<rect x="578.1" y="432" width="125.9" height="26" rx="3" fill="var(--series-3)"><title>Australia — Globally shared: 23%</title></rect>
+<text x="641.1" y="449.5" class="bar-label">23%</text>
+<text x="138" y="485.5" class="axis-y">El Salvador</text>
+<rect x="150.0" y="468" width="6.3" height="26" rx="3" fill="var(--series-1)"><title>El Salvador — Local only: 1.5%</title></rect>
+<rect x="158.3" y="468" width="516.7" height="26" rx="3" fill="var(--series-2)"><title>El Salvador — Shared with a bloc: 93.3%</title></rect>
+<text x="416.7" y="485.5" class="bar-label">93%</text>
+<rect x="677.1" y="468" width="26.4" height="26" rx="3" fill="var(--series-3)"><title>El Salvador — Globally shared: 5.1%</title></rect>
+</svg>
+      <figcaption>Turkey, Japan and Nigeria supply themselves. El Salvador barely charts anything
+        unique — but its repertoire is not global either; it is Spanish-language repertoire shared
+        across Latin America. The UK and Australia look "international" largely because the
+        Anglophone bloc is the one exporting.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="markets">
+  <div class="wrap">
+    <h2>The most self-supplying markets</h2>
+    <p class="lede">These are the markets where a global release plan does least work —
+      and where local A&amp;R and local licensing matter most.</p>
+
+    <figure>
+      <h4>Share of the chart that charts nowhere else</h4>
+      <p class="fsub">Top 14 markets</p>
+      <svg viewBox="0 0 720 496" class="chart" role="img" aria-label="chart">
+<text x="138" y="17.5" class="axis-y">Turkey</text>
+<rect x="150" y="0" width="512.0" height="26" rx="4" fill="var(--series-1)"><title>Turkey: 98.4%</title></rect>
+<text x="671.0" y="17.5" class="value">98.4%</text>
+<text x="138" y="52.5" class="axis-y">Greece</text>
+<rect x="150" y="35" width="507.8" height="26" rx="4" fill="var(--series-1)"><title>Greece: 97.6%</title></rect>
+<text x="666.8" y="52.5" class="value">97.6%</text>
+<text x="138" y="87.5" class="axis-y">Nigeria</text>
+<rect x="150" y="70" width="496.4" height="26" rx="4" fill="var(--series-1)"><title>Nigeria: 95.4%</title></rect>
+<text x="655.4" y="87.5" class="value">95.4%</text>
+<text x="138" y="122.5" class="axis-y">Russia</text>
+<rect x="150" y="105" width="482.9" height="26" rx="4" fill="var(--series-1)"><title>Russia: 92.8%</title></rect>
+<text x="641.9" y="122.5" class="value">92.8%</text>
+<text x="138" y="157.5" class="axis-y">Vietnam</text>
+<rect x="150" y="140" width="481.3" height="26" rx="4" fill="var(--series-1)"><title>Vietnam: 92.5%</title></rect>
+<text x="640.3" y="157.5" class="value">92.5%</text>
+<text x="138" y="192.5" class="axis-y">Morocco</text>
+<rect x="150" y="175" width="479.7" height="26" rx="4" fill="var(--series-1)"><title>Morocco: 92.2%</title></rect>
+<text x="638.7" y="192.5" class="value">92.2%</text>
+<text x="138" y="227.5" class="axis-y">Japan</text>
+<rect x="150" y="210" width="473.0" height="26" rx="4" fill="var(--series-1)"><title>Japan: 90.9%</title></rect>
+<text x="632.0" y="227.5" class="value">90.9%</text>
+<text x="138" y="262.5" class="axis-y">Thailand</text>
+<rect x="150" y="245" width="471.9" height="26" rx="4" fill="var(--series-1)"><title>Thailand: 90.7%</title></rect>
+<text x="630.9" y="262.5" class="value">90.7%</text>
+<text x="138" y="297.5" class="axis-y">Egypt</text>
+<rect x="150" y="280" width="452.7" height="26" rx="4" fill="var(--series-1)"><title>Egypt: 87%</title></rect>
+<text x="611.7" y="297.5" class="value">87%</text>
+<text x="138" y="332.5" class="axis-y">Finland</text>
+<rect x="150" y="315" width="443.8" height="26" rx="4" fill="var(--series-1)"><title>Finland: 85.3%</title></rect>
+<text x="602.8" y="332.5" class="value">85.3%</text>
+<text x="138" y="367.5" class="axis-y">South Africa</text>
+<rect x="150" y="350" width="439.2" height="26" rx="4" fill="var(--series-1)"><title>South Africa: 84.4%</title></rect>
+<text x="598.2" y="367.5" class="value">84.4%</text>
+<text x="138" y="402.5" class="axis-y">Hungary</text>
+<rect x="150" y="385" width="432.9" height="26" rx="4" fill="var(--series-1)"><title>Hungary: 83.2%</title></rect>
+<text x="591.9" y="402.5" class="value">83.2%</text>
+<text x="138" y="437.5" class="axis-y">Israel</text>
+<rect x="150" y="420" width="416.8" height="26" rx="4" fill="var(--series-1)"><title>Israel: 80.1%</title></rect>
+<text x="575.8" y="437.5" class="value">80.1%</text>
+<text x="138" y="472.5" class="axis-y">Bulgaria</text>
+<rect x="150" y="455" width="410.0" height="26" rx="4" fill="var(--series-1)"><title>Bulgaria: 78.8%</title></rect>
+<text x="569.0" y="472.5" class="value">78.8%</text>
+</svg>
+      <figcaption>Turkey and Greece are almost entirely closed systems. Nigeria, Vietnam,
+        Morocco and Japan are not far behind.</figcaption>
+    </figure>
+
+    <figure>
+      <h4>The most import-dependent markets</h4>
+      <p class="fsub">Lowest share of uniquely local repertoire</p>
+      <svg viewBox="0 0 720 496" class="chart" role="img" aria-label="chart">
+<text x="138" y="17.5" class="axis-y">Australia</text>
+<rect x="150" y="0" width="7.7" height="26" rx="4" fill="var(--series-3)"><title>Australia: 1.5%</title></rect>
+<text x="166.7" y="17.5" class="value">1.5%</text>
+<text x="138" y="52.5" class="axis-y">El Salvador</text>
+<rect x="150" y="35" width="7.7" height="26" rx="4" fill="var(--series-3)"><title>El Salvador: 1.5%</title></rect>
+<text x="166.7" y="52.5" class="value">1.5%</text>
+<text x="138" y="87.5" class="axis-y">Honduras</text>
+<rect x="150" y="70" width="13.3" height="26" rx="4" fill="var(--series-3)"><title>Honduras: 2.6%</title></rect>
+<text x="172.3" y="87.5" class="value">2.6%</text>
+<text x="138" y="122.5" class="axis-y">United Kingdom</text>
+<rect x="150" y="105" width="15.9" height="26" rx="4" fill="var(--series-3)"><title>United Kingdom: 3.1%</title></rect>
+<text x="174.9" y="122.5" class="value">3.1%</text>
+<text x="138" y="157.5" class="axis-y">Canada</text>
+<rect x="150" y="140" width="18.4" height="26" rx="4" fill="var(--series-3)"><title>Canada: 3.6%</title></rect>
+<text x="177.4" y="157.5" class="value">3.6%</text>
+<text x="138" y="192.5" class="axis-y">Belgium</text>
+<rect x="150" y="175" width="19.5" height="26" rx="4" fill="var(--series-3)"><title>Belgium: 3.8%</title></rect>
+<text x="178.5" y="192.5" class="value">3.8%</text>
+<text x="138" y="227.5" class="axis-y">Ecuador</text>
+<rect x="150" y="210" width="23.6" height="26" rx="4" fill="var(--series-3)"><title>Ecuador: 4.6%</title></rect>
+<text x="182.6" y="227.5" class="value">4.6%</text>
+<text x="138" y="262.5" class="axis-y">Austria</text>
+<rect x="150" y="245" width="24.6" height="26" rx="4" fill="var(--series-3)"><title>Austria: 4.8%</title></rect>
+<text x="183.6" y="262.5" class="value">4.8%</text>
+<text x="138" y="297.5" class="axis-y">Nicaragua</text>
+<rect x="150" y="280" width="28.7" height="26" rx="4" fill="var(--series-3)"><title>Nicaragua: 5.6%</title></rect>
+<text x="187.7" y="297.5" class="value">5.6%</text>
+<text x="138" y="332.5" class="axis-y">Peru</text>
+<rect x="150" y="315" width="28.7" height="26" rx="4" fill="var(--series-3)"><title>Peru: 5.6%</title></rect>
+<text x="187.7" y="332.5" class="value">5.6%</text>
+<text x="138" y="367.5" class="axis-y">New Zealand</text>
+<rect x="150" y="350" width="36.4" height="26" rx="4" fill="var(--series-3)"><title>New Zealand: 7.1%</title></rect>
+<text x="195.4" y="367.5" class="value">7.1%</text>
+<text x="138" y="402.5" class="axis-y">Costa Rica</text>
+<rect x="150" y="385" width="37.4" height="26" rx="4" fill="var(--series-3)"><title>Costa Rica: 7.3%</title></rect>
+<text x="196.4" y="402.5" class="value">7.3%</text>
+<text x="138" y="437.5" class="axis-y">Switzerland</text>
+<rect x="150" y="420" width="37.4" height="26" rx="4" fill="var(--series-3)"><title>Switzerland: 7.3%</title></rect>
+<text x="196.4" y="437.5" class="value">7.3%</text>
+<text x="138" y="472.5" class="axis-y">Guatemala</text>
+<rect x="150" y="455" width="39.4" height="26" rx="4" fill="var(--series-3)"><title>Guatemala: 7.7%</title></rect>
+<text x="198.4" y="472.5" class="value">7.7%</text>
+</svg>
+      <figcaption>Read with care. Australia and the UK import from the Anglophone bloc;
+        El Salvador and Honduras import from the Spanish-language bloc. Low local share means
+        a market is <em>bloc-integrated</em>, not that it listens to everything.</figcaption>
+    </figure>
+
+    <h3>By region</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Region</th><th>Markets</th><th>Local only</th><th>Bloc-shared</th><th>Catalog</th></tr></thead>
+      <tbody><tr><td>Sub-Saharan Africa</td><td class='num'>2</td><td class='num'>89.9%</td><td class='num'>6.8%</td><td class='num'>31.9%</td></tr>
+<tr><td>Middle East &amp; N. Africa</td><td class='num'>5</td><td class='num'>62.8%</td><td class='num'>25.9%</td><td class='num'>40.0%</td></tr>
+<tr><td>Asia</td><td class='num'>13</td><td class='num'>61.2%</td><td class='num'>31.6%</td><td class='num'>52.8%</td></tr>
+<tr><td>Europe</td><td class='num'>30</td><td class='num'>49.3%</td><td class='num'>33.6%</td><td class='num'>35.9%</td></tr>
+<tr><td>Latin America</td><td class='num'>18</td><td class='num'>18.2%</td><td class='num'>75.3%</td><td class='num'>51.7%</td></tr>
+<tr><td>USA &amp; Canada</td><td class='num'>2</td><td class='num'>6.0%</td><td class='num'>70.3%</td><td class='num'>45.8%</td></tr>
+<tr><td>Australasia</td><td class='num'>2</td><td class='num'>4.3%</td><td class='num'>72.8%</td><td class='num'>53.5%</td></tr></tbody>
+    </table></div>
+    <p class="small">Regions follow the groupings IFPI uses in its Global Music Report, so these
+      can be read against published industry growth figures — Latin America grew 17.1% in 2025,
+      the Middle East and North Africa 15.2%, Sub-Saharan Africa 15.2%.</p>
+  </div>
+</section>
+
+<section id="catalog">
+  <div class="wrap">
+    <h2>Catalog is global, new music is local</h2>
+    <p class="lede">The tracks that do travel are mostly old.</p>
+
+    <p>Across all 72 markets, <strong>44% of chart slots are held by tracks that have
+      been charting for more than a year</strong>, and only 2.2% by tracks less than a week old.
+      The tracks with the widest reach are largely catalog — the eight most widely charting songs
+      in this snapshot are below.</p>
+
+    <div class="tw"><table>
+      <thead><tr><th>Track</th><th>Artist</th><th>Countries</th><th>Days on chart</th></tr></thead>
+      <tbody><tr><td>Beauty And A Beat</td><td>Justin Bieber</td><td class='num'>51</td><td class='num'>360</td></tr>
+<tr><td>Billie Jean</td><td>Michael Jackson</td><td class='num'>50</td><td class='num'>764</td></tr>
+<tr><td>Every Breath You Take</td><td>The Police</td><td class='num'>43</td><td class='num'>956</td></tr>
+<tr><td>Wonderwall - Remastered</td><td>Oasis</td><td class='num'>42</td><td class='num'>867</td></tr>
+<tr><td>Loser</td><td>Tame Impala</td><td class='num'>42</td><td class='num'>46</td></tr>
+<tr><td>Love Me Not</td><td>Ravyn Lenae</td><td class='num'>42</td><td class='num'>538</td></tr>
+<tr><td>Earrings</td><td>Malcolm Todd</td><td class='num'>40</td><td class='num'>201</td></tr>
+<tr><td>Self Aware</td><td>Temper City</td><td class='num'>40</td><td class='num'>178</td></tr></tbody>
+    </table></div>
+
+    <figure>
+      <h4>Markets most dominated by catalog</h4>
+      <p class="fsub">Share of chart slots held by tracks charting over a year</p>
+      <svg viewBox="0 0 720 356" class="chart" role="img" aria-label="chart">
+<text x="138" y="17.5" class="axis-y">Japan</text>
+<rect x="150" y="0" width="512.0" height="26" rx="4" fill="var(--series-2)"><title>Japan: 66.7%</title></rect>
+<text x="671.0" y="17.5" class="value">66.7%</text>
+<text x="138" y="52.5" class="axis-y">Indonesia</text>
+<rect x="150" y="35" width="502.8" height="26" rx="4" fill="var(--series-2)"><title>Indonesia: 65.5%</title></rect>
+<text x="661.8" y="52.5" class="value">65.5%</text>
+<text x="138" y="87.5" class="axis-y">Ecuador</text>
+<rect x="150" y="70" width="473.6" height="26" rx="4" fill="var(--series-2)"><title>Ecuador: 61.7%</title></rect>
+<text x="632.6" y="87.5" class="value">61.7%</text>
+<text x="138" y="122.5" class="axis-y">Peru</text>
+<rect x="150" y="105" width="472.1" height="26" rx="4" fill="var(--series-2)"><title>Peru: 61.5%</title></rect>
+<text x="631.1" y="122.5" class="value">61.5%</text>
+<text x="138" y="157.5" class="axis-y">Nicaragua</text>
+<rect x="150" y="140" width="465.2" height="26" rx="4" fill="var(--series-2)"><title>Nicaragua: 60.6%</title></rect>
+<text x="624.2" y="157.5" class="value">60.6%</text>
+<text x="138" y="192.5" class="axis-y">Singapore</text>
+<rect x="150" y="175" width="453.7" height="26" rx="4" fill="var(--series-2)"><title>Singapore: 59.1%</title></rect>
+<text x="612.7" y="192.5" class="value">59.1%</text>
+<text x="138" y="227.5" class="axis-y">El Salvador</text>
+<rect x="150" y="210" width="452.9" height="26" rx="4" fill="var(--series-2)"><title>El Salvador: 59%</title></rect>
+<text x="611.9" y="227.5" class="value">59%</text>
+<text x="138" y="262.5" class="axis-y">Bolivia</text>
+<rect x="150" y="245" width="448.3" height="26" rx="4" fill="var(--series-2)"><title>Bolivia: 58.4%</title></rect>
+<text x="607.3" y="262.5" class="value">58.4%</text>
+<text x="138" y="297.5" class="axis-y">Honduras</text>
+<rect x="150" y="280" width="439.1" height="26" rx="4" fill="var(--series-2)"><title>Honduras: 57.2%</title></rect>
+<text x="598.1" y="297.5" class="value">57.2%</text>
+<text x="138" y="332.5" class="axis-y">Philippines</text>
+<rect x="150" y="315" width="436.0" height="26" rx="4" fill="var(--series-2)"><title>Philippines: 56.8%</title></rect>
+<text x="595.0" y="332.5" class="value">56.8%</text>
+</svg>
+      <figcaption>Japan replays proven music more than any other market measured.</figcaption>
+    </figure>
+
+    <div class="box">
+      <p><strong>This corroborates the companion study, using entirely different data.</strong></p>
+      <p><a href="https://reby0318.github.io/music-market-intelligence/">Signal vs. Noise</a> found
+        catalog crowding new music off the US Billboard chart, and flagged its single biggest
+        limitation as being a US-only view. The same pattern appears here across
+        72 countries on a different platform, with a different measure. It is not
+        a US phenomenon.</p>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <h2>Method, and what it cannot tell you</h2>
+
+    <p><strong>Data.</strong> The current Spotify daily chart for 72 countries plus
+      the worldwide chart, collected from the public mirror at kworb.net, which publishes
+      Spotify's country charts as plain HTML, requires no account, and whose robots.txt permits
+      crawling. 14,049 chart rows, 7,279 distinct tracks, parsed with a four-step Python
+      pipeline using only the standard library.</p>
+
+    <p><strong>Why track IDs.</strong> Deciding whether a song charting in Taiwan is the same song
+      charting in Brazil cannot be done on title text — scripts, translations, remix suffixes and
+      punctuation all break it. Every chart row carries a Spotify track ID, so matching is exact.</p>
+
+    <p><strong>Why not artist nationality.</strong> There is no free, reliable dataset of where an
+      artist is from, and guessing from language would misclassify the many artists who record
+      across languages. Instead this measures repertoire the way the charts reveal it:
+      <strong>how many countries a track charts in</strong>. It needs no metadata and behaves
+      identically in every script.</p>
+
+    <h3>Limitations</h3>
+    <ul>
+      <li><strong>This is one day.</strong> A snapshot, not a trend. It shows the structure of
+        the market, not its direction of travel. Repeated collection over months would turn it
+        into a time series — that is the obvious next step.</li>
+      <li><strong>Spotify is not the world.</strong> It is weak or absent in China, Russia is
+        served differently, and in several African and Asian markets YouTube carries far more
+        listening. Those markets are under-represented here.</li>
+      <li><strong>"Local" means charts nowhere else</strong> — a behavioural definition, not a
+        nationality one. A British artist charting only in Japan counts as Japanese local
+        repertoire by this measure.</li>
+      <li><strong>Chart depth varies.</strong> Most countries publish about 195 rows; Cyprus,
+        Luxembourg and Malta publish partial charts and were excluded below a 100-row floor.</li>
+      <li><strong>Days on chart is a proxy for age</strong>, not a release date. A re-entering
+        catalog track may show fewer days than its true age.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Rebecca Wu</strong> — classically trained musician · Master of Music ·
+      MBA candidate in Information Technology and Business Analytics.</p>
+    <p>
+      <a href="https://github.com/Reby0318/global-repertoire-shift">Repository</a> ·
+      <a href="https://reby0318.github.io">Portfolio</a> ·
+      <a href="https://reby0318.github.io/music-market-intelligence/">Signal vs. Noise</a> ·
+      <a href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a>
+    </p>
+    <p class="small">Chart data via kworb.net, which mirrors Spotify's public country charts,
+      used for non-commercial research. Spotify is a trademark of Spotify AB, which is not
+      affiliated with this project. Industry figures from IFPI's <em>Global Music Report 2026</em>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
