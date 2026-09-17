@@ -27,3 +27,4 @@ __pycache__/
 # Run logs
 data/processed/validation_run.log
 data/raw/*.log
+scripts/01_download_data.py
