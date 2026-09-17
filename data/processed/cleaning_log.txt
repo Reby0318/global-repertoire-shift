@@ -1,10 +1,96 @@
-SPOTIFY COUNTRY CHARTS - CLEANING LOG
-==============================================
-Chart pages parsed        : 76
-Table rows seen           : 14,049
-Dropped - no track ID     : 0
-Pages unparsed            : 0
-Rows written              : 14,049
-Countries                 : 75
-Distinct tracks           : 7,328
-Distinct artists          : 3,470
+02_clean_data.py cleaning log
+============================================================
+
+captures read               4,864
+distinct country-days kept  4,649
+chart slots written         908,993
+markets                     75
+period                      2017-12 to 2026-09
+captures with no date in page title (capture date used): 0
+
+dropped rows
+  missing or negative streams      111
+  capture with under 50 rows       8
+
+chart depth (rows per capture) - small markets did not fill 200
+  100-149                          73 captures
+  150-199                          134 captures
+  200 (full)                       4,335 captures
+  50-99                            107 captures
+
+chart days per market
+  us      United States              80 days    15,997 slots
+  global  Global (aggregate)         75 days    14,998 slots
+  au      Australia                  72 days    14,398 slots
+  ca      Canada                     72 days    14,399 slots
+  cz      Czechia                    72 days    14,399 slots
+  be      Belgium                    71 days    14,197 slots
+  lv      Latvia                     71 days    12,349 slots
+  ch      Switzerland                70 days    13,997 slots
+  de      Germany                    70 days    13,995 slots
+  hu      Hungary                    70 days    13,999 slots
+  lt      Lithuania                  70 days    12,637 slots
+  nl      Netherlands                70 days    13,996 slots
+  nz      New Zealand                70 days    14,000 slots
+  sk      Slovakia                   70 days    13,892 slots
+  at      Austria                    69 days    13,797 slots
+  br      Brazil                     69 days    13,796 slots
+  dk      Denmark                    69 days    13,799 slots
+  gb      United Kingdom             69 days    13,800 slots
+  ee      Estonia                    68 days    10,048 slots
+  es      Spain                      68 days    13,599 slots
+  fi      Finland                    68 days    13,599 slots
+  fr      France                     68 days    13,595 slots
+  gr      Greece                     68 days    13,534 slots
+  hk      Hong Kong                  68 days    13,599 slots
+  ie      Ireland                    68 days    13,599 slots
+  il      Israel                     68 days    13,595 slots
+  is      Iceland                    68 days     9,558 slots
+  it      Italy                      68 days    13,595 slots
+  no      Norway                     68 days    13,597 slots
+  pl      Poland                     68 days    13,599 slots
+  pt      Portugal                   68 days    13,600 slots
+  se      Sweden                     68 days    13,597 slots
+  tw      Taiwan                     68 days    13,595 slots
+  ro      Romania                    67 days    13,400 slots
+  sg      Singapore                  67 days    13,397 slots
+  bg      Bulgaria                   66 days    11,479 slots
+  cl      Chile                      66 days    13,198 slots
+  cr      Costa Rica                 66 days    13,195 slots
+  mx      Mexico                     66 days    13,199 slots
+  ar      Argentina                  65 days    12,998 slots
+  my      Malaysia                   65 days    12,981 slots
+  ph      Philippines                65 days    12,996 slots
+  ec      Ecuador                    64 days    12,796 slots
+  pa      Panama                     64 days    12,797 slots
+  th      Thailand                   64 days    12,796 slots
+  vn      Vietnam                    64 days    12,788 slots
+  bo      Bolivia                    63 days    12,598 slots
+  gt      Guatemala                  63 days    12,600 slots
+  tr      Turkiye                    63 days    12,597 slots
+  hn      Honduras                   62 days    12,254 slots
+  sv      El Salvador                62 days    12,393 slots
+  in      India                      61 days    12,196 slots
+  jp      Japan                      61 days    12,183 slots
+  co      Colombia                   60 days    11,996 slots
+  pe      Peru                       60 days    11,998 slots
+  py      Paraguay                   60 days    11,999 slots
+  uy      Uruguay                    60 days    11,993 slots
+  do      Dominican Republic         59 days    11,798 slots
+  id      Indonesia                  59 days    11,800 slots
+  kr      South Korea                59 days    11,782 slots
+  za      South Africa               59 days    11,797 slots
+  ni      Nicaragua                  58 days    10,488 slots
+  sa      Saudi Arabia               58 days    11,571 slots
+  ae      United Arab Emirates       57 days    11,398 slots
+  ma      Morocco                    55 days    10,995 slots
+  ua      Ukraine                    54 days    10,799 slots
+  lu      Luxembourg                 51 days     3,870 slots
+  eg      Egypt                      48 days     9,598 slots
+  kz      Kazakhstan                 43 days     8,599 slots
+  ng      Nigeria                    42 days     8,396 slots
+  pk      Pakistan                   40 days     7,998 slots
+  ve      Venezuela                  38 days     7,595 slots
+  by      Belarus                    37 days     7,399 slots
+  ru      Russia                      7 days     1,400 slots
+  mt      Malta                       2 days       129 slots

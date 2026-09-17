@@ -1,0 +1,1001 @@
+artist,artist_id,chart_points,reach_class,has_home_market,home_share,inferred_origin_code,inferred_origin,inferred_region,musicbrainz_country,musicbrainz_name,status,exact_match,bloc_match,region_match,in_chart_panel
+Bad Bunny,4q3ewBCX7sLwd24euuV69X,2304407,Global,0,0.0909,do,Dominican Republic,Latin America,PR,Bad Bunny,ok,0,0,0,0
+The Weeknd,1Xyo4u8uXC1ZmMpatF05PJ,959878,Global,0,0.0465,ae,United Arab Emirates,Middle East & North Africa,CA,The Weeknd,ok,0,0,0,1
+Taylor Swift,06HL4z0CvFAxyc27GXpf02,882957,Global,0,0.0693,us,United States,USA & Canada,US,Taylor Swift,ok,1,1,1,1
+Billie Eilish,6qqNVTkY8uBg9cP3Jd7DAH,776480,Global,0,0.0383,is,Iceland,Europe,US,Billie Eilish,ok,0,0,0,1
+KAROL G,790FomKkXshlbRYZFtlgla,755624,Global,0,0.1039,co,Colombia,Latin America,CO,KAROL G,ok,1,1,1,1
+Rauw Alejandro,1mcTU81TzQhprhouKaTkpq,570318,Global,0,0.0884,sv,El Salvador,Latin America,PR,Rauw Alejandro,ok,0,0,0,0
+Feid,2LRoIwlKmHjgvigdNGBHNo,555311,Global,1,0.202,co,Colombia,Latin America,CO,Feid,ok,1,1,1,1
+Ed Sheeran,6eUKZXaKkcviH0Ku9w2n3V,538628,Global,0,0.0394,dk,Denmark,Europe,GB,Ed Sheeran,ok,0,0,1,1
+Harry Styles,6KImCVD70vtIoJWnq6nGn3,488221,Global,0,0.0549,gb,United Kingdom,Europe,GB,Harry Styles,ok,1,1,1,1
+Drake,3TVXtAsR1Inumwj472S9r4,414865,Global,0,0.0857,ca,Canada,USA & Canada,CA,Drake,ok,1,1,1,1
+Post Malone,246dkjvS1zLTtiykXe5h60,389624,Global,0,0.0662,ca,Canada,USA & Canada,US,Post Malone,ok,0,1,1,1
+Sabrina Carpenter,74KM79TiuVKeVCqs8QtB0B,388289,Global,0,0.073,gb,United Kingdom,Europe,US,Sabrina Carpenter,ok,0,1,0,1
+Ariana Grande,66CXWjxzNUsdJxJ2JdwvnR,376428,Global,0,0.0811,us,United States,USA & Canada,US,Ariana Grande,ok,1,1,1,1
+J Balvin,1vyhD5VmyZ7KMfW5gqLgo5,373289,Global,0,0.1041,co,Colombia,Latin America,CO,J Balvin,ok,1,1,1,1
+BTS,3Nrfpe0tUJi4K4DXYWgMUX,370605,Global,0,0.0772,vn,Vietnam,Asia,KR,BTS,ok,0,0,1,1
+Lady Gaga,1HY2Jd0NmPuamShAr6KMms,358629,Global,0,0.0341,lv,Latvia,Europe,US,Lady Gaga,ok,0,0,0,1
+Coldplay,4gzpq5DPGxSnKTe4SA8HAU,353682,Global,0,0.0496,sg,Singapore,Asia,GB,Coldplay,ok,0,0,0,1
+Justin Bieber,1uNFoZAHBGtllmzznpCI3s,333247,Global,0,0.0547,sg,Singapore,Asia,CA,Justin Bieber,ok,0,0,0,1
+The Neighbourhood,77SW9BnxLY8rJ0RciFqkHh,321373,Global,0,0.0781,no,Norway,Europe,US,The Neighbourhood,ok,0,0,0,1
+Doja Cat,5cj0lLjcoR7YOSnhnX0Po5,321338,Global,0,0.0476,nz,New Zealand,Australasia,US,Doja Cat,ok,0,1,0,1
+Olivia Rodrigo,1McMsnEElThX1knmY4oliG,313000,Global,0,0.0734,ie,Ireland,Europe,US,Olivia Rodrigo,ok,0,1,0,1
+Travis Scott,0Y5tJX1MQlPlqiwlOH1tJY,311029,Global,0,0.0523,bg,Bulgaria,Europe,US,Travis Scott,ok,0,0,0,1
+Eminem,7dGJo4pcD2V6oG8kP0tJRR,309194,Global,0,0.0865,fi,Finland,Europe,US,Eminem,ok,0,0,0,1
+Lil Nas X,7jVv8c5Fj3E9VhNjxT4snq,308662,Global,0,0.0333,ca,Canada,USA & Canada,US,Lil Nas X,ok,0,1,1,1
+Anuel Aa,2R21vXR83lH98kGeO99Y66,303851,Global,0,0.1113,do,Dominican Republic,Latin America,PR,Anuel AA,ok,0,0,0,0
+Kendrick Lamar,2YZyLoL8N0Wb9xBt1NhZWg,302474,Global,0,0.1214,lu,Luxembourg,Europe,US,Kendrick Lamar,ok,0,0,0,1
+Maluma,1r4hJ1h58CWwUQe3MxPuau,294989,Global,0,0.0844,bo,Bolivia,Latin America,CO,Maluma,ok,0,1,1,1
+Arctic Monkeys,7Ln80lUS6He07XvHI8qqHH,294596,Global,0,0.12,gb,United Kingdom,Europe,GB,Arctic Monkeys,ok,1,1,1,1
+Jimin,1oSPZhvZMIrWW5I41kPkkY,293448,Global,1,0.2419,kr,South Korea,Asia,KR,Jimin,ok,1,1,1,1
+Tate McRae,45dkTj5sMRSjrmBSBeiHym,292375,Global,0,0.0872,ca,Canada,USA & Canada,CA,Tate McRae,ok,1,1,1,1
+Mora,0Q8NcsJwoCbZOHHW63su5S,282356,Global,0,0.1465,ve,Venezuela,Latin America,PR,Mora,ok,0,0,0,0
+Fuerza Regida,0ys2OFYzWYB5hRDLCsBqxt,279671,Regional,1,0.2581,mx,Mexico,Latin America,MX,Fuerza Regida,ok,1,1,1,1
+Dua Lipa,6M2wZ9GZgrQXHCFfjv46we,272608,Global,0,0.0383,ie,Ireland,Europe,GB,Dua Lipa,ok,0,1,1,1
+Bizarrap,716NhGYqD1jl2wI1Qkgq36,268982,Global,0,0.1721,ar,Argentina,Latin America,AR,Bizarrap,ok,1,1,1,1
+Jung Kook,6HaGTQPmzraVmaVxvz6EUc,267462,Global,0,0.1426,kr,South Korea,Asia,KR,Jung Kook,ok,1,1,1,1
+David Guetta,1Cs0zKBU1kc0i8ypK3B9ai,265564,Global,0,0.0759,be,Belgium,Europe,FR,David Guetta,ok,0,1,1,1
+Imagine Dragons,53XhwfbYqKCa1cC15pYq2q,256530,Global,0,0.0751,cz,Czechia,Europe,US,Imagine Dragons,ok,0,0,0,1
+SZA,7tYKF4w9nC0nq9CsPZTHyP,255082,Global,0,0.1019,us,United States,USA & Canada,US,SZA,ok,1,1,1,1
+Benson Boone,22wbnEMDvgVIAGdFeek6ET,251613,Global,0,0.0598,no,Norway,Europe,US,Benson Boone,ok,0,0,0,1
+The Kid LAROI,2tIP7SsRs7vjIcLrU85W8J,248476,Global,0,0.1096,au,Australia,Australasia,AU,The Kid LAROI,ok,1,1,1,1
+Beéle,7a0XAaPaK2aDSqa8p3QnC7,246467,Global,0,0.1185,pa,Panama,Latin America,CO,Beéle,ok,0,1,1,1
+Myke Towers,7iK8PXO48WeuP03g8YR51W,242657,Global,0,0.1405,es,Spain,Europe,PR,Myke Towers,ok,0,0,0,0
+Adele,4dpARuHxo51G3z768sgnrY,235925,Global,0,0.0539,ie,Ireland,Europe,GB,Adele,ok,0,1,1,1
+sombr,4G9NDjRyZFDlJKMRL8hx3S,232014,Global,0,0.0498,ie,Ireland,Europe,US,sombr,ok,0,1,0,1
+Lewis Capaldi,4GNC7GD6oZMSxPGyXy4MNB,228211,Global,1,0.2075,ie,Ireland,Europe,GB,Lewis Capaldi,ok,0,1,1,1
+Danny Ocean,5H1nN1SzW0qNeUEZvuXjAj,225871,Global,0,0.1084,ve,Venezuela,Latin America,US,Danny Ocean,ok,0,0,0,1
+Omar Courtz,3E12tRURRvPfHz0hAMCFYc,216032,Global,0,0.137,ve,Venezuela,Latin America,PR,Omar Courtz,ok,0,0,0,0
+Bruno Mars,0du5cEVh5yTK9QJze8zA0C,211788,Global,0,0.0725,sg,Singapore,Asia,US,Bruno Mars,ok,0,0,0,1
+Teddy Swims,33qOK5uJ8AR2xuQQAhHump,206980,Global,0,0.0798,nl,Netherlands,Europe,US,Teddy Swims,ok,0,0,0,1
+Tom Odell,2txHhyCwHjUEpJjWrEyqyX,204396,Global,0,0.0639,be,Belgium,Europe,GB,Tom Odell,ok,0,0,1,1
+Peso Pluma,12GqGscKJx3aE4t07u7eVZ,204064,Regional,1,0.3341,mx,Mexico,Latin America,MX,Peso Pluma,ok,1,1,1,1
+Quevedo,52iwsT98xCoGgiGntTiR7K,199432,Global,1,0.4102,es,Spain,Europe,ES,Quevedo,ok,1,1,1,1
+Metro Boomin,0iEtIxbK0KxaSlF7G42ZOp,198023,Global,0,0.0717,ro,Romania,Europe,US,Metro Boomin,ok,0,0,0,1
+OneRepublic,5Pwc4xIPtQLFEnJriah9YJ,196023,Global,0,0.0701,cz,Czechia,Europe,US,OneRepublic,ok,0,0,0,1
+Plan B,2jSGzJw0ebJLu7OLVSOcBP,195757,Global,0,0.1191,sv,El Salvador,Latin America,PR,Plan B,ok,0,0,0,0
+Miley Cyrus,5YGY8feqx7naU7z4HrwZM6,194559,Global,0,0.0404,ie,Ireland,Europe,US,Miley Cyrus,ok,0,1,0,1
+Blessd,1TA5sGRlKUJXBN4ZyJuDIX,193190,Global,1,0.444,co,Colombia,Latin America,CO,Blessd,ok,1,1,1,1
+Ozuna,1i8SpTcr7yvPOmcqrbnVXY,191729,Global,0,0.1218,do,Dominican Republic,Latin America,PR,Ozuna,ok,0,0,0,0
+BLACKPINK,41MozSoPIsD1dJM0CLPjZF,185806,Global,0,0.0986,my,Malaysia,Asia,KR,BLACKPINK,ok,0,0,1,1
+Alex Warren,0fTSzq9jAh4c36UVb4V7CB,183234,Global,0,0.0764,nl,Netherlands,Europe,US,Alex Warren,ok,0,0,0,1
+NewJeans,6HvZYsbFfjnjFrWF950C9d,181159,Regional,1,0.3302,kr,South Korea,Asia,KR,NewJeans,ok,1,1,1,1
+Tiësto,2o5jDhtHVPhrJdv3cEQ99Z,178640,Global,0,0.0871,nl,Netherlands,Europe,NL,Tiësto,ok,1,1,1,1
+Elton John,3PhoLpVuITZKcymswpck5b,177636,Global,0,0.0436,nz,New Zealand,Australasia,GB,Elton John,ok,0,1,0,1
+Manuel Turizo,0tmwSHipWxN12fsoLcFU3B,177633,Global,0,0.0837,bo,Bolivia,Latin America,CO,Manuel Turizo,ok,0,1,1,1
+V,3JsHnjpbhX4SnySpvpa9DK,170897,Global,0,0.1477,kr,South Korea,Asia,KR,V,ok,1,1,1,1
+Sech,77ziqFxp5gaInVrF2lj4ht,168719,Global,0,0.1941,pa,Panama,Latin America,PA,Sech,ok,1,1,1,1
+Olivia Dean,00x1fYSGhdqScXBRpSj3DW,167681,Global,0,0.1135,gb,United Kingdom,Europe,GB,Olivia Dean,ok,1,1,1,1
+Eladio Carrion,5XJDexmWFLWOkjOEjOVX3e,166604,Regional,1,0.3938,do,Dominican Republic,Latin America,PR,Eladio Carrión,ok,0,0,0,0
+Grupo Frontera,6XkjpgcEsYab502Vr1bBeW,165593,Regional,0,0.1647,bo,Bolivia,Latin America,US,Grupo Frontera,ok,0,0,0,1
+Arcángel,4SsVbpTthjScTS7U2hmr1X,163498,Regional,0,0.1296,pa,Panama,Latin America,PR,Arcángel,ok,0,0,0,0
+ROSÉ,3eVa5w3URK5duf6eyVDbu9,162454,Global,0,0.0598,tw,Taiwan,Asia,KR,ROSÉ,ok,0,0,1,1
+Glass Animals,4yvcSjfu4PC0CYQyLy4wSq,161728,Global,0,0.0415,au,Australia,Australasia,GB,Glass Animals,ok,0,1,0,1
+Sam Smith,2wY79sveU1sp5g7SokKOiI,161125,Global,0,0.0393,sg,Singapore,Asia,GB,Sam Smith,ok,0,0,0,1
+Don Omar,33ScadVnbm2X8kkUqOkC6Z,158642,Global,0,0.1298,py,Paraguay,Latin America,PR,Don Omar,ok,0,0,0,0
+Sebastian Yatra,07YUOmWljBTXwIseAUd9TW,157560,Global,0,0.103,bo,Bolivia,Latin America,CO,Sebastián Yatra,ok,0,1,1,1
+Zach Bryan,40ZNYROS4zLfyyBSs2PGe2,156299,Regional,1,0.2697,ca,Canada,USA & Canada,US,Zach Bryan,ok,0,1,1,1
+Hafdís Huld,1tNJibl39hvCIVSnGaiwx5,155488,Single-market,1,1.0,is,Iceland,Europe,IS,Hafdis Huld,ok,1,1,1,1
+Aventura,1qto4hHid1P71emI6Fd8xi,155485,Regional,0,0.1323,ni,Nicaragua,Latin America,US,Aventura,ok,0,0,0,1
+Jin,5vV3bFXnN6D6N3Nj4xRvaV,154423,Global,0,0.1714,ae,United Arab Emirates,Middle East & North Africa,KR,Jin,ok,0,0,0,1
+HUNTR/X,2yNNYQBChuox9A5Ka93BIn,149688,Global,0,0.0467,sg,Singapore,Asia,US,HUNTR/X,ok,0,0,0,1
+Marshmello,64KEffDW9EtZ1y2vBYgq8T,149416,Global,0,0.0543,ca,Canada,USA & Canada,US,Marshmello,ok,0,1,1,1
+Romeo Santos,5lwmRuXgjX8xIwlnauTZIP,149320,Global,1,0.3761,do,Dominican Republic,Latin America,US,Romeo Santos,ok,0,0,0,1
+Shawn Mendes,7n2wHs1TKAczGzO7Dd2rGr,149201,Global,0,0.0471,sg,Singapore,Asia,CA,Shawn Mendes,ok,0,0,0,1
+Juice WRLD,4MCBfE4596Uoi2O4DtmEMz,148474,Global,0,0.1348,us,United States,USA & Canada,US,Juice WRLD,ok,1,1,1,1
+Tainy,0GM7qgcRCORpGnfcN2tCiB,147869,Global,0,0.0958,hn,Honduras,Latin America,PR,Tainy,ok,0,0,0,0
+Michael Jackson,3fMbdgg4jU18AjLCKBhRSm,147813,Global,0,0.0657,gb,United Kingdom,Europe,US,Michael Jackson,ok,0,1,0,1
+Fleetwood Mac,08GQAI4eElDnROBrJRGE0X,147292,Global,1,0.2084,nz,New Zealand,Australasia,GB,Fleetwood Mac,ok,0,1,0,1
+ROSALÍA,7ltDVBr6mKbRvohxheJ9h1,147235,Global,0,0.153,es,Spain,Europe,ES,ROSALÍA,ok,1,1,1,1
+Rihanna,5pKCCKE2ajJHZ9KAiaK11H,144732,Global,0,0.0509,sk,Slovakia,Europe,US,Rihanna,ok,0,0,0,1
+Lost Frequencies,7f5Zgnp2spUuuzKplmRkt7,144488,Global,1,0.2544,be,Belgium,Europe,BE,Lost Frequencies,ok,1,1,1,1
+Linkin Park,6XyY86QOPPrYVGvF9ch6wz,140917,Global,0,0.1408,cz,Czechia,Europe,US,Linkin Park,ok,0,0,0,1
+Calvin Harris,7CajNmpbOovFoOoasH2HaY,140116,Global,0,0.0901,ie,Ireland,Europe,GB,Calvin Harris,ok,0,1,1,1
+Viktor Sheen,4cG43cUBRJWWDsRh4SW48i,138701,Single-market,1,0.7256,cz,Czechia,Europe,CZ,Viktor Sheen,ok,1,1,1,1
+Christian Nodal,0XwVARXT135rw8lyw1EeWP,137942,Regional,1,0.241,cr,Costa Rica,Latin America,MX,Christian Nodal,ok,0,1,1,1
+Camilo,28gNT5KBp7IjEOQoevXf9N,137124,Global,0,0.0809,pe,Peru,Latin America,CO,Camilo,ok,0,1,1,1
+Daddy Yankee,4VMYDCV2IEDYJArk749S6m,136950,Global,0,0.0748,cl,Chile,Latin America,PR,Daddy Yankee,ok,0,0,0,0
+Shakira,0EmeFodog0BfCgMzAIvKQp,136534,Global,0,0.0642,es,Spain,Europe,CO,Shakira,ok,0,1,0,1
+Yan Block,6TKygPpVT29oGUogu4J9Ec,135534,Global,0,0.1397,ve,Venezuela,Latin America,PR,Yan Block,ok,0,0,0,0
+Morgan Wallen,4oUHIQIBe0LHzYfvXNW4QM,134429,Regional,1,0.4811,us,United States,USA & Canada,US,Morgan Wallen,ok,1,1,1,1
+Piso 21,4bw2Am3p9ji3mYsXNXtQcd,134321,Global,0,0.1251,bo,Bolivia,Latin America,CO,Piso 21,ok,0,1,1,1
+Dave,6Ip8FS7vWT1uKkJSweANQK,134096,Global,1,0.2148,gb,United Kingdom,Europe,GB,Dave,ok,1,1,1,1
+Kanye West,5K4W6rqBFWDnAN6FQUkS6x,133930,Global,0,0.0907,is,Iceland,Europe,US,Ye,ok,0,0,0,1
+Calin,5lEkQtWa3UKlI1hj7sktcd,130184,Single-market,1,0.6282,cz,Czechia,Europe,CZ,Calin,ok,1,1,1,1
+Chappell Roan,7GlBOeep6PqTfFi59PTUUN,129132,Global,0,0.108,ie,Ireland,Europe,US,Chappell Roan,ok,0,1,0,1
+Junior H,7Gi6gjaWy3DxyilpF1a8Is,126980,Regional,1,0.4423,mx,Mexico,Latin America,MX,Junior H,ok,1,1,1,1
+Cris Mj,1Yj5Xey7kTwvZla8sqdsdE,126022,Global,1,0.554,cl,Chile,Latin America,CL,Cris MJ,ok,1,1,1,1
+Hozier,2FXC3k01G6Gw61bmprjgqS,125494,Global,0,0.1387,ie,Ireland,Europe,IE,Hozier,ok,1,1,1,1
+Charlie Puth,6VuMaDnrHyPL1p4EHjYLi7,124810,Global,0,0.1472,kr,South Korea,Asia,US,Charlie Puth,ok,0,0,0,1
+Rema,46pWGuE3dSwY3bMMXGBvVS,123864,Global,1,0.3811,ng,Nigeria,Sub-Saharan Africa,NG,Rema,ok,1,1,1,1
+Ryan Castro,7j6DKwmjbxvpQO8h914uEz,123097,Global,1,0.3426,co,Colombia,Latin America,CO,Ryan Castro,ok,1,1,1,1
+Djo,5p9HO3XC5P3BLxJs5Mtrhm,122710,Global,0,0.0353,sa,Saudi Arabia,Middle East & North Africa,US,Djo,ok,0,0,0,1
+Farruko,329e4yvIujISKGKz1BZZbO,121402,Global,0,0.0855,pa,Panama,Latin America,PR,Farruko,ok,0,0,0,0
+Måneskin,0lAWpj5szCSwM4rUMHYmrr,120814,Global,0,0.0808,lt,Lithuania,Europe,IT,Måneskin,ok,0,0,1,1
+Paulo Londra,3vQ0GE3mI0dAaxIMYe5g7z,120706,Global,0,0.1285,ar,Argentina,Latin America,AR,Paulo Londra,ok,1,1,1,1
+Mrs. GREEN APPLE,4QvgGvpgzgyUOo8Yp8LDm9,120659,Single-market,1,0.9993,jp,Japan,Asia,JP,Mrs. GREEN APPLE,ok,1,1,1,1
+Vance Joy,10exVja0key0uqUkk6LJRT,120213,Global,1,0.2005,au,Australia,Australasia,AU,Vance Joy,ok,1,1,1,1
+TINI,7vXDAI8JwjW531ouMGbfcp,118871,Global,1,0.3136,ar,Argentina,Latin America,AR,TINI,ok,1,1,1,1
+Beyoncé,6vWDO969PvNqNYHIOW5v0m,117540,Global,0,0.1112,is,Iceland,Europe,US,Beyoncé,ok,0,0,0,1
+"Tyler, The Creator",4V8LLVI7PbaPR0K2TGSxFF,117449,Global,0,0.119,us,United States,USA & Canada,US,"Tyler, The Creator",ok,1,1,1,1
+Jhay Cortez,0EFisYRi20PTADoJrifHrz,117334,Global,0,0.1275,es,Spain,Europe,PR,Jhayco,ok,0,0,0,0
+RAYE,5KKpBU5eC2tJDzf0wmlRp2,116711,Global,0,0.0736,gb,United Kingdom,Europe,GB,RAYE,ok,1,1,1,1
+Rels B,2IMZYfNi21MGqxopj9fWx8,113417,Global,1,0.2636,es,Spain,Europe,ES,Rels B,ok,1,1,1,1
+Gracie Abrams,4tuJ0bMpJh08umKkEXKUI5,112775,Global,0,0.1134,au,Australia,Australasia,US,Gracie Abrams,ok,0,1,0,1
+Lord Huron,6ltzsmQQbmdoHHbLZ4ZN25,112102,Global,0,0.0691,no,Norway,Europe,US,Lord Huron,ok,0,0,0,1
+Morat,5C4PDR4LnhZTbVnKWXuDKD,111804,Global,0,0.1261,co,Colombia,Latin America,CO,Morat,ok,1,1,1,1
+Omer Adam,1IAEef07H0fd9aA8aUHUlL,111465,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,עומר אדם,ok,1,1,1,1
+Lim Young Woong,75MOYjGEyyH5U4ZFHOPvxR,111268,Single-market,1,1.0,kr,South Korea,Asia,KR,임영웅,ok,1,1,1,1
+Future,1RyvyyTE3xzB2ZywiAwp0i,111258,Global,0,0.1794,us,United States,USA & Canada,US,Future,ok,1,1,1,1
+Tito Double P,5eumcnUkdmGvkvcsx1WFNG,111141,Regional,1,0.3826,mx,Mexico,Latin America,MX,Tito Double P,ok,1,1,1,1
+Jay Wheeler,2cPqdH7XMvwaBJEVjheH8g,109743,Global,0,0.1,es,Spain,Europe,PR,Jay Wheeler,ok,0,0,0,0
+Carin Leon,66ihevNkSYNzRAl44dx6jJ,109385,Regional,1,0.3185,mx,Mexico,Latin America,MX,Carin León,ok,1,1,1,1
+Separ,3LujD0iQ9jRbSCMA39CGfO,107709,Single-market,1,0.9119,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+ElGrandeToto,4BFLElxtBEdsdwGA1kHTsx,107603,Single-market,1,0.9967,ma,Morocco,Middle East & North Africa,MA,ElGrandeToto,ok,1,1,1,1
+Azahriah,6EIriUxo7vznEgJtTDlXpq,106399,Single-market,1,1.0,hu,Hungary,Europe,HU,Azahriah,ok,1,1,1,1
+LE SSERAFIM,4SpbR6yFEvexJuaBpgAU5p,105179,Regional,1,0.2347,kr,South Korea,Asia,KR,LE SSERAFIM,ok,1,1,1,1
+Tiago PZK,5Y3MV9DZ0d87NnVm56qSY1,103839,Global,1,0.2435,uy,Uruguay,Latin America,AR,Tiago PZK,ok,0,1,1,1
+J. Cole,6l3HvQ5sa6mXTsMTB19rO5,103274,Global,1,0.3113,za,South Africa,Sub-Saharan Africa,US,J. Cole,ok,0,1,0,1
+Pop Smoke,0eDvMgVFoNV3TpwtrVCoTj,103087,Global,0,0.0777,bg,Bulgaria,Europe,US,Pop Smoke,ok,0,0,0,1
+Macklemore & Ryan Lewis,5BcAKTbp20cv7tC5VqPFoC,100801,Global,0,0.1096,be,Belgium,Europe,US,Macklemore & Ryan Lewis,ok,0,0,0,1
+Kapo,3UTF2no3muGdiFXVujl94i,100630,Global,0,0.1991,pa,Panama,Latin America,CO,Kapo,ok,0,1,1,1
+Chris Brown,7bXgB6jMjp9ATFy66eO08Z,100484,Global,0,0.118,nz,New Zealand,Australasia,US,Chris Brown,ok,0,1,0,1
+FloyyMenor,7CvTknweLr9feJtRGrpDBy,99111,Global,1,0.2494,cl,Chile,Latin America,CL,FloyyMenor,ok,1,1,1,1
+aespa,6YVMFz59CuY7ngCxTxjpxE,99063,Regional,1,0.3638,kr,South Korea,Asia,KR,aespa,ok,1,1,1,1
+GIMS,0GOx72r5AAEKRGQFn3xqXK,97275,Regional,1,0.4703,fr,France,Europe,FR,GIMS,ok,1,1,1,1
+Zara Larsson,1Xylc3o4UrD53lo9CvFvVg,97137,Global,1,0.2154,se,Sweden,Europe,SE,Zara Larsson,ok,1,1,1,1
+Pritam,1wRPtKGflJrBx9BmLsSwlU,96394,Single-market,1,0.7647,in,India,Asia,IN,Pritam,ok,1,1,1,1
+Boza,2NfSBtmWe7oPw1EmetJVso,96382,Global,1,0.4894,pa,Panama,Latin America,PA,Boza,ok,1,1,1,1
+The Chainsmokers,69GGBxA162lTqCwzJG5jLp,95198,Global,0,0.0922,sg,Singapore,Asia,US,The Chainsmokers,ok,0,0,0,1
+Jay Chou,2elBjNSdBE2Y3f0j1mjrql,94166,Regional,1,0.5667,tw,Taiwan,Asia,TW,周杰倫,ok,1,1,1,1
+The Goo Goo Dolls,2sil8z5kiy4r76CRTXxBCA,94107,Global,0,0.0823,au,Australia,Australasia,US,Goo Goo Dolls,ok,0,1,0,1
+Yzomandias,721o1Z0J6jQupyzLt9RnEk,93673,Single-market,1,0.63,cz,Czechia,Europe,CZ,Yzomandias,ok,1,1,1,1
+TOQUEL,7AWAljMatr7bxddF4kWzXG,93418,Single-market,1,1.0,gr,Greece,Europe,,Toquel,no country on record,0,0,0,0
+Dominic Fike,6USv9qhCn6zfxlBQIYJ9qs,93020,Global,0,0.0768,au,Australia,Australasia,US,Dominic Fike,ok,0,1,0,1
+LISA,5L1lO4eRHmJ7a0Q6csE5cT,92919,Global,1,0.4263,th,Thailand,Asia,KR,LISA,ok,0,0,1,1
+The Police,5NGO30tJxFlKixkPSgXcFE,92810,Global,0,0.0546,sv,El Salvador,Latin America,GB,The Police,ok,0,0,0,1
+Central Cee,5H4yInM5zmHqpKIoMNAx4r,92738,Global,0,0.1745,gb,United Kingdom,Europe,GB,Central Cee,ok,1,1,1,1
+Gigi Perez,1iCnM8foFssWlPRLfAbIwo,90885,Global,0,0.0462,sg,Singapore,Asia,US,Gigi Perez,ok,0,0,0,1
+CKay,048LktY5zMnakWq7PTtFrz,90207,Global,0,0.079,ng,Nigeria,Sub-Saharan Africa,NG,CKay,ok,1,1,1,1
+Jack Harlow,2LIk90788K0zvyj2JJVwkJ,89473,Global,0,0.0746,us,United States,USA & Canada,US,Jack Harlow,ok,1,1,1,1
+Sia,5WUlDfRSoLAfcVSX1WnrxN,89246,Global,0,0.0997,no,Norway,Europe,AU,Sia,ok,0,0,0,1
+Shubh,5r3wPya2PpeTTsXsGhQU8O,89110,Single-market,1,0.6271,pk,Pakistan,Asia,,,no musicbrainz link,0,0,0,0
+Yandel,0eHQ9o50hj6ZDNBt6Ys1sD,89011,Global,0,0.0993,cl,Chile,Latin America,PR,Yandel,ok,0,0,0,0
+Becky G,4obzFoKoKRHIphyHzJ35G3,88794,Global,0,0.0811,es,Spain,Europe,US,Becky G,ok,0,0,0,1
+d4vd,5y8tKLUfMvliMe8IKamR32,87405,Global,0,0.1463,my,Malaysia,Asia,US,d4vd,ok,0,0,0,1
+Noah Kahan,2RQXRUsr4IW1f3mKyKsy4B,87222,Global,1,0.2511,ca,Canada,USA & Canada,US,Noah Kahan,ok,0,1,1,1
+Ninho,6Te49r3A6f5BiIgBRxH7FH,86613,Regional,1,0.6724,fr,France,Europe,FR,Ninho,ok,1,1,1,1
+Duki,1bAftSH8umNcGZ0uyV7LMg,85072,Regional,1,0.3329,ar,Argentina,Latin America,AR,Duki,ok,1,1,1,1
+Cigarettes After Sex,1QAJqy2dA3ihHBFIHRphZj,85019,Global,1,0.4062,sa,Saudi Arabia,Middle East & North Africa,US,Cigarettes After Sex,ok,0,0,0,1
+Jessica Shy,0CinAWYkte8opxVAPI3nMu,84939,Single-market,1,1.0,lt,Lithuania,Europe,LT,Jessica Shy,ok,1,1,1,1
+Gunna,2hlmm7s2ICUX0LVIhVFlZQ,84024,Global,0,0.1224,lu,Luxembourg,Europe,US,Gunna,ok,0,0,0,1
+Grupo Firme,1dKdetem2xEmjgvyymzytS,83899,Regional,1,0.3184,mx,Mexico,Latin America,MX,Grupo Firme,ok,1,1,1,1
+James Arthur,4IWBUUAFIplrNtaOHcJPRM,83895,Global,0,0.1899,my,Malaysia,Asia,GB,James Arthur,ok,0,0,0,1
+MC 張天賦,5tRk0bqMQubKAVowp35XtC,83607,Single-market,1,1.0,hk,Hong Kong,Asia,HK,MC 張天賦,ok,1,1,1,1
+Ravyn Lenae,5RTLRtXjbXI2lSXc6jxlAz,83589,Global,0,0.0414,nz,New Zealand,Australasia,US,Ravyn Lenae,ok,0,1,0,1
+IVE,6RHTUrRF63xao58xh9FXYJ,82718,Regional,1,0.2541,kr,South Korea,Asia,KR,IVE,ok,1,1,1,1
+Maroon 5,04gDigrS5kc9YWfZHwBETP,82651,Global,0,0.1027,sg,Singapore,Asia,US,Maroon 5,ok,0,0,0,1
+Ava Max,4npEfmQ6YuiwW1GpUmaq3F,82630,Global,0,0.0892,fi,Finland,Europe,US,Ava Max,ok,0,0,0,1
+Joji,3MZsBdqDrRTJihTHQrO6Dq,81841,Global,0,0.1844,my,Malaysia,Asia,US,Joji,ok,0,0,0,1
+Frank Ocean,2h93pZq0e7k5yf4dywlkpM,81439,Global,0,0.1408,nz,New Zealand,Australasia,US,Frank Ocean,ok,0,1,0,1
+Camila Cabello,4nDoRrQiYLoBzwC5BhVJzF,81023,Global,0,0.0411,sg,Singapore,Asia,US,Camila Cabello,ok,0,0,0,1
+Dalex,0KPX4Ucy9dk82uj4GpKesn,80766,Global,0,0.115,py,Paraguay,Latin America,PR,Dalex,ok,0,0,0,0
+Don Toliver,4Gso3d4CscCijv0lmajZWs,80550,Global,0,0.1907,us,United States,USA & Canada,US,Don Toliver,ok,1,1,1,1
+The Killers,0C0XlULifJtAgn6ZNCW2eu,80010,Global,0,0.1724,gb,United Kingdom,Europe,US,The Killers,ok,0,1,0,1
+Xavi,3Me35AWHCGqW4sZ7bWWJt1,79900,Regional,1,0.2032,mx,Mexico,Latin America,US,Xavi,ok,0,0,0,1
+Karan Aujla,6DARBhWbfcS9E4yJzcliqQ,79417,Regional,1,0.5395,pk,Pakistan,Asia,IN,Karan Aujla,ok,0,0,1,1
+PinkPantheress,78rUTD7y6Cy67W1RVzYs7t,78967,Global,0,0.0746,gb,United Kingdom,Europe,GB,PinkPantheress,ok,1,1,1,1
+back number,6rs1KAoQnFalSqSU4LTh8g,78961,Single-market,1,0.9943,jp,Japan,Asia,JP,back number,ok,1,1,1,1
+XXXTENTACION,15UsOTVnJzReFVN1VCnxy4,78851,Global,0,0.1322,us,United States,USA & Canada,US,XXXTENTACION,ok,1,1,1,1
+DESH,4dqqy9z09htrVsRiJpoQmw,78794,Single-market,1,0.9763,hu,Hungary,Europe,HU,DESH,ok,1,1,1,1
+Tame Impala,5INjqkS1o8h1imAzPqGZBb,78731,Global,0,0.0494,lt,Lithuania,Europe,AU,Tame Impala,ok,0,0,0,1
+JENNIE,250b0Wlc5Vk0CoUsaCY84M,78703,Global,0,0.1002,vn,Vietnam,Asia,KR,JENNIE,ok,0,0,1,1
+Asake,3a1tBryiczPAZpgoZN9Rzg,78458,Single-market,1,0.9979,ng,Nigeria,Sub-Saharan Africa,NG,Asake,ok,1,1,1,1
+姜濤,0DwdA5ZgTJcIQ2uIhc110D,78231,Single-market,1,1.0,hk,Hong Kong,Asia,HK,姜濤,ok,1,1,1,1
+Artemas,0PCCGZ0wGLizHt2KZ7hhA2,78214,Global,0,0.0706,lv,Latvia,Europe,GB,Artemas,ok,0,0,1,1
+David Kushner,33NVpKoXjItPwUJTMZIOiY,77995,Global,0,0.0772,no,Norway,Europe,US,David Kushner,ok,0,0,0,1
+Luke Combs,718COspgdWOnwOFpJHRZHS,77758,Regional,1,0.3904,ca,Canada,USA & Canada,US,Luke Combs,ok,0,1,1,1
+Mariah Carey,4iHNK0tOyZPYnBU7nGAgpQ,77618,Global,0,0.0993,mt,Malta,Europe,US,Mariah Carey,ok,0,0,0,1
+Lauv,5JZ7CnR6gTvEMKX4g70Amv,76175,Global,0,0.1815,sg,Singapore,Asia,US,Lauv,ok,0,0,0,1
+MEDUZA,0xRXCcSX89eobfrshSVdyu,76110,Global,0,0.0682,hu,Hungary,Europe,NO,Meduza,ok,0,0,1,1
+Steve Lacy,57vWImR43h4CaDao012Ofp,75339,Global,0,0.1789,us,United States,USA & Canada,US,Steve Lacy,ok,1,1,1,1
+Light,1UdbiTrv73Dp7F0s3OHmn2,75010,Single-market,1,1.0,gr,Greece,Europe,,Light,no country on record,0,0,0,0
+Milo j,19HM5j0ULGSmEoRcrSe5x3,74947,Global,1,0.2615,ar,Argentina,Latin America,AR,Milo j,ok,1,1,1,1
+Kygo,23fqKkggKUBHNkbKtXEls4,74822,Global,0,0.1531,no,Norway,Europe,NO,Kygo,ok,1,1,1,1
+Poshlaya Molly,0xByDfltDVpk6LDsUMHyI2,74699,Regional,1,0.6302,by,Belarus,Europe,UA,Пошлая Молли,ok,0,0,1,1
+Luck Ra,4kcQWQDK0u9AftVSpdrAgk,74208,Regional,1,0.4618,ar,Argentina,Latin America,AR,Luck Ra,ok,1,1,1,1
+Arijit Singh,4YRxDV8wJFPHPTeXepOstw,74075,Single-market,1,0.8222,in,India,Asia,IN,Arijit Singh,ok,1,1,1,1
+JHAYCO,6nVcHLIgY5pE2YCl8ubca1,73900,Global,0,0.1268,ve,Venezuela,Latin America,PR,Jhayco,ok,0,0,0,0
+Tones and I,2NjfBq1NflQcKSeiDooVjY,73530,Global,0,0.1834,au,Australia,Australasia,AU,Tones and I,ok,1,1,1,1
+Elley Duhé,67MNhiAICFY6Pwc2YxCO0K,73391,Global,0,0.0798,sk,Slovakia,Europe,US,Elley Duhé,ok,0,0,0,1
+W Sound,5uwa6tAMMfNbBFIHiI6NV4,72950,Global,0,0.1376,co,Colombia,Latin America,CO,W Sound,ok,1,1,1,1
+YOASOBI,64tJ2EAv1R6UaZqc4iOCyj,72868,Regional,1,0.7451,jp,Japan,Asia,JP,YOASOBI,ok,1,1,1,1
+Tyla,3SozjO3Lat463tQICI9LcE,72310,Global,0,0.1414,za,South Africa,Sub-Saharan Africa,ZA,Tyla,ok,1,1,1,1
+AP Dhillon,6LEG9Ld1aLImEFEVHdWNSB,71782,Regional,1,0.592,pk,Pakistan,Asia,CA,AP Dhillon,ok,0,0,0,1
+Zion & Lennox,21451j1KhjAiaYKflxBjr1,71482,Global,0,0.1171,cl,Chile,Latin America,PR,Zion & Lennox,ok,0,0,0,0
+Natanael Cano,0elWFr7TW8piilVRYJUe4P,71055,Regional,1,0.5742,mx,Mexico,Latin America,MX,Natanael Cano,ok,1,1,1,1
+Maria Becerra,1DxLCyH42yaHKGK3cl5bvG,70561,Regional,1,0.4772,ar,Argentina,Latin America,AR,María Becerra,ok,1,1,1,1
+Alleh,3DeOmVSmpv7WknXoo1OS8p,70333,Global,1,0.348,ve,Venezuela,Latin America,VE,Alleh,ok,1,1,1,1
+Michael Bublé,1GxkXlMwML1oSg5eLPiAz3,70230,Global,1,0.2005,mt,Malta,Europe,CA,Michael Bublé,ok,0,0,0,1
+Trueno,2x7PC78TmgqpEIjaGAZ0Oz,70147,Global,1,0.2325,ar,Argentina,Latin America,AR,Trueno,ok,1,1,1,1
+Julión Álvarez y su Norteño Banda,1bfl0AU8SqmLkElptOprhC,69747,Regional,1,0.347,mx,Mexico,Latin America,MX,Julión Álvarez y su Norteño Banda,ok,1,1,1,1
+Oscar Maydon,3l9G1G9MxH6DaRhwLklaf5,69603,Regional,1,0.4151,mx,Mexico,Latin America,MX,Óscar Maydon,ok,1,1,1,1
+Werenoi,3YBJLs7RqR0aPGBgU27nDh,69276,Regional,1,0.8523,fr,France,Europe,FR,WeRenoi,ok,1,1,1,1
+A$AP Rocky,13ubrt8QOOCPljQ2FL1Kca,68888,Global,0,0.1837,ro,Romania,Europe,US,A$AP Rocky,ok,0,0,0,1
+KATSEYE,3c0gDdb9lhnHGFtP4prQpn,68780,Global,0,0.0873,sg,Singapore,Asia,US,KATSEYE,ok,0,0,0,1
+Eric Chou,5fEQLwq1BWWQNR8GzhOIvi,68729,Regional,1,0.6079,tw,Taiwan,Asia,TW,周興哲,ok,1,1,1,1
+Lizzo,56oDRnqbIiwx4mymNEv7dS,68700,Global,0,0.0927,ie,Ireland,Europe,US,Lizzo,ok,0,1,0,1
+HUGEL,5PlfkPxwCpRRWQJBxCa0By,68359,Global,0,0.0747,de,Germany,Europe,FR,HUGEL,ok,0,0,1,1
+Black Eyed Peas,1yxSLGMDHlW21z4YXirZDS,68337,Global,0,0.0659,fr,France,Europe,US,Black Eyed Peas,ok,0,0,0,1
+Rvssian,1fctva4kpRbg2k3v7kwRuS,68212,Global,0,0.0801,pa,Panama,Latin America,JM,Rvssian,ok,0,0,0,0
+GAYLE,2VSHKHBTiXWplO8lxcnUC9,68050,Global,0,0.0345,at,Austria,Europe,US,GAYLE,ok,0,0,0,1
+Stormy,5Do9u0GoN4gFn6Nk8NGDhh,67887,Single-market,1,1.0,ma,Morocco,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Emilia,0AqlFI0tz2DsEoJlKSIiT9,66964,Regional,1,0.4488,uy,Uruguay,Latin America,AR,Emilia,ok,0,1,1,1
+Anson Lo 盧瀚霆,2G4Ntbg3dYqkUAGrMUZ0U7,66957,Single-market,1,1.0,hk,Hong Kong,Asia,HK,Anson Lo,ok,1,1,1,1
+Tzanca Uraganu,5h0wBmd25qPcGSInl3dp66,66726,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+Eden Hason,6uQl3gu1AIXyvqCAxnc2q4,66144,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,עדן חסון,ok,1,1,1,1
+Wham!,5lpH0xAS4fVfLkACg9DAuM,62468,Global,0,0.0598,mt,Malta,Europe,GB,Wham!,ok,0,0,1,1
+Charli xcx,25uiPmTg16RbhZWAqwLBy5,62336,Global,0,0.1204,gb,United Kingdom,Europe,GB,Charli xcx,ok,1,1,1,1
+Queen,1dfeR4HaWDbWqFHLkxsg1d,62019,Global,0,0.0584,cz,Czechia,Europe,GB,Queen,ok,0,0,1,1
+Neton Vega,6pV5zH2LzjOUHaAvENdMMa,61996,Regional,1,0.3367,mx,Mexico,Latin America,MX,Neton Vega,ok,1,1,1,1
+Nublu,2cNMMulo6S2a0tHrwX2s6i,61870,Single-market,1,0.991,ee,Estonia,Europe,EE,nublu,ok,1,1,1,1
+Taiu,5szJHKg5xeUlQ9pTqzdpic,61265,Global,0,0.0977,co,Colombia,Latin America,AR,Taiu,ok,0,1,1,1
+Joel Corry,6DgP9otnZw5z6daOntINxp,60914,Global,0,0.1676,ie,Ireland,Europe,GB,Joel Corry,ok,0,1,1,1
+Henrique & Juliano,3p7PcrEHaaKLJnPUGOtRlT,60691,Single-market,1,0.9951,br,Brazil,Latin America,BR,Henrique & Juliano,ok,1,1,1,1
+Osher Cohen,2LUB7PhWK2j2obgSTeD3GN,60409,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,אושר כהן,ok,1,1,1,1
+Oliver Tree,6TLwD7HPWuiOzvXEa3oCNe,60072,Global,0,0.0503,ee,Estonia,Europe,US,Oliver Tree,ok,0,0,0,1
+Shaboozey,3y2cIKLjiOlp1Np37WiUdH,59976,Global,0,0.1172,ca,Canada,USA & Canada,US,Shaboozey,ok,0,1,1,1
+陳卓賢 Ian,1qW9Pi35NXnu7Q8KWyVYe6,59763,Single-market,1,1.0,hk,Hong Kong,Asia,HK,Ian,ok,1,1,1,1
+Burna Boy,3wcj11K77LjEY1PkEazffa,59159,Regional,1,0.6691,ng,Nigeria,Sub-Saharan Africa,NG,Burna Boy,ok,1,1,1,1
+Marc Seguí,5FQ8tBUtIamA2hRtatrYUF,59136,Global,0,0.1161,bo,Bolivia,Latin America,ES,Marc Seguí,ok,0,1,0,1
+cassö,5wCmhq5J2hPwL2r0eKurxn,59123,Global,0,0.0602,de,Germany,Europe,GB,cassö,ok,0,0,1,1
+Justin Quiles,14zUHaJZo1mnYtn6IBRaRP,58824,Global,0,0.0885,es,Spain,Europe,PR,Justin Quiles,ok,0,0,0,0
+SNIK,6wN4QyhoM6fN49kEB25rnl,58630,Single-market,1,1.0,gr,Greece,Europe,GR,SNIK,ok,1,1,1,1
+Avicii,1vCWHaC5f2uS3yhpwWbIA6,57960,Global,0,0.0853,se,Sweden,Europe,SE,Avicii,ok,1,1,1,1
+Pitbull,0TnOYISbd1XYRBk9myaseg,57952,Global,0,0.1072,pl,Poland,Europe,US,Pitbull,ok,0,0,0,1
+Lil Uzi Vert,4O15NlyKLIASxsJ0PrXPfz,57733,Global,1,0.2375,us,United States,USA & Canada,US,Lil Uzi Vert,ok,1,1,1,1
+Rack,6YYOTK6Qyv6PuFipPxCCoe,57464,Single-market,1,1.0,gr,Greece,Europe,GR,Rack,ok,1,1,1,1
+Natasha Bedingfield,7o95ZoZt5ZYn31e9z1Hc0a,57172,Global,0,0.1005,de,Germany,Europe,GB,Natasha Bedingfield,ok,0,0,1,1
+Lola Young,67FB4n52MgexGQIG8s0yUH,57136,Global,0,0.0794,gb,United Kingdom,Europe,GB,Lola Young,ok,1,1,1,1
+Official HIGE DANdism,5Vo1hnCRmCM6M4thZCInCj,56968,Single-market,1,0.9886,jp,Japan,Asia,JP,Official髭男dism,ok,1,1,1,1
+Lana Del Rey,00FQb4jTyendYWaN8pK0wa,56928,Global,0,0.1305,sa,Saudi Arabia,Middle East & North Africa,US,Lana Del Rey,ok,0,0,0,1
+Katy Perry,6jJ0s89eD6GaHleKKya26X,56825,Global,0,0.0668,cz,Czechia,Europe,US,Katy Perry,ok,0,0,0,1
+Stephen Sanchez,5XKFrudbV4IiuE5WuTPRmT,56790,Global,0,0.0861,my,Malaysia,Asia,US,Stephen Sanchez,ok,0,0,0,1
+Khalid,6LuN9FCkKOj5PcnpouEgny,56788,Global,0,0.0923,us,United States,USA & Canada,US,Khalid,ok,1,1,1,1
+Dean Lewis,3QSQFmccmX81fWCUSPTS7y,56463,Global,0,0.1366,au,Australia,Australasia,AU,Dean Lewis,ok,1,1,1,1
+Jul,3IW7ScrzXmPvZhB27hmfgy,55962,Single-market,1,0.8238,fr,France,Europe,FR,Jul,ok,1,1,1,1
+One Direction,4AK6F7OLvEQ5QYCBNiQWHq,55670,Global,1,0.2395,us,United States,USA & Canada,GB,One Direction,ok,0,1,0,1
+Jere Klein,35oGZihZclGoTVuICPXRP9,55661,Regional,1,0.7104,cl,Chile,Latin America,CL,Jere Klein,ok,1,1,1,1
+TWICE,7n2Ycct7Beij7Dj7meI4X0,55466,Regional,1,0.224,jp,Japan,Asia,KR,TWICE,ok,0,0,1,1
+Mitski,2uYWxilOVlUdk4oV9DvwqK,55125,Global,0,0.0768,sa,Saudi Arabia,Middle East & North Africa,US,Mitski,ok,0,0,0,1
+Saja Boys,0BJ2EjOqcfgFvlZXNKrNbE,54851,Global,0,0.0508,sg,Singapore,Asia,,Saja Boys,no country on record,0,0,0,0
+BLOK3,1GMwSpFzrLd12jUX15bHB6,54784,Single-market,1,0.9158,tr,Turkiye,Europe,,BLOK3,no country on record,0,0,0,0
+Nio Garcia,5hdhHgpxyniooUiQVaPxQ0,54737,Global,0,0.096,cl,Chile,Latin America,PR,Nio García,ok,0,0,0,0
+Atif Aslam,2oSONSC9zQ4UonDKnLqksx,54399,Single-market,1,0.5456,in,India,Asia,PK,Atif Aslam,ok,0,0,1,1
+Kate Bush,1aSxMhuvixZ8h9dK9jIDwL,54320,Global,0,0.0539,gb,United Kingdom,Europe,GB,Kate Bush,ok,1,1,1,1
+Myles Smith,3bO19AOone0ubCsfDXDtYt,54316,Global,0,0.1283,nl,Netherlands,Europe,GB,Myles Smith,ok,0,0,1,1
+Labrinth,2feDdbD5araYcm6JhFHHw7,53672,Global,0,0.0889,lv,Latvia,Europe,GB,Labrinth,ok,0,0,1,1
+21 Savage,1URnnhqYAYcrqrcwql10ft,53658,Global,0,0.1323,ca,Canada,USA & Canada,US,21 Savage,ok,0,1,1,1
+Wegz,4BKC2HOGEqtYz2Xbgp9N1q,53289,Single-market,1,0.9746,eg,Egypt,Middle East & North Africa,EG,Wegz,ok,1,1,1,1
+Nicky Jam,1SupJlEpv7RS2tPNRaHViT,52941,Global,0,0.0786,pa,Panama,Latin America,PR,Nicky Jam,ok,0,0,0,0
+Tony Dize,3LKXWvXFWrkwUzJWxzwVpW,52800,Regional,0,0.1511,sv,El Salvador,Latin America,PR,Tony Dize,ok,0,0,0,0
+Pashanim,34LetYSjEuG2fBb4Z8PwPg,52748,Regional,1,0.5793,de,Germany,Europe,DE,Pashanim,ok,1,1,1,1
+EsDeeKid,0EyhkwP3UnwGFBy6xwKjSy,52556,Global,0,0.1325,lt,Lithuania,Europe,GB,EsDeeKid,ok,0,0,1,1
+TV Girl,0Y6dVaC9DZtPNH4591M42W,52206,Regional,0,0.1803,lt,Lithuania,Europe,US,TV Girl,ok,0,0,0,1
+Jonas Brothers,7gOdHgIoIKoe4i9Tta6qdD,52125,Global,0,0.0617,us,United States,USA & Canada,US,Jonas Brothers,ok,1,1,1,1
+Mau y Ricky,2wkoKEfS6dXwThbyTnZWFU,52057,Global,0,0.1188,uy,Uruguay,Latin America,VE,Mau y Ricky,ok,0,1,1,1
+DJ Snake,540vIaP2JwjQb9dm3aArA4,51827,Global,0,0.0476,fr,France,Europe,FR,DJ Snake,ok,1,1,1,1
+Tuna,17pbOSPIn3lmY0vHhOlKGL,51600,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,טונה,ok,1,1,1,1
+Ruth B.,2WzaAvm2bBCf4pEhyuDgCY,51505,Global,0,0.1346,my,Malaysia,Asia,CA,Ruth B.,ok,0,0,0,1
+Journey,0rvjqX7ttXeg3mTy8Xscbt,51173,Global,0,0.1443,nz,New Zealand,Australasia,US,Journey,ok,0,1,0,1
+Anuv Jain,4gdMJYnopf2nEUcanAwstx,50975,Regional,1,0.4944,pk,Pakistan,Asia,IN,Anuv Jain,ok,0,0,1,1
+Ke Personajes,06Q5VlSAku57lFzyME3HrM,50714,Regional,1,0.407,ar,Argentina,Latin America,AR,Ke Personajes,ok,1,1,1,1
+Vaundy,2IUl3m1H1EQ7QfNbNWvgru,50694,Single-market,1,0.9749,jp,Japan,Asia,JP,Vaundy,ok,1,1,1,1
+Kenshi Yonezu,1snhtMLeb2DYoMOcVbb8iB,50375,Regional,1,0.7309,jp,Japan,Asia,JP,米津玄師,ok,1,1,1,1
+Disco Lines,5Kmr0b3ip8g9P2i0dLTC3Z,50252,Global,0,0.0518,au,Australia,Australasia,US,Disco Lines,ok,0,1,0,1
+Gazo,5gqmbbfjcikQBzPB5Hv13I,50180,Regional,1,0.5042,fr,France,Europe,FR,Gazo,ok,1,1,1,1
+Geolier,27LlKWxS3KXW7RRAxN5S8s,50065,Single-market,1,0.9968,it,Italy,Europe,IT,Geolier,ok,1,1,1,1
+Ovy On The Drums,3m5qlPf2OkihLz3dRYnkPA,49903,Global,0,0.1136,cl,Chile,Latin America,CO,Ovy on the Drums,ok,0,1,1,1
+(G)I-DLE,2AfmfGFbe0A0WsTYm0SDTx,49895,Regional,1,0.2956,tw,Taiwan,Asia,KR,i‐dle,ok,0,0,1,1
+Big One,2OhUNb01gLwygOizYvTm0e,49713,Regional,1,0.303,ar,Argentina,Latin America,AR,Big One,ok,1,1,1,1
+24kGoldn,6fWVd57NKTalqvmjRd2t8Z,49643,Global,0,0.0806,ca,Canada,USA & Canada,US,24kGoldn,ok,0,1,1,1
+El Bogueto,3S9Hg7sRKhmtWunFZ2yAYP,49572,Global,0,0.0964,mx,Mexico,Latin America,,El Bogueto,no country on record,0,0,0,0
+RAVA,6ocuMBOl5OFS3AViv3DnG6,49450,Single-market,1,1.0,ro,Romania,Europe,RO,RAVA,ok,1,1,1,1
+P T K,5iYtjtFv6SvHX95ny4fVEz,49378,Single-market,1,0.6859,cz,Czechia,Europe,,,no musicbrainz link,0,0,0,0
+Calle 24,6dLuQ5qXxIuWc5urxfIiZR,49325,Global,1,0.3505,mx,Mexico,Latin America,MX,Calle 24,ok,1,1,1,1
+Conan Gray,4Uc8Dsxct0oMqx0P6i60ea,49306,Global,1,0.2336,sg,Singapore,Asia,US,Conan Gray,ok,0,0,0,1
+Miguel,360IAlyVv4PCEVjgyMZrxK,49263,Global,0,0.1653,za,South Africa,Sub-Saharan Africa,US,Miguel,ok,0,1,0,1
+Rosa Linn,46xBNx0j6cwY6sD9LgMTm1,49178,Global,0,0.0697,sa,Saudi Arabia,Middle East & North Africa,AM,Rosa Linn,ok,0,0,0,0
+Bakr,5TZ0uM0InXX4LtI8hTsXlv,49136,Single-market,1,1.0,kz,Kazakhstan,Asia,,,no musicbrainz link,0,0,0,0
+Ian,0GoJXmDr5UBG8ValCZe4om,48975,Single-market,1,1.0,ro,Romania,Europe,RO,Ian,ok,1,1,1,1
+Mata,0MIG6gMcQTSvFbKvUwK0id,48970,Single-market,1,1.0,pl,Poland,Europe,PL,Mata,ok,1,1,1,1
+JVKE,164Uj4eKjl6zTBKfJLFKKK,48963,Global,0,0.1077,my,Malaysia,Asia,US,JVKE,ok,0,0,0,1
+Semicenk,1CcZoULzFHa8Uhwo6OlQcp,48934,Single-market,1,0.9985,tr,Turkiye,Europe,TR,Semicenk,ok,1,1,1,1
+Kenya Grace,7uMDnSZyUYNBPLhPMNuaM2,48834,Global,0,0.0471,ee,Estonia,Europe,GB,Kenya Grace,ok,0,0,1,1
+Beton.Hofi,5x9gQC3VztdH5mQO5EEi9y,48564,Single-market,1,1.0,hu,Hungary,Europe,HU,Beton.Hofi,ok,1,1,1,1
+El Alfa,2oQX8QiMXOyuqbcZEFsZfm,48508,Single-market,1,0.6643,do,Dominican Republic,Latin America,DO,El Alfa,ok,1,1,1,1
+Reik,0vR2qb8m9WHeZ5ByCbimq2,48433,Global,0,0.1031,bo,Bolivia,Latin America,MX,Reik,ok,0,1,1,1
+Big Baby Tape,5NMwoStnfHT4LdETlJSwDT,47847,Regional,1,0.3141,by,Belarus,Europe,RU,Big Baby Tape,ok,0,1,1,1
+Adam Port,2loEsOijJ6XiGzWYFXMIRk,47681,Global,0,0.0846,ch,Switzerland,Europe,DE,Adam Port,ok,0,1,1,1
+Sean Paul,3Isy6kedDrgPYoTS1dazA9,47490,Global,0,0.045,ch,Switzerland,Europe,JM,Sean Paul,ok,0,0,0,0
+WizTheMc,3ebS2RuCq8QeLyndUDmgB5,47324,Global,0,0.0694,ch,Switzerland,Europe,DE,WizTheMc,ok,0,1,1,1
+Luciano,3CJKkU0XuElRT1z8rEtIYg,47302,Regional,1,0.4053,de,Germany,Europe,DE,Luciano,ok,1,1,1,1
+Tory Lanez,2jku7tDXc6XoB6MO2hFuqg,47298,Global,1,0.2592,ca,Canada,USA & Canada,CA,Tory Lanez,ok,1,1,1,1
+Yng Lvcas,1NNRWkhwmcXRimFYSBpB1y,47220,Global,0,0.1015,mx,Mexico,Latin America,MX,Yng Lvcas,ok,1,1,1,1
+Empire Of The Sun,67hb7towEyKvt5Z8Bx306c,47214,Global,0,0.1114,lv,Latvia,Europe,AU,Empire of the Sun,ok,0,0,0,1
+ILLIT,36cgvBn0aadzOijnjjwqMN,46947,Global,1,0.3273,kr,South Korea,Asia,KR,ILLIT,ok,1,1,1,1
+Troye Sivan,3WGpXCj9YhhfX11TToZcXP,46860,Regional,0,0.1147,au,Australia,Australasia,AU,Troye Sivan,ok,1,1,1,1
+Ofenbach,4AKwRarlmsUlLjIwt38NLw,46727,Global,0,0.1956,fr,France,Europe,FR,Ofenbach,ok,1,1,1,1
+Sơn Tùng M-TP,5dfZ5uSmzR7VQK0udbAVpf,46683,Single-market,1,1.0,vn,Vietnam,Asia,VN,Sơn Tùng M-TP,ok,1,1,1,1
+Jaymes Young,6QrQ7OrISRYIfS5mtacaw2,46484,Global,0,0.0422,sa,Saudi Arabia,Middle East & North Africa,US,Jaymes Young,ok,0,0,0,1
+Draganov,2g8Pu5gVtDpkYGsP3RLepJ,46433,Single-market,1,1.0,ma,Morocco,Middle East & North Africa,MA,Draganov,ok,1,1,1,1
+Rammstein,6wWVKhxIU2cEi0K81v7HvP,46160,Regional,0,0.1331,bg,Bulgaria,Europe,DE,Rammstein,ok,0,0,1,1
+Los Angeles Azules,0ZCO8oVkMj897cKgFH7fRW,46139,Regional,1,0.2457,bo,Bolivia,Latin America,MX,Los Ángeles Azules,ok,0,1,1,1
+Anitta,7FNnA9vBm6EKceENgCGRMb,45971,Global,1,0.3777,br,Brazil,Latin America,BR,Anitta,ok,1,1,1,1
+RAF Camora,0Dvx6p8JDyzeOPGmaCIH1L,45870,Regional,1,0.5912,at,Austria,Europe,AT,RAF Camora,ok,1,1,1,1
+Damso,2UwqpfQtNuhBwviIC0f2ie,45777,Regional,1,0.3696,fr,France,Europe,BE,Damso,ok,0,1,1,1
+Plutónio,39HJXjH5hKcCzaU0g6mv8G,45729,Single-market,1,1.0,pt,Portugal,Europe,PT,Plutonio,ok,1,1,1,1
+Jombriel,3Y9A8EQQtWU8RStiTlzErv,45683,Global,1,0.3452,ec,Ecuador,Latin America,EC,Jombriel,ok,1,1,1,1
+Sfera Ebbasta,23TFHmajVfBtlRx5MXqgoz,45314,Single-market,1,0.9624,it,Italy,Europe,IT,Sfera Ebbasta,ok,1,1,1,1
+Swedish House Mafia,1h6Cn3P4NGzXbaXidqURXs,45209,Global,0,0.1938,se,Sweden,Europe,SE,Swedish House Mafia,ok,1,1,1,1
+Pogány Induló,7JOS2dpikWR1qxVZfLbKju,45206,Single-market,1,1.0,hu,Hungary,Europe,HU,Pogány Induló,ok,1,1,1,1
+Sachin-Jigar,1mBydYMVBECdDmMfE2sEUO,45071,Regional,1,0.7729,in,India,Asia,IN,Sachin‐Jigar,ok,1,1,1,1
+Lunay,47MpMsUfWtgyIIBEFOr4FE,44858,Global,0,0.0998,cl,Chile,Latin America,PR,Lunay,ok,0,0,0,0
+Cardi B,4kYSro6naA4h99UJvo89HB,44801,Global,0,0.0612,us,United States,USA & Canada,US,Cardi B,ok,1,1,1,1
+The Walters,027TpXKGwdXP7iwbjUSpV8,44741,Global,0,0.1397,ph,Philippines,Asia,US,The Walters,ok,0,0,0,1
+Halsey,26VFTg2z8YR0cCuwLzESi2,44726,Global,0,0.0591,au,Australia,Australasia,US,Halsey,ok,0,1,0,1
+AYLIVA,2rEVnwCPBeGkWMv425KoG1,44368,Regional,1,0.5803,de,Germany,Europe,DE,AYLIVA,ok,1,1,1,1
+James Hype,43BxCL6t4c73BQnIJtry5v,44239,Global,0,0.0978,de,Germany,Europe,GB,James Hype,ok,0,0,1,1
+Aimyon,5kVZa4lFUmAQlBogl1fkd6,44172,Single-market,1,0.9924,jp,Japan,Asia,JP,あいみょん,ok,1,1,1,1
+Jason Derulo,07YZf4WDAMNwqr4jfgOZ8y,44099,Global,0,0.0832,ch,Switzerland,Europe,US,Jason Derulo,ok,0,0,0,1
+DaBaby,4r63FhuTkUYltbVAg5TQnk,43976,Global,1,0.2113,us,United States,USA & Canada,US,DaBaby,ok,1,1,1,1
+Radiohead,4Z8W4fKeB5YxbusRsdQVPb,43920,Global,0,0.1279,sa,Saudi Arabia,Middle East & North Africa,GB,Radiohead,ok,0,0,0,1
+Gilli,2KbikmQKGiUPR2ARs1h0sq,43808,Single-market,1,1.0,dk,Denmark,Europe,DK,Gilli,ok,1,1,1,1
+Nicki Minaj,0hCNtLu0JehylgoiP8L4Gh,43637,Global,0,0.0751,ca,Canada,USA & Canada,US,Nicki Minaj,ok,0,1,1,1
+BoyWithUke,1Cd373x8qzC7SNUg5IToqp,43476,Global,0,0.05,cz,Czechia,Europe,US,BoyWithUke,ok,0,0,0,1
+FACE,2z20q6EEfm6w6PiIKsgtb3,43374,Regional,1,0.3741,ua,Ukraine,Europe,RU,FACE,ok,0,0,1,1
+NIKI,2kxP07DLgs4xlWz8YHlvfh,43324,Regional,1,0.3725,ph,Philippines,Asia,ID,NIKI,ok,0,0,1,1
+Diljit Dosanjh,2FKWNmZWDBZR4dE5KX4plR,43194,Single-market,1,0.4999,in,India,Asia,IN,Diljit Dosanjh,ok,1,1,1,1
+Young Miko,3qsKSpcV3ncke3hw52JSMB,43161,Global,0,0.1294,ve,Venezuela,Latin America,PR,Young Miko,ok,0,0,0,0
+Hov1,68dW5BU6sdVNf099EylxEt,42993,Single-market,1,0.9901,se,Sweden,Europe,SE,Hov1,ok,1,1,1,1
+5MIINUST,6acByqWJeuaM0TX5VoY6an,42855,Single-market,1,0.9956,ee,Estonia,Europe,EE,5MIINUST,ok,1,1,1,1
+Brenda Lee,4cPHsZM98sKzmV26wlwD2W,42832,Global,0,0.0737,mt,Malta,Europe,US,Brenda Lee,ok,0,0,0,1
+UZI,51DevdOxIJin6DB1FXJpD1,42686,Single-market,1,1.0,tr,Turkiye,Europe,TR,UZI,ok,1,1,1,1
+Tego Calderón,3SUT1jjM5hzZj9TLfLZGIP,42253,Regional,0,0.1666,sv,El Salvador,Latin America,PR,Tego Calderón,ok,0,0,0,0
+ACRAZE,4pnp4w9g30yLfVIAFnZMRd,42102,Global,0,0.0516,be,Belgium,Europe,US,ACRAZE,ok,0,0,0,1
+Humlan Djojj,73nQT8Arf05XV666SlvrVQ,41956,Single-market,1,1.0,se,Sweden,Europe,,,no musicbrainz link,0,0,0,0
+BABYMONSTER,1SIocsqdEefUTE6XKGUiVS,41482,Regional,1,0.3594,tw,Taiwan,Asia,KR,BABYMONSTER,ok,0,0,1,1
+Odeya,28jEBK1RysfSUBHFofFflA,41413,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,אודיה,ok,1,1,1,1
+Tobias Rahim,1w2fVGZN37TieWhlqS8UwB,41384,Single-market,1,0.9362,dk,Denmark,Europe,DK,Tobias Rahim,ok,1,1,1,1
+Bonez MC,1aS5tqEs9ci5P9KD9tZWa6,41273,Regional,1,0.3315,at,Austria,Europe,DE,Bonez MC,ok,0,1,1,1
+Dzsúdló,3PMRY3PR5xAe5UpRfPPuaG,41260,Single-market,1,1.0,hu,Hungary,Europe,HU,Dzsúdló,ok,1,1,1,1
+Kings of Leon,2qk9voo8llSGYcZ6xrBzKx,41030,Global,1,0.2664,nz,New Zealand,Australasia,US,Kings of Leon,ok,0,1,0,1
+Seyi Vibez,4zmZ8lVLzGc84S4v2B1rLx,40943,Single-market,1,1.0,ng,Nigeria,Sub-Saharan Africa,GH,Seyi Vibez,ok,0,0,0,0
+Selena Gomez,0C8ZW7ezQVs4URX5aX7Kqx,40843,Global,0,0.0345,sg,Singapore,Asia,US,Selena Gomez,ok,0,0,0,1
+Arthur Nery,7uDdl5V5AETSFY7K3muu22,40795,Single-market,1,0.9436,ph,Philippines,Asia,PH,Arthur Nery,ok,1,1,1,1
+ROA,4cYbf45YbZptNISnhay0xH,40701,Regional,1,0.2216,ve,Venezuela,Latin America,PR,ROA,ok,0,0,0,0
+Soolking,0GgY7hjMoGDsX8ZDe2mwds,40600,Regional,1,0.3474,fr,France,Europe,DZ,Soolking,ok,0,0,0,0
+Terence Lam,3tvtGR8HzMHDbkLeZrFiBI,40509,Single-market,1,1.0,hk,Hong Kong,Asia,HK,林家謙,ok,1,1,1,1
+Tamer Ashour,5rCq30EbJ3DfZPKybGZj8F,40395,Single-market,1,0.9575,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Tommy Richman,1WaFQSHVGZQJTbf0BdxdNo,40335,Global,0,0.0679,nz,New Zealand,Australasia,US,Tommy Richman,ok,0,1,0,1
+dhruv,70NcAr4ZtA3FAqU16iQZSb,40273,Regional,0,0.1748,ph,Philippines,Asia,,dhruv,no country on record,0,0,0,0
+Dasha,7Ez6lTtSMjMf2YSYpukP1I,40149,Global,0,0.0862,ca,Canada,USA & Canada,US,Dasha,ok,0,1,1,1
+Ben&Ben,4DAcJXcjX0zlQAZAPAx4Zb,40117,Single-market,1,0.9793,ph,Philippines,Asia,PH,Ben&Ben,ok,1,1,1,1
+Mahalini,3wOsYKZM0zcKNasi3I7fP4,40022,Single-market,1,0.6489,id,Indonesia,Asia,,,no musicbrainz link,0,0,0,0
+Bobby Helms,38EmEgXkgK51MT2tPY0EoC,39873,Global,0,0.0825,mt,Malta,Europe,US,Bobby Helms,ok,0,0,0,1
+Dei V,2YRyPiW98bpkARAS4B3OQP,39856,Regional,1,0.3675,es,Spain,Europe,PR,Dei V,ok,0,0,0,0
+Lil Tecca,4Ga1P7PMIsmqEZqhYZQgDo,39654,Global,0,0.1562,ca,Canada,USA & Canada,US,Lil Tecca,ok,0,1,1,1
+Toto,0PFtn5NtBbbUNbU9EAmIWF,39559,Global,0,0.1502,nl,Netherlands,Europe,US,Toto,ok,0,0,0,1
+Pil C,2U1l35agymGrBDFeMIxVLG,39469,Single-market,1,0.55,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+Aya Nakamura,7IlRNXHjoOCgEAWN5qYksg,39380,Regional,1,0.2986,fr,France,Europe,FR,Aya Nakamura,ok,1,1,1,1
+Eslabon Armado,0XeEobZplHxzM9QzFQWLiR,39365,Global,0,0.1332,mx,Mexico,Latin America,US,Eslabón Armado,ok,0,0,0,1
+Galena,5M7RMcbgYy45XzC51HU355,39282,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Галена,ok,1,1,1,1
+Young Cister,0Yg29FX1M4ayqjXs0ttZFq,39256,Global,1,0.3993,cl,Chile,Latin America,CL,Young Cister,ok,1,1,1,1
+Apache 207,1qQLhymHXFPtP5U8KNKsm6,39108,Regional,1,0.5732,de,Germany,Europe,DE,Apache 207,ok,1,1,1,1
+La T y La M,1FxPMQ9A0882eNDx3ZkD6B,39040,Regional,1,0.5446,ar,Argentina,Latin America,AR,La T y La M,ok,1,1,1,1
+Lil Peep,2kCcBybjl3SAtIcwdWpUe3,38921,Global,1,0.3187,sk,Slovakia,Europe,US,Lil Peep,ok,0,0,0,1
+SAINt JHN,0H39MdGGX6dbnnQPt6NQkZ,38892,Global,0,0.0544,ee,Estonia,Europe,GY,SAINt JHN,ok,0,0,0,0
+j-hope,0b1sIQumIAsNbqAoIClSpy,38666,Global,0,0.1211,kr,South Korea,Asia,KR,j‐hope,ok,1,1,1,1
+Hindia,51kyrUsAVqUBcoDEMFkX12,38642,Single-market,1,0.9531,id,Indonesia,Asia,ID,Hindia,ok,1,1,1,1
+Kidd Voodoo,10VBp06W8NIgMW4JruLCC4,38595,Single-market,1,0.9509,cl,Chile,Latin America,CL,Kidd Voodoo,ok,1,1,1,1
+CYRIL,11kt6ggsdxvI8MhyeSMKom,38446,Global,0,0.1163,nl,Netherlands,Europe,AU,CYRIL,ok,0,0,0,1
+benny blanco,5CiGnKThu5ctn9pBxv7DGa,38335,Global,0,0.0356,au,Australia,Australasia,US,benny blanco,ok,0,1,0,1
+Mark Ambor,11p2E654TTU8e0nZWBR4AL,38287,Global,0,0.1318,nl,Netherlands,Europe,US,Mark Ambor,ok,0,0,0,1
+Shiva,2K5nCggbhSZ00YCYP5qkZS,38151,Single-market,1,1.0,it,Italy,Europe,IT,Shiva,ok,1,1,1,1
+Meghan Trainor,6JL8zeS1NmiOftqZTRgdTz,37923,Global,0,0.0588,mt,Malta,Europe,US,Meghan Trainor,ok,0,0,0,1
+Isac Elliot,3aD9K1zaLQ3G7yp9XV5E4D,37878,Single-market,1,1.0,fi,Finland,Europe,FI,Isac Elliot,ok,1,1,1,1
+Alec Benjamin,5IH6FPUwQTxPSXurCrcIov,37853,Global,0,0.1228,sa,Saudi Arabia,Middle East & North Africa,US,Alec Benjamin,ok,0,0,0,1
+Manuel,1O4dvMoyQSIClCii6DSai8,37769,Single-market,1,1.0,hu,Hungary,Europe,HU,Manuel,ok,1,1,1,1
+Polimá Westcoast,768O5GliF0bqscyghggrbE,37766,Global,1,0.3279,cl,Chile,Latin America,CL,Polimá WestCoast,ok,1,1,1,1
+¥$,4xPQFgDA5M2xa0ZGo5iIsv,37720,Global,0,0.1833,ee,Estonia,Europe,US,¥$,ok,0,0,0,1
+Alan Walker,7vk5e3vY1uw9plTHJAMwjN,37553,Regional,1,0.3331,no,Norway,Europe,NO,Alan Walker,ok,1,1,1,1
+Lvbel C5,0V2oXYR7DtrZAEFeILRW2r,37519,Single-market,1,0.9504,tr,Turkiye,Europe,TR,Lvbel C5,ok,1,1,1,1
+Fujii Kaze,6bDWAcdtVR3WHz2xtiIPUi,37354,Single-market,1,0.5167,jp,Japan,Asia,JP,藤井風,ok,1,1,1,1
+Peer Tasi,24HI9hevLjIQtj7xp2CeHs,37248,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,פאר טסי,ok,1,1,1,1
+Tulus,2iDVt6mFbtbDEZG5ax0dTi,37209,Single-market,1,0.9777,id,Indonesia,Asia,ID,Tulus,ok,1,1,1,1
+Trannos,6WzxopGY3sy97IeNFaDELc,37152,Single-market,1,1.0,gr,Greece,Europe,,Trannos,no country on record,0,0,0,0
+iñigo quintero,0jbo7KFNMiIkfBR6ih0yhm,37103,Global,0,0.0784,es,Spain,Europe,ES,Íñigo Quintero,ok,1,1,1,1
+V:RGO,556XyBuO17TCo0Bviw5nCW,37026,Single-market,1,1.0,bg,Bulgaria,Europe,BG,V:RGO,ok,1,1,1,1
+FIFTY FIFTY,4GJ6xDCF5jaUqD6avOuQT6,36848,Global,0,0.0921,sg,Singapore,Asia,KR,FIFTY FIFTY,ok,0,0,1,1
+PLK,3DCWeG2J1fZeu0Oe6i5Q6m,36836,Single-market,1,0.7749,fr,France,Europe,FR,PLK,ok,1,1,1,1
+Gorillaz,3AA28KZvwAUcZuOKwyblJQ,36589,Global,0,0.0645,gb,United Kingdom,Europe,GB,Gorillaz,ok,1,1,1,1
+Ramy Sabry,5LtHZB7vU02HtNoOzNcVhc,36295,Single-market,1,0.8688,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Ravid Plotnik,2JQK9mzxqKz16lSgICHDTx,36170,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,רביד פלוטניק,ok,1,1,1,1
+優里,0ixzjrK1wkN2zWBXt3VW3W,36109,Single-market,1,0.9732,jp,Japan,Asia,JP,優里,ok,1,1,1,1
+Marwan Pablo,56chSp36PsMhpQvUn1kdR3,36109,Single-market,1,1.0,eg,Egypt,Middle East & North Africa,EG,Marwan Pablo,ok,1,1,1,1
+Nik Tendo,6gvVFtkTV4OCyQSCzGgU1h,35992,Single-market,1,0.5777,cz,Czechia,Europe,,,no musicbrainz link,0,0,0,0
+Babasha,1Iq14y98EVmnXUah4ldJnl,35944,Single-market,1,1.0,ro,Romania,Europe,RO,Babasha,ok,1,1,1,1
+Dean Martin,49e4v89VmlDcFCMyDv9wQ9,35733,Global,0,0.1913,mt,Malta,Europe,US,Dean Martin,ok,0,0,0,1
+Ektor,4V1v1oFnKe0b42lZh1QBnF,35718,Single-market,1,0.7859,cz,Czechia,Europe,,,no musicbrainz link,0,0,0,0
+Gusttavo Lima,7MiDcPa6UiV3In7lIM71IN,35699,Single-market,1,0.9942,br,Brazil,Latin America,BR,Gusttavo Lima,ok,1,1,1,1
+Iuly Neamtu,5d3bc9MSib3NPeIDxYIIWD,35649,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+Hard Rico,4Vmja4orT3sZ2F3x3DanBZ,35508,Single-market,1,0.5365,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+Coolio,3y24n3XhZ96wgwRXjvS17T,35450,Global,0,0.1083,sa,Saudi Arabia,Middle East & North Africa,US,Coolio,ok,0,0,0,1
+King Gnu,6wxfx1yhyqjCPYwwxJktR2,35420,Single-market,1,0.9411,jp,Japan,Asia,JP,King Gnu,ok,1,1,1,1
+Chris Stapleton,4YLtscXsxbVgi031ovDDdh,35348,Regional,1,0.3757,ca,Canada,USA & Canada,US,Chris Stapleton,ok,0,1,1,1
+Sara Rikas,4TwaN115hEDGfkAtJG0USo,35270,Single-market,1,0.6072,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+Ati242,6bGOmNBU1AOgttgOjh0ldf,35237,Single-market,1,1.0,tr,Turkiye,Europe,TR,Ati242,ok,1,1,1,1
+Essam Sasa,2KjiHtx0h8tyJXbg8aYRgu,35235,Single-market,1,1.0,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Marília Mendonça,1yR65psqiazQpeM79CcGh8,35173,Single-market,1,0.9435,br,Brazil,Latin America,BR,Marília Mendonça,ok,1,1,1,1
+sanah,0TMvoNR0AIJV138mHY6jdE,35061,Single-market,1,1.0,pl,Poland,Europe,PL,sanah,ok,1,1,1,1
+Yeat,3qiHUAX7zY4Qnjx8TNUzVx,34826,Global,0,0.1398,lv,Latvia,Europe,US,Yeat,ok,0,0,0,1
+Loreen,49aaHxvAJ0tCh0F15OnwIl,34775,Global,0,0.1339,se,Sweden,Europe,SE,Loreen,ok,1,1,1,1
+Anirudh Ravichander,4zCH9qm4R2DADamUHMCa6O,34737,Single-market,1,0.8233,in,India,Asia,IN,Anirudh Ravichander,ok,1,1,1,1
+Calibre 50,4jogXSSvlyMkODGSZ2wc2P,34720,Regional,1,0.3381,mx,Mexico,Latin America,MX,Calibre 50,ok,1,1,1,1
+Lazza,0jdNdfi4vAuVi7a6cPDFBM,34674,Single-market,1,0.996,it,Italy,Europe,,Lazza,no country on record,0,0,0,0
+Vũ.,57g2v7gJZepcwsuwssIfZs,34644,Single-market,1,1.0,vn,Vietnam,Asia,VN,Vũ.,ok,1,1,1,1
+Vishal Mishra,5wJ1H6ud777odtZl5gG507,34623,Regional,1,0.6753,in,India,Asia,IN,Vishal Mishra,ok,1,1,1,1
+YOUNGOHM,0AvGycOEDZTaBFLCaiGd9S,34616,Single-market,1,1.0,th,Thailand,Asia,TH,YOUNGOHM,ok,1,1,1,1
+Pedro Sampaio,5wbf52LA6kcaboHSN6NEF1,34413,Single-market,1,0.4259,pt,Portugal,Europe,BR,PEDRO SAMPAIO,ok,0,1,0,1
+Mon Laferte,4boI7bJtmB1L3b1cuL75Zr,34399,Regional,1,0.2209,bo,Bolivia,Latin America,MX,Mon Laferte,ok,0,1,1,1
+ODUMODUBLVCK,3LOm0AZjpwVQebvkyanjDy,34382,Single-market,1,1.0,ng,Nigeria,Sub-Saharan Africa,NG,ODUMODUBLVCK,ok,1,1,1,1
+Artigeardit,6a3WaWgxrVmNIvaiTCI0Kk,34278,Single-market,1,1.0,dk,Denmark,Europe,DK,Artigeardit,ok,1,1,1,1
+Hins Cheung,2MVfNjocvNrE03cQuxpsWK,34189,Single-market,1,0.9863,hk,Hong Kong,Asia,HK,張敬軒,ok,1,1,1,1
+SAIKO,2O8vbr4RYPpk6MRA4fio7u,34155,Regional,1,0.7137,es,Spain,Europe,ES,Saiko,ok,1,1,1,1
+Dimitri Vegas & Like Mike,73jBynjsVtofjRpdpRAJGk,34049,Global,1,0.2046,be,Belgium,Europe,BE,Dimitri Vegas & Like Mike,ok,1,1,1,1
+Fred again..,4oLeXFyACqeem2VImYeBFe,33994,Regional,1,0.2472,ie,Ireland,Europe,GB,Fred again..,ok,0,1,1,1
+Panic! At The Disco,20JZFwl6HVl6yg8a4H3ZqK,33990,Global,0,0.0696,cz,Czechia,Europe,US,Panic! at the Disco,ok,0,0,0,1
+Bloody Hawk,4NKSnDH3KS823DGnHDDDsy,33878,Single-market,1,1.0,gr,Greece,Europe,,,no musicbrainz link,0,0,0,0
+Veronica Maggio,2OIWxN9xUhgUHkeUCWCaNs,33791,Single-market,1,0.9607,se,Sweden,Europe,SE,Veronica Maggio,ok,1,1,1,1
+Creedence Clearwater Revival,3IYUhFvPQItj6xySrBmZkd,33674,Global,1,0.2864,nz,New Zealand,Australasia,US,Creedence Clearwater Revival,ok,0,1,0,1
+Wisin & Yandel,1wZtkThiXbVNtj6hee6dz9,33647,Global,0,0.1084,cl,Chile,Latin America,PR,Wisin & Yandel,ok,0,0,0,0
+告五人,6xErgeZYatiaQ36SB5bvi8,33596,Single-market,1,0.9977,tw,Taiwan,Asia,TW,告五人,ok,1,1,1,1
+Aitana,7eLcDZDYHXZCebtQmVFL25,33430,Single-market,1,0.8356,es,Spain,Europe,ES,Aitana,ok,1,1,1,1
+Kelly Clarkson,3BmGtnKgCSGYIUhmivXKWX,33409,Global,0,0.0838,mt,Malta,Europe,US,Kelly Clarkson,ok,0,0,0,1
+Nirvana,6olE6TJLqED3rqDCT0FyPh,33382,Global,0,0.1106,ua,Ukraine,Europe,US,Nirvana,ok,0,0,0,1
+Muslim - مُسلِم,2PM82jOCB674w4BL08zFVS,33344,Single-market,1,0.9682,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Oasis,2DaxqgrOhkeH0fpeiQq2f4,33275,Global,1,0.5893,gb,United Kingdom,Europe,GB,Oasis,ok,1,1,1,1
+Doechii,4E2rKHVDssGJm2SCDOMMJB,33269,Global,0,0.0537,ae,United Arab Emirates,Middle East & North Africa,US,Doechii,ok,0,0,0,1
+FRIENDLY THUG 52 NGG,5xtbUYHaOycg6HIi10EZdV,33187,Regional,1,0.5968,by,Belarus,Europe,RU,FRIENDLY THUG 52 NGG,ok,0,1,1,1
+Alex Rose,2DspEsT7UXGKd2VaaedgG4,33183,Regional,0,0.1881,py,Paraguay,Latin America,,Alex Rose,no country on record,0,0,0,0
+Bolaget,55ZGFvikpNjQHvtTWS5aZF,33108,Single-market,1,0.9865,se,Sweden,Europe,SE,Bolaget,ok,1,1,1,1
+Inkonnu,7ggM69yllqpMykcU8Tror4,33096,Single-market,1,1.0,ma,Morocco,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Chrystal,5bQ3wFgekuIMIcWJuxkqLK,33094,Global,0,0.0962,ee,Estonia,Europe,GB,Chrystal,ok,0,0,1,1
+Davido,0Y3agQaa6g2r0YmHPOO9rh,33040,Single-market,1,0.9502,ng,Nigeria,Sub-Saharan Africa,NG,Davido,ok,1,1,1,1
+Kordhell,2W6WP4pHQTFlbr2z9S4n54,33009,Global,1,0.2074,ua,Ukraine,Europe,US,Kordhell,ok,0,0,0,1
+Nina Chuba,2kS9NyuATpYwjeB93h24H5,32962,Regional,1,0.5008,de,Germany,Europe,DE,Nina Chuba,ok,1,1,1,1
+Medi,6sEfX6ntbBxeWBLggUMyyq,32943,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Меди,ok,1,1,1,1
+No Te Va Gustar,4ZDoy7AWNgQVmX7T0u0B1j,32913,Regional,1,0.552,uy,Uruguay,Latin America,UY,No Te Va Gustar,ok,1,1,1,1
+Beach Weather,7I3bkknknQkIiatWiupQgD,32867,Global,0,0.1307,lv,Latvia,Europe,,Beach Weather,no country on record,0,0,0,0
+Saske,1LxWE4LOhnqeaAx2tVUK6p,32849,Single-market,1,1.0,gr,Greece,Europe,GR,Saske,ok,1,1,1,1
+Bnxn,3zaDigUwjHvjOkSn0NDf9x,32842,Single-market,1,1.0,ng,Nigeria,Sub-Saharan Africa,NG,BNXN,ok,1,1,1,1
+Gettomasa,5sDIQrB2V7pRAdNM8dEc7g,32805,Single-market,1,1.0,fi,Finland,Europe,FI,Gettomasa,ok,1,1,1,1
+Stray Kids,2dIgFjalVxs4ThymZ67YCE,32800,Regional,0,0.1409,by,Belarus,Europe,KR,Stray Kids,ok,0,0,0,1
+Libianca,7kjSuFGKhLm8b5qXoMhRkJ,32742,Global,0,0.14,nl,Netherlands,Europe,US,Libianca,ok,0,0,0,1
+INTERWORLD,5hKGLu4Ik88FzWcTPhWNTN,32575,Global,0,0.1896,kz,Kazakhstan,Asia,RU,INTERWORLD,ok,0,1,0,1
+LA NUEVA ESCUELA,5TeBsszZQTyqBX4eDHdtNx,32475,Single-market,1,0.9797,uy,Uruguay,Latin America,,La Nueva Escuela,no country on record,0,0,0,0
+Internet Money,6MPCFvOQv5cIGfw3jODMF0,32357,Global,0,0.0737,ca,Canada,USA & Canada,US,Internet Money,ok,0,1,1,1
+Lamin,4ZwOlDVAGXQo66ykbLQ8dP,32350,Single-market,1,1.0,dk,Denmark,Europe,DK,Lamin,ok,1,1,1,1
+The Marías,2sSGPbdZJkaSE2AbcGOACx,32277,Global,0,0.1967,sa,Saudi Arabia,Middle East & North Africa,US,The Marías,ok,0,0,0,1
+Pinguini Tattici Nucleari,6RdcIWVKYYzNzjQRd3oyHS,32268,Single-market,1,1.0,it,Italy,Europe,IT,Pinguini Tattici Nucleari,ok,1,1,1,1
+Zé Neto & Cristiano,487N2T9nIPEHrlTZLL3SQs,32224,Single-market,1,0.9828,br,Brazil,Latin America,BR,Zé Neto & Cristiano,ok,1,1,1,1
+HIEUTHUHAI,5HZtdKfC4xU0wvhEyYDWiY,32180,Single-market,1,1.0,vn,Vietnam,Asia,VN,HIEUTHUHAI,ok,1,1,1,1
+Anne-Marie,1zNqDE7qDGCsyzJwohVaoX,32179,Global,1,0.3012,ie,Ireland,Europe,GB,Anne‐Marie,ok,0,1,1,1
+Alvaro Diaz,5J7rXWjtn5HzUkJ4Jet8Fr,32067,Global,1,0.2232,pe,Peru,Latin America,PR,Álvaro Díaz,ok,0,0,0,0
+DJ Khaled,0QHgL1lAIqAw0HtD7YldmP,32002,Global,0,0.108,ca,Canada,USA & Canada,US,DJ Khaled,ok,0,1,1,1
+Kevin Kaarl,6OBGbSaBUvQtk9wpQfDbOE,31961,Regional,1,0.2107,gt,Guatemala,Latin America,MX,Kevin Kaarl,ok,0,1,1,1
+SDM,0LKAV3zJ8a8AIGnyc5OvfB,31903,Regional,1,0.6066,fr,France,Europe,FR,SDM,ok,1,1,1,1
+Capital Bra,4WZGDpNwrC0vNQyl9QzF7d,31901,Regional,1,0.3922,at,Austria,Europe,DE,Capital Bra,ok,0,1,1,1
+Los Enanitos Verdes,4TK1gDgb7QKoPFlzRrBRgR,31899,Regional,1,0.3039,pe,Peru,Latin America,AR,Los Enanitos Verdes,ok,0,1,1,1
+Marracash,5AZuEF0feCXMkUCwQiQlW7,31851,Single-market,1,1.0,it,Italy,Europe,IT,Marracash,ok,1,1,1,1
+Grupo Menos É Mais,6vTqEFbTtTRJsuIpzZgjxi,31812,Single-market,1,0.7615,br,Brazil,Latin America,BR,Grupo Menos é Mais,ok,1,1,1,1
+SIDARTA,3jPN2U65cMPzvozEBue5zp,31781,Single-market,1,1.0,gr,Greece,Europe,GR,Sidarta,ok,1,1,1,1
+Eason Chan,2QcZxAgcs2I1q7CtCkl6MI,31766,Single-market,1,0.7109,hk,Hong Kong,Asia,HK,陳奕迅,ok,1,1,1,1
+Emanuela,1lxHE7dVKOVaIjGOIu8svG,31672,Single-market,1,1.0,bg,Bulgaria,Europe,,,no musicbrainz link,0,0,0,0
+Rawayana,2AbQwU2cuEGfD465wCXlg2,31584,Single-market,1,0.8157,ve,Venezuela,Latin America,VE,Rawayana,ok,1,1,1,1
+Max Korzh,5meD8C7oGK5yUEY2T7ZZ7W,31529,Single-market,1,0.762,by,Belarus,Europe,BY,Макс Корж,ok,1,1,1,1
+Nicky Youre,7qmpXeNz2ojlMl2EEfkeLs,31432,Global,0,0.1486,sg,Singapore,Asia,US,Nicky Youre,ok,0,0,0,1
+Mad Clip,3KcZf8BFeFBtnGyOZmUggd,31417,Single-market,1,1.0,gr,Greece,Europe,GR,Mad Clip,ok,1,1,1,1
+Dani Mocanu,60KR2lVVoYd6GIcfLoUjPI,31155,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+Luude,20cmhoGvN0eyzhmsHJH1Mg,31105,Global,1,0.2218,ee,Estonia,Europe,AU,Luude,ok,0,0,0,1
+La Factoria,4VsbQvC84B8Z3IsBY1HLQy,30961,Regional,0,0.16,gt,Guatemala,Latin America,PA,La Factoría,ok,0,1,1,1
+Nicki Nicole,2UZIAOlrnyZmyzt1nuXr9y,30945,Regional,1,0.4443,ar,Argentina,Latin America,AR,Nicki Nicole,ok,1,1,1,1
+TUL8TE,5QKGejJMncXUNUb9pUFbEf,30828,Single-market,1,0.7464,eg,Egypt,Middle East & North Africa,,TUL8TE,no country on record,0,0,0,0
+MORGENSHTERN,0XNKQFs2Ewb3y0VsFUFc5l,30751,Regional,1,0.45,ua,Ukraine,Europe,RU,MORGENSHTERN,ok,0,0,1,1
+Gleb,6P55YsIOHmgooCXGQXcSga,30683,Single-market,1,0.9394,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+Andy Williams,4sj6D0zlMOl25nprDJBiU9,30602,Global,0,0.0774,mt,Malta,Europe,US,Andy Williams,ok,0,0,0,1
+Sam Fender,6zlR5ttMfMNmwf2lecU9Cc,30589,Regional,1,0.3896,gb,United Kingdom,Europe,GB,Sam Fender,ok,1,1,1,1
+Mabel,1MIVXf74SZHmTIp4V4paH4,30534,Global,0,0.0984,ie,Ireland,Europe,IT,Mabel,ok,0,0,1,1
+zzoilo,7c53ZFyajVMTo08HmvoB6b,30508,Global,0,0.1622,es,Spain,Europe,ES,Zzoilo,ok,1,1,1,1
+Bubbi Morthens,0MtTfq27LQu7CmE5t308Up,30506,Single-market,1,1.0,is,Iceland,Europe,IS,Bubbi Morthens,ok,1,1,1,1
+Megan Thee Stallion,181bsRPaVXVlUKXrxwZfHK,30443,Global,0,0.1331,us,United States,USA & Canada,US,Megan Thee Stallion,ok,1,1,1,1
+LEX,3ObDUGvTK5W2QJqBQyIkm1,30410,Single-market,1,1.0,gr,Greece,Europe,GR,ΛΕΞ,ok,1,1,1,1
+MiyaGi & Endspiel,6L5bLEtpxwd0KOdOr3gtW4,30341,Regional,1,0.3323,kz,Kazakhstan,Asia,RU,Miyagi & Эндшпиль,ok,0,1,0,1
+C. Tangana,5TYxZTjIPqKM8K8NuP9woO,30201,Global,1,0.5157,es,Spain,Europe,ES,C. Tangana,ok,1,1,1,1
+Bad Gyal,4F4pp8NUW08JuXwnoxglpN,30129,Global,1,0.6095,es,Spain,Europe,ES,Bad Gyal,ok,1,1,1,1
+Wisin,3E6xrwgnVfYCrCs0ePERDz,30100,Global,0,0.1044,cl,Chile,Latin America,PR,Wisin,ok,0,0,0,0
+Luis R Conriquez,0pePYDrJGk8gqMRbXrLJC8,30092,Regional,1,0.519,mx,Mexico,Latin America,MX,Luis R. Conriquez,ok,1,1,1,1
+Bacilos,1mux8L6xg2Cmrc7k0wQczl,30021,Global,1,0.231,ec,Ecuador,Latin America,US,Bacilos,ok,0,0,0,1
+SIENNA SPIRO,02gSuSAWEdWa5UOvqzjX6v,29932,Global,0,0.1148,gb,United Kingdom,Europe,GB,Sienna Spiro,ok,1,1,1,1
+LIT killah,1vqR17Iv8VFdzure1TAXEq,29915,Global,1,0.3448,ar,Argentina,Latin America,AR,Lit Killah,ok,1,1,1,1
+Itay Levi,6VdxGMRiiFQhI8F0FkuQZg,29910,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,איתי לוי,ok,1,1,1,1
+Jazeek,1E8mXBWN7AXZCOPYbOky4J,29836,Regional,1,0.5987,de,Germany,Europe,DE,Jazeek,ok,1,1,1,1
+Los Temerarios,3YbOSxo85kla7RID8ugnW3,29805,Regional,1,0.4609,ni,Nicaragua,Latin America,MX,Los Temerarios,ok,0,1,1,1
+Ella Langley,6BRxQ8cD3eqnrVj6WKDok8,29680,Regional,1,0.2596,us,United States,USA & Canada,US,Ella Langley,ok,1,1,1,1
+Birnir,7FRQP6Ivwv3DQCLxpR3I6Z,29531,Single-market,1,1.0,is,Iceland,Europe,IS,Birnir,ok,1,1,1,1
+Benny Jamz,2eBqkaIfoNsOPCQCQEy5fD,29434,Single-market,1,1.0,dk,Denmark,Europe,DK,Benny Jamz,ok,1,1,1,1
+Amr Diab,5abSRg0xN1NV3gLbuvX24M,29428,Single-market,1,0.9613,eg,Egypt,Middle East & North Africa,EG,عمرو دياب,ok,1,1,1,1
+Riton,7i9j813KFoSBMldGqlh2Z1,29308,Global,0,0.0995,hu,Hungary,Europe,GB,Riton,ok,0,0,1,1
+Kabza De Small,1bNjWBFWsAAzZSR59lRdpR,29244,Single-market,1,1.0,za,South Africa,Sub-Saharan Africa,ZA,Kabza De Small,ok,1,1,1,1
+EggPlantEgg,6g641431O1Xkl7HAs2yFEg,29206,Single-market,1,0.9953,tw,Taiwan,Asia,TW,茄子蛋,ok,1,1,1,1
+George Ezra,2ysnwxxNtSgbb9t1m2Ur4j,29191,Regional,1,0.3082,ie,Ireland,Europe,GB,George Ezra,ok,0,1,1,1
+JVG,55mdlQp6zN8zdyIYB9DDQj,29178,Single-market,1,1.0,fi,Finland,Europe,FI,JVG,ok,1,1,1,1
+Matuê,5nP8x4uEFjAAmDzwOEc9b8,29170,Single-market,1,0.6814,br,Brazil,Latin America,BR,Matuê,ok,1,1,1,1
+Topic,0u6GtibW46tFX7koQ6uNJZ,29148,Global,0,0.0838,de,Germany,Europe,DE,Topic,ok,1,1,1,1
+Mr.Kitty,0pWwt5vGNzezEhfAcc420Y,29140,Global,0,0.1185,ru,Russia,Europe,US,Mr.Kitty,ok,0,0,0,1
+Victor Leksell,6RJXSfbIkEMoCJ8GAg2dVO,29140,Single-market,1,0.8735,se,Sweden,Europe,SE,Victor Leksell,ok,1,1,1,1
+Nanpa Básico,1cUpGtXcSQsovNYEZOQgOG,29134,Regional,0,0.1686,co,Colombia,Latin America,CO,Nanpa Básico,ok,1,1,1,1
+Herra Hnetusmjör,6MBiPjSFsYijvVDtKDwVs4,29113,Single-market,1,1.0,is,Iceland,Europe,,,no musicbrainz link,0,0,0,0
+Pamungkas,7d86ERlvO5UG44j7Va0Y0C,29104,Single-market,1,0.8537,id,Indonesia,Asia,ID,Pamungkas,ok,1,1,1,1
+madk1d,1Q5COYHgA7ch0y3HqCNgwt,28957,Regional,1,0.5293,by,Belarus,Europe,RU,madk1d,ok,0,1,1,1
+Preslava,2Dj0euYPa8eiI6Ee5VLBwg,28896,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Преслава,ok,1,1,1,1
+Disturbed,3TOqt5oJwL9BE2NG9MEwDa,28893,Global,0,0.0942,no,Norway,Europe,US,Disturbed,ok,0,0,0,1
+Dermot Kennedy,5KNNVgR6LBIABRIomyCwKJ,28868,Regional,1,0.7479,ie,Ireland,Europe,IE,Dermot Kennedy,ok,1,1,1,1
+BARBEL,6oYwraA8pyfDH4Otny6ooZ,28824,Single-market,1,0.8843,pa,Panama,Latin America,,,no musicbrainz link,0,0,0,0
+Lege-Cy,6FJeuwLBCX8VSTf6hp1Vc9,28728,Single-market,1,1.0,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+L.A.B.,3eAOH2az3fQIfX2UAw0FfC,28615,Single-market,1,1.0,nz,New Zealand,Australasia,NZ,L.A.B.,ok,1,1,1,1
+The La Planta,4oZolC0sCwCAKqsNXfRlVS,28614,Single-market,1,0.7034,uy,Uruguay,Latin America,UY,The La Planta,ok,1,1,1,1
+Young Jonn,4JM1zsVj1pt38Q8mhv5teI,28605,Single-market,1,1.0,ng,Nigeria,Sub-Saharan Africa,NG,Young Jonn,ok,1,1,1,1
+Yasin,6rYEqmajzlhGVaayOJ2bpJ,28587,Single-market,1,0.9962,se,Sweden,Europe,SE,Yasin,ok,1,1,1,1
+Tiakola,3vUMXQ9kPnZAQkMkZZ7Hfh,28519,Regional,1,0.744,fr,France,Europe,FR,Tiakola,ok,1,1,1,1
+Malik Montana,1Kjs5u8GQf6zCFdTj6SI9E,28348,Single-market,1,1.0,pl,Poland,Europe,PL,Malik Montana,ok,1,1,1,1
+White 2115,4nPxrGG7k7aEKmNLsfX4cd,28346,Single-market,1,1.0,pl,Poland,Europe,PL,White 2115,ok,1,1,1,1
+Lucky Brown,11HepfI1lj6KJHj651rZhM,28313,Single-market,1,0.9255,cl,Chile,Latin America,CL,Lucky Brown,ok,1,1,1,1
+triibupasta,2a8z7MVhEtvZXFbgEE9ihL,28256,Single-market,1,1.0,ee,Estonia,Europe,EE,triibupasta,ok,1,1,1,1
+5 Seconds of Summer,5Rl15oVamLq7FbSb0NNBNy,28205,Global,0,0.083,my,Malaysia,Asia,AU,5 Seconds of Summer,ok,0,0,0,1
+Cosculluela,00me4Ke1LsvMxt5kydlMyU,28117,Global,0,0.1871,py,Paraguay,Latin America,PR,Cosculluela,ok,0,0,0,0
+Peggy Gou,2mLA48B366zkELXYx7hcDN,28106,Global,0,0.0762,lt,Lithuania,Europe,DE,Peggy Gou,ok,0,0,1,1
+PRO8L3M,7v49oVVUhvIQG5EK0jkcF7,28099,Single-market,1,1.0,pl,Poland,Europe,PL,PRO8L3M,ok,1,1,1,1
+T. Danny,3RDALl5RyRDHPryF1uyWwG,28097,Single-market,1,1.0,hu,Hungary,Europe,HU,T. Danny,ok,1,1,1,1
+D1MA,5RaTuqY7SJHvh6MNzMagut,28077,Single-market,1,1.0,dk,Denmark,Europe,,,no musicbrainz link,0,0,0,0
+Chase Atlantic,7cYEt1pqMgXJdq00hAwVpT,28062,Global,0,0.1589,kz,Kazakhstan,Asia,AU,Chase Atlantic,ok,0,0,0,1
+Kali Uchis,1U1el3k54VvEUzo3ybLPlM,28061,Global,0,0.1104,us,United States,USA & Canada,US,Kali Uchis,ok,1,1,1,1
+Mac Miller,4LLpKhyESsyAXpc4laK94U,28047,Regional,0,0.1322,us,United States,USA & Canada,US,Mac Miller,ok,1,1,1,1
+Ayra Starr,3ZpEKRjHaHANcpk10u6Ntq,28029,Global,1,0.607,ng,Nigeria,Sub-Saharan Africa,NG,Ayra Starr,ok,1,1,1,1
+Matt Sassari,21dVknSLCsK37cWozWDZZS,28005,Global,0,0.1099,at,Austria,Europe,FR,Matt Sassari,ok,0,0,1,1
+Sevdaliza,5MraexJKZDrQYzS98kNwie,27950,Global,0,0.0586,pa,Panama,Latin America,NL,Sevdaliza,ok,0,0,0,1
+Arcane,57nPqD7z62gDdq37US9XJR,27898,Global,0,0.1128,fr,France,Europe,US,Arcane,ok,0,0,0,1
+Bruno X Spacc,5ALUgNuS421MZrrrAhM9Bv,27837,Single-market,1,1.0,hu,Hungary,Europe,HU,Bruno X Spacc,ok,1,1,1,1
+V $ X V PRiNCE,43cTNOHTq4t7YzHyttQxNf,27725,Single-market,1,0.9702,kz,Kazakhstan,Asia,,,no musicbrainz link,0,0,0,0
+Zack Tabudlo,67IN4cLJ7798gUapyZlmac,27717,Single-market,1,0.7905,ph,Philippines,Asia,PH,Zack Tabudlo,ok,1,1,1,1
+BENNETT,1r43wW70tnGUauQYvY5w48,27669,Global,0,0.1262,de,Germany,Europe,DE,BENNETT,ok,1,1,1,1
+SadSvit,2ojY7fXJxZQhg8Rx5e8h9G,27632,Single-market,1,0.9954,ua,Ukraine,Europe,UA,SadSvit,ok,1,1,1,1
+BEHM,3bAa4FKwIgwWYHdaUJicmE,27555,Single-market,1,1.0,fi,Finland,Europe,FI,BEHM,ok,1,1,1,1
+Temper City,5mHUmlJWkcoOk1NbjfrXWz,27528,Global,0,0.0388,lv,Latvia,Europe,US,Temper City,ok,0,0,0,1
+Airbag,1wKDGglKV4FsFS85r2Dmpr,27482,Regional,1,0.7779,ar,Argentina,Latin America,AR,Airbag,ok,1,1,1,1
+G-DRAGON,30b9WulBM8sFuBo17nNq9c,27447,Regional,1,0.3831,kr,South Korea,Asia,KR,G‐DRAGON,ok,1,1,1,1
+shadowraze,0TO6y1x0LQodwBnxGtQu9o,27432,Regional,1,0.4248,ua,Ukraine,Europe,RU,shadowraze,ok,0,0,1,1
+Da LAB,6zUWZmyi5MLOEynQ5wCI5f,27398,Single-market,1,1.0,vn,Vietnam,Asia,VN,Da LAB,ok,1,1,1,1
+Super Yei,6HqgxkTt9KGyt27zYrwVan,27347,Global,0,0.0837,hn,Honduras,Latin America,PR,Super Yei,ok,0,0,0,0
+Jawsh 685,56mfhUDKa1vec6rSLZV5Eg,27325,Global,0,0.058,nz,New Zealand,Australasia,NZ,Jawsh 685,ok,1,1,1,1
+P!nk,1KCSPY1glIKqW2TotWuXOR,27325,Regional,0,0.1202,be,Belgium,Europe,US,P!nk,ok,0,0,0,1
+Regard,4ofCBoyEiGSePFAG500xev,27316,Global,0,0.0787,lt,Lithuania,Europe,US,Regard,ok,0,0,0,1
+Richy Mitch & The Coal Miners,4qU7IJSReZnsLy5907Mtau,27308,Global,0,0.1082,ie,Ireland,Europe,US,Richy Mitch & The Coal Miners,ok,0,1,0,1
+BRÍET,6opz1Ax3VqCmeQBGax1erx,27308,Single-market,1,1.0,is,Iceland,Europe,IS,BRÍET,ok,1,1,1,1
+Matheus & Kauan,2Z0lRIqr997lIUiPtrpKCr,27259,Single-market,1,0.9998,br,Brazil,Latin America,BR,Matheus & Kauan,ok,1,1,1,1
+Bryant Myers,6w9ToX5slZ4uIdmD17hJ3c,27194,Regional,0,0.1698,es,Spain,Europe,PR,Bryant Myers,ok,0,0,0,0
+Lil Naay,3hfWiirwdO1ijoZQwj7uzZ,27186,Single-market,1,0.6467,do,Dominican Republic,Latin America,,,no musicbrainz link,0,0,0,0
+Luan Santana,3qvcCP2J0fWi0m0uQDUf6r,27184,Single-market,1,0.8163,br,Brazil,Latin America,BR,Luan Santana,ok,1,1,1,1
+Aditya Rikhari,3ozYqVCLohfpXIhalkhM8D,27119,Regional,1,0.4846,in,India,Asia,IN,Aditya Rikhari,ok,1,1,1,1
+Robin Schulz,3t5xRXzsuZmMDkQzgOX35S,27042,Global,0,0.131,at,Austria,Europe,DE,Robin Schulz,ok,0,1,1,1
+Cairokee,2GVksDv9UpY60i4CvytrZK,26946,Single-market,1,0.9293,eg,Egypt,Middle East & North Africa,EG,Cairokee,ok,1,1,1,1
+ENHYPEN,5t5FqBwTcgKTaWmfEbwQY9,26752,Regional,1,0.2051,sg,Singapore,Asia,KR,ENHYPEN,ok,0,0,1,1
+Djordan,4vczAVLBVJzhMndKRCsQls,26730,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Djordan,ok,1,1,1,1
+Kidd,1RqOmrtivmvKrfBO81j1ou,26706,Single-market,1,1.0,gr,Greece,Europe,GR,Kidd,ok,1,1,1,1
+Six60,1caoBfXJrbKCwIaTzGkyHn,26650,Single-market,1,1.0,nz,New Zealand,Australasia,NZ,Six60,ok,1,1,1,1
+BM,5TP8Ubo4jLKEi4Mw2O8fAk,26570,Regional,1,0.4188,uy,Uruguay,Latin America,AR,BM,ok,0,1,1,1
+Wiesulis,7u9HzYQPhBC92mdvpzGqu8,26521,Single-market,1,1.0,lv,Latvia,Europe,,,no musicbrainz link,0,0,0,0
+Dear Jane,6V1SwiosQqf5XvmoTMCGa9,26519,Single-market,1,1.0,hk,Hong Kong,Asia,HK,Dear Jane,ok,1,1,1,1
+KKevin,2O9w0WQhGtr7oQWG6nUqh5,26488,Single-market,1,0.998,hu,Hungary,Europe,HU,KKevin,ok,1,1,1,1
+Crowd Lu,2JBUyLiFvpFPWdZGqIGYLD,26465,Single-market,1,0.8248,tw,Taiwan,Asia,TW,盧廣仲,ok,1,1,1,1
+Krisko,4oopAFtLdKXCoq2XoEjDZD,26424,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Krisko,ok,1,1,1,1
+Annika,1GKN1Js8fa19K23eIhOMhg,26361,Single-market,1,0.98,dk,Denmark,Europe,DK,Annika,ok,1,1,1,1
+G.E.M.,7aRC4L63dBn3CiLDuWaLSI,26276,Single-market,1,0.8406,tw,Taiwan,Asia,CN,G.E.M. 鄧紫棋,ok,0,0,0,0
+Ahmed Saad,5D2ui1KD49TfyCDb35zf5V,26268,Single-market,1,0.9512,eg,Egypt,Middle East & North Africa,EG,أحمد سعد,ok,1,1,1,1
+Malcolm Todd,7eKkW1zo5uzW8kUntiiBvz,26265,Global,0,0.1017,us,United States,USA & Canada,US,Malcolm Todd,ok,1,1,1,1
+Rich Music LTD,2kqUKsTuEj1lPbm6BSn1AU,26265,Global,0,0.1083,pa,Panama,Latin America,,RICH MUSIC LTD,no country on record,0,0,0,0
+Powfu,6bmlMHgSheBauioMgKv2tn,26259,Global,0,0.0347,vn,Vietnam,Asia,CA,Powfu,ok,0,0,0,1
+Calema,6PIIKavZx20FlVKyIvb4Um,26164,Single-market,1,0.9317,pt,Portugal,Europe,ST,Calema,ok,0,0,0,0
+Ivan Greko,0cy6ZMOTeautXRNJsR6PiV,26146,Single-market,1,1.0,gr,Greece,Europe,GR,Ivan Greko,ok,1,1,1,1
+Cup of Joe,61nn6nOoLWjVC1ER2qFAvN,26133,Single-market,1,0.7755,ph,Philippines,Asia,PH,Cup of Joe,ok,1,1,1,1
+Gabry Ponte,5ENS85nZShljwNgg4wFD7D,26095,Global,1,0.2168,nl,Netherlands,Europe,IT,Gabry Ponte,ok,0,0,1,1
+高爾宣 OSN,4TcOznbEZBqev21LzAH4KE,25994,Single-market,1,0.9863,tw,Taiwan,Asia,TW,高爾宣 OSN,ok,1,1,1,1
+Hotel Ugly,35WVTyRnKAoaGExqgktVyb,25951,Global,1,0.2153,lt,Lithuania,Europe,US,Hotel Ugly,ok,0,0,0,1
+Jax Jones,4Q6nIcaBED8qUel8bBx6Cr,25856,Global,1,0.2217,ie,Ireland,Europe,GB,Jax Jones,ok,0,1,1,1
+Sidhu Moose Wala,4PULA4EFzYTrxYvOVlwpiQ,25836,Single-market,1,0.548,in,India,Asia,IN,Sidhu Moose Wala,ok,1,1,1,1
+Hanan Ben Ari,343YYaA5MSjiZZ5cGyTr4u,25834,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,חנן בן ארי,ok,1,1,1,1
+KUUMAA,3YC5DVJDjyazvB8hxJSybr,25814,Single-market,1,1.0,fi,Finland,Europe,FI,KUUMAA,ok,1,1,1,1
+Morad,4az97MtWmBQ5Db3GfDh9j9,25810,Single-market,1,0.6118,es,Spain,Europe,ES,Morad,ok,1,1,1,1
+Gareth.T,6R57JlNKlnNrYaji0vw8xx,25800,Single-market,1,0.8898,hk,Hong Kong,Asia,HK,Gareth.T,ok,1,1,1,1
+Oki,1oxn6cQ37twQ7yGnlE3ETd,25781,Single-market,1,1.0,pl,Poland,Europe,PL,OKI,ok,1,1,1,1
+Sleepy Hallow,6EPlBSH2RSiettczlz7ihV,25776,Global,0,0.1092,ca,Canada,USA & Canada,US,Sleepy Hallow,ok,0,1,1,1
+Gobs,4ysmSq2N7badobfVT6YZ82,25720,Single-market,1,1.0,dk,Denmark,Europe,,,no musicbrainz link,0,0,0,0
+Ellie Goulding,0X2BH1fck6amBIoJhDVmmJ,25526,Global,0,0.0564,ie,Ireland,Europe,GB,Ellie Goulding,ok,0,1,1,1
+Olly,25u1DN0MwQVSav4XoJS7hl,25465,Single-market,1,0.991,it,Italy,Europe,IT,Olly,ok,1,1,1,1
+Imanbek,5rGrDvrLOV2VV8SCFVGWlj,25456,Global,0,0.0843,hu,Hungary,Europe,,Imanbek,no country on record,0,0,0,0
+Veigh,4YqwRbMLqGHRHLS1w2ZKse,25275,Single-market,1,0.5103,br,Brazil,Latin America,MZ,Veigh,ok,0,0,0,0
+Martin Garrix,60d24wfXkVzDSfLS6hyCjZ,25256,Global,0,0.1292,nl,Netherlands,Europe,NL,Martin Garrix,ok,1,1,1,1
+ABBA,0LcJLqbBmaGUft1e9Mm8HV,25130,Global,0,0.1339,sa,Saudi Arabia,Middle East & North Africa,SE,ABBA,ok,0,0,0,1
+W/N,6NF9Oa4ThQWCj6mogFSrVD,25072,Single-market,1,1.0,vn,Vietnam,Asia,VN,W/N,ok,1,1,1,1
+Purple Disco Machine,2WBJQGf1bT1kxuoqziH5g4,25063,Regional,0,0.1313,de,Germany,Europe,DE,Purple Disco Machine,ok,1,1,1,1
+Aarne,5B5qmrbTFvA7TAxWruuwbo,25030,Regional,1,0.638,by,Belarus,Europe,,,no musicbrainz link,0,0,0,0
+Shallipopi,4TKhxSkqClXrdtUWgKqHVU,25014,Single-market,1,0.9569,ng,Nigeria,Sub-Saharan Africa,NG,Shallipopi,ok,1,1,1,1
+Nadin Amizah,20zafXaLhm5IcXnSU93rNn,25011,Single-market,1,0.8999,id,Indonesia,Asia,ID,Nadin Amizah,ok,1,1,1,1
+kouz1,3siTsIx6IEreSUva7pVnZ8,24992,Single-market,1,0.9968,ma,Morocco,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+ByeAlex és a Slepp,2dmFGufs1lJpgKnb5NyPNS,24910,Single-market,1,1.0,hu,Hungary,Europe,HU,ByeAlex és a Slepp,ok,1,1,1,1
+Singapūras Satīns,3X4o7qy1ci4qtCVg2AtuXb,24838,Single-market,1,1.0,lv,Latvia,Europe,LV,Singapūras Satīns,ok,1,1,1,1
+理想混蛋,0Awqm7GXGiBp8fJNGvywra,24834,Single-market,1,1.0,tw,Taiwan,Asia,,,no musicbrainz link,0,0,0,0
+José Feliciano,7K78lVZ8XzkjfRSI7570FF,24833,Global,0,0.0927,mt,Malta,Europe,US,José Feliciano,ok,0,0,0,1
+BL3SS,6kbR2eL4hecj3rFwGOsYsI,24787,Global,0,0.1023,be,Belgium,Europe,,BL3SS,no country on record,0,0,0,0
+Turisti,6IKJyoGeFRCRDb90U6AEzp,24770,Single-market,1,1.0,fi,Finland,Europe,FI,Turisti,ok,1,1,1,1
+CORTIS,1ebt9HnXdyYA6KgLXr1n4P,24767,Regional,0,0.1688,kr,South Korea,Asia,KR,CORTIS,ok,1,1,1,1
+BSW,5Zwlr28h134D0OzxzUfVCA,24756,Single-market,1,1.0,hu,Hungary,Europe,HU,BSW,ok,1,1,1,1
+Đen,1LEtM3AleYg1xabW6CRkpi,24745,Single-market,1,1.0,vn,Vietnam,Asia,,Đen,no country on record,0,0,0,0
+Jasleen Royal,74OaRjmyh0XyRZsQQQ5l7c,24719,Regional,1,0.715,in,India,Asia,,Jasleen Royal,no country on record,0,0,0,0
+Galin,5amPFw5XVlNzP7uSKBXtai,24542,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Galin,ok,1,1,1,1
+The Script,3AQRLZ9PuTAozP28Skbq8V,24519,Regional,1,0.3496,ph,Philippines,Asia,IE,The Script,ok,0,0,0,1
+INSTASAMKA,2SeRP5iAIhVec4azKHJzjX,24512,Regional,1,0.2281,kz,Kazakhstan,Asia,RU,Instasamka,ok,0,1,0,1
+Kizo,2IHoZ3RrDJIikMRsYgHjhy,24491,Single-market,1,1.0,pl,Poland,Europe,PL,Kizo,ok,1,1,1,1
+ThxSoMch,4MvZhE1iuzttcoyepkpfdF,24479,Global,0,0.1209,ua,Ukraine,Europe,CA,ThxSoMch,ok,0,0,0,1
+Icegergert,4z3TiM4dsnvWDRcnqf3l0r,24345,Regional,1,0.6441,by,Belarus,Europe,,ICEGERGERT,no country on record,0,0,0,0
+SEVENTEEN,7nqOGRxlXj7N2JYbgNEjYH,24259,Regional,1,0.2158,kr,South Korea,Asia,KR,SEVENTEEN,ok,1,1,1,1
+Alex Botea,0P8GOB6ZytMhZX8fd1OUsz,24172,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+Three Man Down,1qAOsY7jv9GFTv4HoVof5P,24091,Single-market,1,1.0,th,Thailand,Asia,,,no musicbrainz link,0,0,0,0
+JC Reyes,0FwnPHExlRRxEZPLAi5tmG,24039,Single-market,1,0.8858,es,Spain,Europe,ES,JC Reyes,ok,1,1,1,1
+A.R. Rahman,1mYsTxnqsietFxj1OgoGbG,24038,Single-market,1,0.8748,in,India,Asia,IN,A. R. Rahman,ok,1,1,1,1
+Marwan Moussa,2BBnFUgIaLHqoRYPfshoPb,24023,Single-market,1,0.9796,eg,Egypt,Middle East & North Africa,EG,مروان موسى,ok,1,1,1,1
+William Wei,7y3HnWCFEvWj4KM9GFSkiX,23985,Regional,1,0.6862,tw,Taiwan,Asia,TW,韋禮安,ok,1,1,1,1
+Bogdan DLP,2MiJmNQKPgwLZMr35cVqtq,23874,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+ITZY,2KC9Qb60EaY0kW4eH68vr3,23791,Regional,0,0.1871,tw,Taiwan,Asia,KR,ITZY,ok,0,0,1,1
+Wizkid,3tVQdUvClmAT7URs9V3rsp,23773,Single-market,1,0.9895,ng,Nigeria,Sub-Saharan Africa,NG,Wizkid,ok,1,1,1,1
+Frank Sinatra,1Mxqyy3pSjf8kZZL4QVxS0,23769,Global,0,0.1219,mt,Malta,Europe,US,Frank Sinatra,ok,0,0,0,1
+Adolescent's Orquesta,70nxnxEqDQIEWneRjg2Q4O,23619,Regional,1,0.372,ec,Ecuador,Latin America,VE,Adolescent’s Orquesta,ok,0,1,1,1
+ibe,2Pn8JMNrnRnSpNRPPgtiWA,23590,Single-market,1,1.0,fi,Finland,Europe,FI,IBE,ok,1,1,1,1
+FLY LO,1zeAbUJAbLOWeYpgRVnYmu,23565,Single-market,1,1.0,gr,Greece,Europe,,,no musicbrainz link,0,0,0,0
+Chris Jedi,0qTZZWLzuD59Un5r1speHm,23536,Global,0,0.1532,es,Spain,Europe,PR,Chris Jedi,ok,0,0,0,0
+Кишлак,44L2bdEufrpXM5S7yn30JJ,23516,Regional,1,0.7895,by,Belarus,Europe,RU,Кишлак,ok,0,1,1,1
+Lil Mosey,5zctI4wO9XSKS8XwcnqEHk,23492,Global,0,0.0981,ca,Canada,USA & Canada,US,Lil Mosey,ok,0,1,1,1
+Tanishk Bagchi,4f7KfxeHq9BiylGmyXepGt,23482,Regional,1,0.6757,in,India,Asia,IN,Tanishk Bagchi,ok,1,1,1,1
+"Héctor ""El Father""",2TjgzYcbTdsZjbT9OItIeB,23479,Global,0,0.0974,sv,El Salvador,Latin America,PR,Héctor el Father,ok,0,0,0,0
+Eden Muñoz,1gJdf4Yybu4X5A2xYV3NMV,23469,Regional,1,0.4701,mx,Mexico,Latin America,MX,Edén Muñoz,ok,1,1,1,1
+Ñengo Flow,12vb80Km0Ew53ABfJOepVz,23433,Global,0,0.1386,co,Colombia,Latin America,PR,Ñengo Flow,ok,0,0,0,0
+Keane,53A0W3U0s8diEn9RhXQhVz,23366,Global,0,0.1812,sa,Saudi Arabia,Middle East & North Africa,GB,Keane,ok,0,0,0,1
+Skryptonite,3vvLuXEEf7sl3izJcw0GIn,23280,Regional,1,0.3215,ru,Russia,Europe,RU,Скриптонит,ok,1,1,1,1
+DOROFEEVA,7wl1m5vgWkCP3cqYVj2noM,23211,Single-market,1,0.9778,ua,Ukraine,Europe,UA,DOROFEEVA,ok,1,1,1,1
+La Oreja de Van Gogh,4U7lXyKdSf1JbM1aXvsodC,23117,Global,0,0.1365,ec,Ecuador,Latin America,ES,La Oreja de Van Gogh,ok,0,1,0,1
+Darell,1TtXnWcUs0FCkaZDPGYHdf,23103,Global,0,0.1102,es,Spain,Europe,PR,Darell,ok,0,0,0,0
+De La Rose,54seKvtsZauR1iauN0ptpo,23097,Global,0,0.123,ve,Venezuela,Latin America,PR,De La Rose,ok,0,0,0,0
+Sky Rompiendo,51XrH5fQP2oIQynuKxSWcW,23054,Global,0,0.1786,es,Spain,Europe,CO,Sky Rompiendo,ok,0,1,0,1
+Bahaa Sultan,2KJgliIl1dMyeOMyCcnYv7,23042,Single-market,1,0.9869,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Eyal Golan,54jZWpivOTllo1afYNSx5U,22896,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,אייל גולן,ok,1,1,1,1
+Darshan Raval,2GoeZ0qOTt6kjsWW4eA6LS,22879,Single-market,1,0.7372,in,India,Asia,IN,Darshan Raval,ok,1,1,1,1
+Belanova,3oNy8cjBtJzLC07I70sklp,22874,Regional,1,0.3107,mx,Mexico,Latin America,MX,Belanova,ok,1,1,1,1
+Ski Aggu,6CP5wWvO8oIxedESJNCN4H,22874,Regional,1,0.4633,de,Germany,Europe,DE,Ski Aggu,ok,1,1,1,1
+BOWKYLION,2SWWw5uB9cO5m7zJQZqwmr,22822,Single-market,1,1.0,th,Thailand,Asia,,,no musicbrainz link,0,0,0,0
+Averagekidluke,6lFrRAoT64zvrLiL1edMhk,22812,Single-market,1,1.0,fi,Finland,Europe,FI,Averagekidluke,ok,1,1,1,1
+Young Thug,50co4Is1HCEo8bhOyUWKpn,22784,Global,1,0.2766,us,United States,USA & Canada,US,Young Thug,ok,1,1,1,1
+WOS,5YCc6xS5Gpj3EkaYGdjyNK,22776,Regional,1,0.4062,ar,Argentina,Latin America,AR,WOS,ok,1,1,1,1
+Nerieš,4qla74GaFZkhFIUQvGZAEN,22765,Single-market,1,0.9982,sk,Slovakia,Europe,,Nerieš,no country on record,0,0,0,0
+Suzan & Freek,77IW5ZK1smDQYYKDCQugXh,22713,Single-market,1,0.8911,nl,Netherlands,Europe,NL,Suzan & Freek,ok,1,1,1,1
+Felix Jaehn,4bL2B6hmLlMWnUEZnorEtG,22693,Global,1,0.3441,de,Germany,Europe,DE,Felix Jaehn,ok,1,1,1,1
+Dardan,3pjq2pDV9RR6VY55wBjVnp,22677,Regional,1,0.4846,de,Germany,Europe,DE,Dardan,ok,1,1,1,1
+Sicario,6x0pz3N2n51qG75kjMR4uV,22668,Single-market,1,1.0,gr,Greece,Europe,GR,Sicario,ok,1,1,1,1
+Capo Plaza,5SulO4l40qDuV9zUGLZx7n,22644,Single-market,1,1.0,it,Italy,Europe,IT,Capo Plaza,ok,1,1,1,1
+December Avenue,4qFxP3qN9GsnZDOkAE6x2m,22643,Single-market,1,0.9693,ph,Philippines,Asia,PH,December Avenue,ok,1,1,1,1
+J Abdiel,17SY5q1CMOZJBRuPcKWwPI,22617,Global,0,0.165,cr,Costa Rica,Latin America,PR,J Abdiel,ok,0,0,0,0
+Daniel Caesar,20wkVLutqVOYrc0kxFs7rA,22573,Regional,1,0.3958,ph,Philippines,Asia,CA,Daniel Caesar,ok,0,0,0,1
+OG Version,0Y2zzjMum7MSOCvI0GNbv5,22569,Single-market,1,1.0,lt,Lithuania,Europe,LT,OG Version,ok,1,1,1,1
+Red Hot Chili Peppers,0L8ExT028jH3ddEcZwqJJ5,22548,Regional,1,0.3385,nz,New Zealand,Australasia,US,Red Hot Chili Peppers,ok,0,1,0,1
+RM,2auC28zjQyVTsiZKNgPRGs,22527,Regional,0,0.1189,py,Paraguay,Latin America,KR,RM,ok,0,0,0,1
+YSY A,2qWK8K2Jfh67UqtwY8tCW6,22510,Regional,1,0.5833,ar,Argentina,Latin America,AR,YSY A,ok,1,1,1,1
+ヨルシカ,4UK2Lzi6fBfUi9rpDt6cik,22405,Single-market,1,0.9595,jp,Japan,Asia,JP,ヨルシカ,ok,1,1,1,1
+Jasmin Moallem,3cDi1D2FHMVgljfdB1QVgr,22405,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,יסמין מועלם,ok,1,1,1,1
+Miksu / Macloud,76dRoxKtDwYkgCQePok9cU,22339,Regional,1,0.4944,de,Germany,Europe,DE,Miksu,ok,1,1,1,1
+Diego & Victor Hugo,3k68C6mNMJL6OaAdWeW2ZF,22305,Single-market,1,1.0,br,Brazil,Latin America,BR,Diego & Victor Hugo,ok,1,1,1,1
+Lil Baby,5f7VJjfbwm532GiveGC0ZK,22271,Regional,1,0.4439,us,United States,USA & Canada,US,Lil Baby,ok,1,1,1,1
+Käärijä,6LkMGN0t3HDNL8hIvma70r,22254,Global,1,0.642,fi,Finland,Europe,FI,Käärijä,ok,1,1,1,1
+The Minds Of 99,6GTwMrB4u3hwcUyc9sU1UL,22242,Single-market,1,1.0,dk,Denmark,Europe,DK,The Minds of 99,ok,1,1,1,1
+Omah Lay,5yOvAmpIR7hVxiS6Ls5DPO,22224,Single-market,1,0.9707,ng,Nigeria,Sub-Saharan Africa,NG,Omah Lay,ok,1,1,1,1
+Becky Hill,4EPJlUEBy49EX1wuFOvtjK,22218,Regional,1,0.3492,ie,Ireland,Europe,GB,Becky Hill,ok,0,1,1,1
+Einár,0kKygNaCQjqVLrImIftRDJ,22209,Single-market,1,0.9965,se,Sweden,Europe,SE,Einár,ok,1,1,1,1
+KeBlack,7x3eTVPlBiPjXHn3qotY86,22141,Regional,1,0.5637,fr,France,Europe,FR,KeBlack,ok,1,1,1,1
+Polo G,6AgTAQt8XS6jRWi4sX7w49,22103,Regional,1,0.3644,us,United States,USA & Canada,US,Polo G,ok,1,1,1,1
+Ben Cristovao,1bpca6RQE5kp92pIwPMBE8,22073,Single-market,1,0.8767,cz,Czechia,Europe,CZ,Ben Cristovao,ok,1,1,1,1
+Tlinh,3diftVOq7aEIebXKkC34oR,22068,Single-market,1,1.0,vn,Vietnam,Asia,VN,tlinh,ok,1,1,1,1
+Michael Marcagi,4j96cMcT8GRi11qbvo1cLQ,22063,Global,0,0.1208,ie,Ireland,Europe,US,Michael Marcagi,ok,0,1,0,1
+Murilo Huff,3hq7WoPJsrRP0KMSLhUgRz,22012,Single-market,1,1.0,br,Brazil,Latin America,BR,Murilo Huff,ok,1,1,1,1
+Dillaz,15p1isN7VcGsjeSq8s9YeP,21983,Single-market,1,1.0,pt,Portugal,Europe,PT,Dillaz,ok,1,1,1,1
+任然,6f4srX54JFrLNK4aTJe2Sc,21942,Regional,1,0.4909,tw,Taiwan,Asia,CN,任然,ok,0,0,0,0
+BLANCO,1MRiIeZbc0cRuxOafDUCtH,21940,Single-market,1,0.993,it,Italy,Europe,IT,BLANCO,ok,1,1,1,1
+Pedro Capó,4QVBYiagIaa6ZGSPMbybpy,21937,Global,0,0.0727,es,Spain,Europe,PR,Pedro Capó,ok,0,0,0,0
+Taco Hemingway,7CJgLPEqiIRuneZSolpawQ,21936,Single-market,1,1.0,pl,Poland,Europe,PL,Taco Hemingway,ok,1,1,1,1
+PUN,6HEMZkIMQAPnd36iLsUlTx,21935,Single-market,1,1.0,th,Thailand,Asia,,,no musicbrainz link,0,0,0,0
+manifest,2WjzL05RyqIk5n53sZc9nf,21871,Single-market,1,1.0,tr,Turkiye,Europe,TR,manifest,ok,1,1,1,1
+Frankie Ruiz,4dLvccxeQIM5u80Ri0u9OV,21826,Regional,1,0.2524,ec,Ecuador,Latin America,US,Frankie Ruiz,ok,0,0,0,1
+Baby Gang,3LvwPiJQJ0da0GurKMToV0,21779,Single-market,1,0.7527,it,Italy,Europe,IT,Baby Gang,ok,1,1,1,1
+IU,3HqSLMAZ3g3d5poNaI7GOU,21753,Regional,1,0.3443,kr,South Korea,Asia,KR,IU,ok,1,1,1,1
+Dedublüman,5PRW6j58xEEWL4DDVEITKT,21744,Single-market,1,1.0,tr,Turkiye,Europe,TR,Dedublüman,ok,1,1,1,1
+Gabito Ballesteros,6Sbl0NT50roqWvy746MfVf,21743,Regional,1,0.5058,mx,Mexico,Latin America,MX,Gabito Ballesteros,ok,1,1,1,1
+Sobel,56VhOZOF6hwqrbNYwkmcsH,21733,Single-market,1,1.0,pl,Poland,Europe,PL,Sobel,ok,1,1,1,1
+FOLA,0FK1hXdXst70HD11n5J26z,21692,Single-market,1,1.0,ng,Nigeria,Sub-Saharan Africa,NG,FOLA,ok,1,1,1,1
+Kris Kross Amsterdam,4LcUpNlXFEleaLlelmkv2R,21691,Single-market,1,0.698,nl,Netherlands,Europe,NL,Kris Kross Amsterdam,ok,1,1,1,1
+Grupo Marca Registrada,1gW6pz5n1aK249L0GvfQCC,21657,Regional,1,0.5166,mx,Mexico,Latin America,MX,Grupo Marca Registrada,ok,1,1,1,1
+"ANH TRAI ""SAY HI""",4wZ6awunqaaVLl5j0WpDFu,21646,Single-market,1,1.0,vn,Vietnam,Asia,,"ANH TRAI ""SAY HI""",no country on record,0,0,0,0
+Roddy Ricch,757aE44tKEUQEqRuT6GnEB,21623,Global,1,0.2177,us,United States,USA & Canada,US,Roddy Ricch,ok,1,1,1,1
+KESI,2d7AMvzFwh5wUTuqQl3BAE,21602,Single-market,1,1.0,dk,Denmark,Europe,DK,KESI,ok,1,1,1,1
+Lalo Y Los Descalzos,3k7FDxixhDQYNuxOtiN7jl,21546,Single-market,1,1.0,py,Paraguay,Latin America,,,no musicbrainz link,0,0,0,0
+Hooja,054fVwphDX8QB8Pm7IjRcL,21425,Single-market,1,1.0,se,Sweden,Europe,SE,Hooja,ok,1,1,1,1
+Yahritza Y Su Esencia,51ZSh80McCt7vbqHouzW0A,21424,Global,0,0.124,gt,Guatemala,Latin America,US,Yahritza y su Esencia,ok,0,0,0,1
+Afroto,7yBuSjd5Z3w7acodk51evR,21416,Single-market,1,0.9771,eg,Egypt,Middle East & North Africa,EG,Afroto,ok,1,1,1,1
+Kaho Hung,3wYcmejLVtOoHIq9szUugh,21404,Single-market,1,1.0,hk,Hong Kong,Asia,HK,洪嘉豪,ok,1,1,1,1
+JJ Lin,7Dx7RhX0mFuXhCOUgB01uM,21403,Regional,1,0.4283,sg,Singapore,Asia,SG,林俊傑,ok,1,1,1,1
+Musketeers,0OjRa6r1EIPF5RZPy1SGz9,21353,Single-market,1,1.0,th,Thailand,Asia,,,no musicbrainz link,0,0,0,0
+Gera MX,2hejA1Dkf8v8R0koF44FvW,21341,Regional,1,0.2088,mx,Mexico,Latin America,MX,Gera MX,ok,1,1,1,1
+JISOO,6UZ0ba50XreR4TM8u322gs,21339,Global,0,0.1813,tw,Taiwan,Asia,KR,JISOO,ok,0,0,1,1
+MBT,7iCQglTnIkivy8E3yP7WMd,21293,Single-market,1,1.0,bg,Bulgaria,Europe,BG,MBT,ok,1,1,1,1
+Guilherme & Benuto,6m6e7D2TnV0aYMllFFwMxu,21261,Single-market,1,0.9954,br,Brazil,Latin America,BR,Guilherme & Benuto,ok,1,1,1,1
+Greeicy,5dbaLmK5SHLLg8Z4CcTJpX,21243,Regional,1,0.2408,co,Colombia,Latin America,CO,Greeicy,ok,1,1,1,1
+Odetari,7ITMCzIU9uII8gwRg8JAhc,21241,Regional,0,0.1864,kz,Kazakhstan,Asia,US,Odetari,ok,0,0,0,1
+GREY D,6d0dLenjy5CnR5ZMn2agiV,21205,Single-market,1,1.0,vn,Vietnam,Asia,,GREY D,no country on record,0,0,0,0
+STEIN27,2A3rmRL2kja5NoroAGdZPb,21190,Single-market,1,0.883,cz,Czechia,Europe,,,no musicbrainz link,0,0,0,0
+Standly,0rjms710nwQTdrQheXHJfz,21189,Regional,1,0.636,cl,Chile,Latin America,,Standly,no country on record,0,0,0,0
+Adie,1DlYnIiliftt6R21Y5NOW2,21176,Single-market,1,0.9584,ph,Philippines,Asia,PH,Adie,ok,1,1,1,1
+cakal,6CPZWzcKiOKkHn4L2XI4i2,21155,Single-market,1,1.0,tr,Turkiye,Europe,TR,cakal,ok,1,1,1,1
+Macaroni Empitsu,1t17z3vfuc82cxSDMrvryJ,21148,Single-market,1,1.0,jp,Japan,Asia,JP,マカロニえんぴつ,ok,1,1,1,1
+Motive,6sBSLIunx1Je0Y2T77wpkP,21128,Single-market,1,1.0,tr,Turkiye,Europe,TR,Motive,ok,1,1,1,1
+Sachet Tandon,6WOdPJmexxFINcKMkP2jMG,21105,Single-market,1,0.9355,in,India,Asia,IN,Sachet Tandon,ok,1,1,1,1
+APHACA,5Ppbc55kNdjvxP8Tw2P8S9,21078,Single-market,1,1.0,dk,Denmark,Europe,,,no musicbrainz link,0,0,0,0
+Yiyo Sarante,2rwLjVHS15sfzciKXXNbgA,21035,Regional,1,0.6561,do,Dominican Republic,Latin America,,Yiyo Sarante,no country on record,0,0,0,0
+Banda MS de Sergio Lizárraga,2C6i0I5RiGzDKN9IAF8reh,21024,Regional,1,0.4263,mx,Mexico,Latin America,,,not found,0,0,0,0
+Tiara Andini,0kPb52ySN2k9P6wEZPTUzm,20979,Single-market,1,0.9487,id,Indonesia,Asia,ID,Tiara Andini,ok,1,1,1,1
+Jorge & Mateus,1elUiq4X7pxej6FRlrEzjM,20963,Single-market,1,0.9987,br,Brazil,Latin America,BR,Jorge & Mateus,ok,1,1,1,1
+Kid Yugi,0EUR8jz8L936AEbV2Spkca,20887,Single-market,1,1.0,it,Italy,Europe,IT,Kid Yugi,ok,1,1,1,1
+DJ Luian,64aJYyrXljOodnUG6jvhRD,20846,Global,0,0.0777,cl,Chile,Latin America,PR,DJ Luian,ok,0,0,0,0
+Artie 5ive,2R4kNOwHUUsuDYhKsESVbF,20833,Single-market,1,1.0,it,Italy,Europe,IT,Artie 5ive,ok,1,1,1,1
+De La Ghetto,3EiLUeyEcA6fbRPSHkG5kb,20829,Regional,0,0.153,sv,El Salvador,Latin America,PR,De La Ghetto,ok,0,0,0,0
+Mgk666,6yTJ8tQyoUxgf6aqbpsXhQ,20790,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+RPT MCK,1zSv9qZANOWB4HRE8sxeTL,20708,Single-market,1,1.0,vn,Vietnam,Asia,VN,RPT MCK,ok,1,1,1,1
+Alfredo Olivas,5xYNmNkaWRqu3e5F4UXME8,20678,Single-market,1,0.9857,mx,Mexico,Latin America,MX,Alfredo Olivas,ok,1,1,1,1
+Jósean Log,1LMyTeRhjaitILs98h3MaF,20621,Regional,0,0.1964,bo,Bolivia,Latin America,MX,Jósean Log,ok,0,1,1,1
+The Game,0NbfKEOTQCcwd6o7wSDOHI,20590,Global,0,0.1253,za,South Africa,Sub-Saharan Africa,US,The Game,ok,0,1,0,1
+Maisak,6B1hSmaLdOvChinK2Z7gfi,20543,Global,1,0.2038,co,Colombia,Latin America,CO,Maisak,ok,1,1,1,1
+Brytiago,00XhexlJEXQstHimpZN910,20539,Global,0,0.1608,cl,Chile,Latin America,PR,Brytiago,ok,0,0,0,0
+Playboi Carti,699OTQXzgjhIYAHMy9RyPD,20509,Regional,0,0.1191,us,United States,USA & Canada,US,Playboi Carti,ok,1,1,1,1
+Ingratax,62YF0FglEltB3CnVIjoko8,20500,Global,0,0.115,bo,Bolivia,Latin America,MX,Ingratax,ok,0,1,1,1
+Dove Cameron,2W8yFh0Ga6Yf3jiayVxwkE,20448,Global,0,0.0549,bg,Bulgaria,Europe,US,Dove Cameron,ok,0,0,0,1
+Ares,1iRlPYW9AnnyLTPfy53Mj9,20420,Single-market,1,1.0,fi,Finland,Europe,FI,Ares,ok,1,1,1,1
+Amenazzy,6kq4GHwUcUojGIu0ziSNXf,20408,Single-market,1,0.5281,do,Dominican Republic,Latin America,DO,Amenazzy,ok,1,1,1,1
+Sadraddin,47UTUDCdtoo8P4YQAq9uFr,20323,Single-market,1,1.0,kz,Kazakhstan,Asia,KZ,Sadraddin,ok,1,1,1,1
+Slow J,7crp1tZcefnjT5RuL6WZQ0,20296,Single-market,1,1.0,pt,Portugal,Europe,PT,Slow J,ok,1,1,1,1
+Dire Straits,0WwSkZ7LtFUFjGjMZBMt6T,20288,Regional,1,0.2569,nz,New Zealand,Australasia,GB,Dire Straits,ok,0,1,0,1
+DENNIS,6xlRSRMLgZbsSNd0BMobwy,20268,Regional,1,0.3734,br,Brazil,Latin America,BR,DENNIS,ok,1,1,1,1
+Noa Kirel,1wak0ZG1LUrZPYx8RDTQoD,20241,Single-market,1,0.945,il,Israel,Middle East & North Africa,IL,Noa Kirel,ok,1,1,1,1
+Soobin Hoang Son,6CGGvCBHWqQ4HXtn5aLhbh,20193,Single-market,1,1.0,vn,Vietnam,Asia,VN,Soobin,ok,1,1,1,1
+Engel Montaz,11oaKJc8rsz6x8YPVjca4X,20150,Regional,1,0.4899,do,Dominican Republic,Latin America,,,no musicbrainz link,0,0,0,0
+Alejandro Fernandez,6sq1yF0OZEWA4xoXVKW1L9,20147,Regional,1,0.5183,mx,Mexico,Latin America,MX,Alejandro Fernández,ok,1,1,1,1
+Fireboy DML,75VKfyoBlkmrJFDqo1o2VY,20019,Global,1,0.5522,ng,Nigeria,Sub-Saharan Africa,NG,Fireboy DML,ok,1,1,1,1
+The Ronettes,7CyeXFnOrfC1N6z4naIpgo,20007,Global,0,0.1294,mt,Malta,Europe,US,The Ronettes,ok,0,0,0,1
+ששון איפרם שאולוב,1Wq2STGiL7ZaIHAm5jMakc,20003,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,ששון איפרם שאולוב,ok,1,1,1,1
+Y2K,6USMTwO0MNDnKte5a5h0xx,19987,Global,0,0.0358,hu,Hungary,Europe,US,Y2K,ok,0,0,0,1
+Free Finga,3jfKIjYYnAfdUW40Uragnd,19961,Single-market,1,1.0,lt,Lithuania,Europe,LT,Free Finga,ok,1,1,1,1
+Luis Vega,5JMJt80HJWR1e4hMw63Z5t,19946,Single-market,1,1.0,bo,Bolivia,Latin America,,,no musicbrainz link,0,0,0,0
+Kabát,2f1Czzz5n4BX80U6cksGr9,19943,Single-market,1,0.964,cz,Czechia,Europe,CZ,Kabát,ok,1,1,1,1
+Chino Pacas,2rmkQLzj0k4nZdQehOUByO,19939,Regional,1,0.3257,mx,Mexico,Latin America,MX,Chino Pacas,ok,1,1,1,1
+Lenin Ramírez,3hTffafUYLLgO4yuPAxb5U,19883,Regional,1,0.2684,mx,Mexico,Latin America,MX,Lenin Ramírez,ok,1,1,1,1
+Aerozen,5RqcTk3xp9dW1BLsdQ0NE9,19876,Single-market,1,1.0,ro,Romania,Europe,,,no musicbrainz link,0,0,0,0
+DEKKO,6ZvYYrrfpb1Z7kICDyxWQE,19864,Global,0,0.1188,pe,Peru,Latin America,,,no musicbrainz link,0,0,0,0
+RnBoi,4yPFe6ZiSjH5mgjDwiYZgc,19828,Regional,1,0.3232,fr,France,Europe,FR,RnBoi,ok,1,1,1,1
+SB Maffija,0AEQNlJAZeghMaFyIYfrQG,19800,Single-market,1,1.0,pl,Poland,Europe,PL,SB Maffija,ok,1,1,1,1
+Dessita,1WOWylyMYTYIkDJmKLeSpQ,19792,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Десита,ok,1,1,1,1
+Kingfishr,6c2qQFq3xfxFJndX6wSe4f,19768,Single-market,1,1.0,ie,Ireland,Europe,IE,Kingfishr,ok,1,1,1,1
+Tedua,1AgAVqo74e2q4FVvg0xpT7,19766,Single-market,1,1.0,it,Italy,Europe,IT,Tedua,ok,1,1,1,1
+Pablo Chill-E,2XcZshqzPKm3iZcmt73R8D,19761,Regional,1,0.8305,cl,Chile,Latin America,CL,Pablo Chill‐E,ok,1,1,1,1
+Juicy Luicy,3tMTXQyRrPmMyHv5SoC0TV,19745,Single-market,1,0.9875,id,Indonesia,Asia,,,no musicbrainz link,0,0,0,0
+TOMORROW X TOGETHER,0ghlgldX5Dd6720Q3qFyQB,19729,Regional,0,0.1549,my,Malaysia,Asia,KR,TOMORROW X TOGETHER,ok,0,0,1,1
+Wet Bed Gang,5jfz7uWPwf03hdEewW8AI8,19702,Single-market,1,1.0,pt,Portugal,Europe,PT,Wet Bed Gang,ok,1,1,1,1
+a-ha,2jzc5TC5TVFLXQlBNiIUzE,19696,Global,0,0.1864,ch,Switzerland,Europe,NO,a‐ha,ok,0,0,1,1
+Mesita,2IKdK6PbitvCiXt1t2bPU6,19684,Regional,1,0.4136,uy,Uruguay,Latin America,UY,Mesita,ok,1,1,1,1
+Addison Rae,4gvjmrtzydbMpyJaXUtwvP,19652,Global,0,0.1168,au,Australia,Australasia,US,Addison Rae,ok,0,1,0,1
+Antoon,5sBoNBXFMzoZjgHLbQueeG,19649,Single-market,1,1.0,nl,Netherlands,Europe,NL,Antoon,ok,1,1,1,1
+Ufo361,5pVRwX5ZQR7hfJ18w8ZYkl,19637,Regional,1,0.3409,de,Germany,Europe,DE,Ufo361,ok,1,1,1,1
+Bazzi,4GvEc3ANtPPjt1ZJllr5Zl,19571,Global,0,0.1255,my,Malaysia,Asia,US,Bazzi,ok,0,0,0,1
+Faheem Abdullah,05etL4pzWd6TSv1x5WrlG3,19564,Regional,1,0.472,pk,Pakistan,Asia,IN,Faheem Abdullah,ok,0,0,1,1
+Lyodra,6Sv2jkzH9sWQjwghW5ArMG,19522,Single-market,1,0.8354,id,Indonesia,Asia,,Lyodra,no country on record,0,0,0,0
+andreas odbjerg,6aHaYKL09sA8L260zXNlVR,19487,Single-market,1,1.0,dk,Denmark,Europe,,,no musicbrainz link,0,0,0,0
+Daniil,734Ea35ORu5chErtoqMMtU,19475,Single-market,1,1.0,is,Iceland,Europe,,Daniil,no country on record,0,0,0,0
+Pommelien Thijs,3zGV7t4BDmYZBLVA24487b,19466,Single-market,1,0.9177,be,Belgium,Europe,BE,Pommelien Thijs,ok,1,1,1,1
+H.E.R.,3Y7RZ31TRPVadSFVy1o8os,19461,Regional,1,0.3152,ph,Philippines,Asia,US,H.E.R.,ok,0,0,0,1
+Nadhif Basalamah,6UgERnTHmjk3qXM9x5vzyO,19448,Single-market,1,0.5056,my,Malaysia,Asia,ID,Nadhif Basalamah,ok,0,0,1,1
+Kelvin Momo,4VlxI0WKDh7HFgHjXcfj6v,19435,Single-market,1,1.0,za,South Africa,Sub-Saharan Africa,,Kelvin Momo,no country on record,0,0,0,0
+emmanuellcortess_,7hDt3OE2ubsKzO9rMYPXox,19407,Regional,0,0.1111,gt,Guatemala,Latin America,US,Emmanuel Cortes,ok,0,0,0,1
+Naps,6W5uA6CNMf3hd2j4a2XWCx,19364,Regional,1,0.7033,fr,France,Europe,FR,Naps,ok,1,1,1,1
+Victor Mendivil,5YqI7p8zYsOpKJtjxYdOce,19328,Single-market,1,0.9043,mx,Mexico,Latin America,,Victor Mendivil,no country on record,0,0,0,0
+Roxy Dekker,6YznhKZUZFVr418x7OUi3z,19316,Single-market,1,0.8799,nl,Netherlands,Europe,NL,Roxy Dekker,ok,1,1,1,1
+UNDERGRUNN,1LyYIhqdjG9R9VdIRSftBb,19312,Single-market,1,1.0,no,Norway,Europe,NO,Undergrunn,ok,1,1,1,1
+Nelly Furtado,2jw70GZXlAI8QzWeY2bgRc,19288,Global,0,0.1943,ie,Ireland,Europe,CA,Nelly Furtado,ok,0,1,0,1
+Alejo,50sIhX3HytFEwQXZJLUZQE,19279,Global,0,0.1146,ec,Ecuador,Latin America,,,no musicbrainz link,0,0,0,0
+Fy,0WxSlQlue0fq99fXfGBmxA,19265,Single-market,1,1.0,gr,Greece,Europe,GR,Fy,ok,1,1,1,1
+Fabio Asher,6FTLayBxjkQeanFdUusk1I,19241,Single-market,1,0.5042,my,Malaysia,Asia,,,no musicbrainz link,0,0,0,0
+Alok,0NGAZxHanS9e0iNHpR8f2W,19228,Regional,1,0.2964,br,Brazil,Latin America,BR,Alok,ok,1,1,1,1
+Hugo & Guilherme,1LIuN7ov1IBQDdLsU83ojl,19218,Single-market,1,0.9653,br,Brazil,Latin America,BR,Hugo & Guilherme,ok,1,1,1,1
+buitruonglinh,7Cp2hGcriAaDUAWpXnSEwm,19163,Single-market,1,1.0,vn,Vietnam,Asia,VN,buitruonglinh,ok,1,1,1,1
+Molly Sandén,0NRMzT05nsc8mTm4iUvuHY,19116,Single-market,1,0.9472,se,Sweden,Europe,SE,Molly Sandén,ok,1,1,1,1
+Los Dareyes De La Sierra,1ZMJSCQw8DIefcLb1FIpY0,19112,Regional,1,0.2891,mx,Mexico,Latin America,US,Dareyes de la Sierra,ok,0,0,0,1
+Ali Gatie,4rTv3Ejc7hKMtmoBOK1B4T,19090,Global,0,0.1816,my,Malaysia,Asia,CA,Ali Gatie,ok,0,0,0,1
+Ant Wan,51TXQniEQkYh89tfLjiuSy,19075,Single-market,1,0.9966,se,Sweden,Europe,SE,Ant Wan,ok,1,1,1,1
+Talwiinder,6QoCrBHsojKnOrsGNfRcTN,19050,Regional,1,0.7898,pk,Pakistan,Asia,IN,Talwiinder,ok,0,0,1,1
+Camila,2gRP1Ezbtj3qrERnd0XasU,19042,Regional,1,0.2027,bo,Bolivia,Latin America,MX,Camila,ok,0,1,1,1
+Ballinciaga,7GgWpPrcNYH90st7I3nJtv,19036,Single-market,1,0.9945,no,Norway,Europe,NO,Ballinciaga,ok,1,1,1,1
+Mirella,5m8QXFAKCuty66pOzy9aPZ,19029,Single-market,1,1.0,fi,Finland,Europe,FI,Mirella,ok,1,1,1,1
+La Arrolladora Banda El Limón De Rene Camacho,5bSfBBCxY8QAk4Pifveisz,19028,Regional,1,0.6463,mx,Mexico,Latin America,MX,La Arrolladora Banda El Limón de René Camacho,ok,1,1,1,1
+Aron Can,4jfe3cL8wzjPxD9CViP2dW,19021,Single-market,1,1.0,is,Iceland,Europe,,,no musicbrainz link,0,0,0,0
+6ix9ine,7gZfnEnfiaHzxARJ2LeXrf,18932,Global,0,0.0868,sk,Slovakia,Europe,US,Tekashi 6ix9ine,ok,0,0,0,1
+King,5NHm4TU5Twz7owibYxJfFU,18919,Regional,1,0.7554,in,India,Asia,IN,King,ok,1,1,1,1
+SADU,15lwjkERMR7PNuyja5wX5K,18911,Single-market,1,1.0,ee,Estonia,Europe,EE,SADU,ok,1,1,1,1
+Dionela,1chOgh5tgwfiyJ2zhUHwBj,18909,Regional,1,0.7264,ph,Philippines,Asia,PH,Dionela,ok,1,1,1,1
+Nat King Cole,7v4imS0moSyGdXyLgVTIV7,18887,Global,1,0.2397,mt,Malta,Europe,US,Nat King Cole,ok,0,0,0,1
+Ronghao Li,0rTP0x4vRFSDbhtqcCqc8K,18863,Regional,1,0.8307,tw,Taiwan,Asia,CN,李荣浩,ok,0,0,0,0
+Angèle,3QVolfxko2UyCOtexhVTli,18860,Regional,1,0.4691,fr,France,Europe,BE,Angèle,ok,0,1,1,1
+Ado,6mEQK9m2krja6X1cfsAjfl,18856,Regional,1,0.9303,jp,Japan,Asia,JP,Ado,ok,1,1,1,1
+French Montana,6vXTefBL93Dj5IqAWq6OTv,18816,Global,1,0.2695,ca,Canada,USA & Canada,US,French Montana,ok,0,1,1,1
+Samra,6h1s4i4XKIYv4ErDelLDN0,18789,Regional,1,0.394,de,Germany,Europe,DE,Samra,ok,1,1,1,1
+Pink Sweat$,1W7FNibLa0O0b572tB2w7t,18774,Regional,0,0.1486,th,Thailand,Asia,US,Pink Sweat$,ok,0,0,0,1
+Karpe,3X23gpg1vPacr0hBARyxtN,18757,Single-market,1,0.9818,no,Norway,Europe,NO,Karpe,ok,1,1,1,1
+yung kai,6zO1dZ40fTZ5hY9NnnRJSk,18745,Regional,0,0.1868,sg,Singapore,Asia,CA,yung kai,ok,0,0,0,1
+Ezhel,6LnJKrtFnTEGdbWQ2riWCL,18711,Single-market,1,0.997,tr,Turkiye,Europe,TR,Ezhel,ok,1,1,1,1
+Oscar,6dKPNkSEQOrRRvZz63Y47F,18710,Single-market,1,1.0,ro,Romania,Europe,RO,Oscar,ok,1,1,1,1
+Lola Indigo,3bvfu2KAve4lPHrhEFDZna,18699,Single-market,1,0.8859,es,Spain,Europe,ES,Lola Indigo,ok,1,1,1,1
+Kevin Roldan,1RBzGO6Nm3uyhUSxP7EDWO,18691,Global,0,0.1673,co,Colombia,Latin America,CO,Kevin Roldán,ok,1,1,1,1
+Kodak Black,46SHBwWsqBkxI7EeeBEQG7,18687,Global,0,0.1175,us,United States,USA & Canada,US,Kodak Black,ok,1,1,1,1
+Amble,5ZC7GPz5h9zkEfjZBUDNzI,18650,Single-market,1,1.0,ie,Ireland,Europe,IE,Amble,ok,1,1,1,1
+Tears For Fears,4bthk9UfsYUYdcFyqxmSUU,18644,Global,1,0.2948,gb,United Kingdom,Europe,GB,Tears for Fears,ok,1,1,1,1
+Madison Beer,2kRfqPViCqYdSGhYSM9R0Q,18621,Regional,0,0.1434,my,Malaysia,Asia,US,Madison Beer,ok,0,0,0,1
+Badshah,0y59o4v8uw5crbN9M3JiL1,18621,Single-market,1,0.8419,in,India,Asia,IN,Badshah,ok,1,1,1,1
+Mark Ronson,3hv9jJF3adDNsBSIQDqcjp,18616,Global,0,0.1159,gb,United Kingdom,Europe,GB,Mark Ronson,ok,1,1,1,1
+Bryson Tiller,2EMAnMvWE2eb56ToJVfCWs,18561,Regional,0,0.1927,za,South Africa,Sub-Saharan Africa,US,Bryson Tiller,ok,0,1,0,1
+*NSYNC,6Ff53KvcvAj5U7Z1vojB5o,18527,Global,0,0.0412,mt,Malta,Europe,US,*NSYNC,ok,0,0,0,1
+The Bausa,7krakxeyEmge6pzTthKNyg,18508,Single-market,1,0.7694,no,Norway,Europe,NO,The Bausa,ok,1,1,1,1
+Rochy RD,4riOEaOW5hCeqomFDBk0aP,18505,Single-market,1,0.918,do,Dominican Republic,Latin America,DO,Rochy RD,ok,1,1,1,1
+Lasso,3SCOuAxngTC1yGjKMcIPEd,18455,Global,0,0.1595,pe,Peru,Latin America,VE,Lasso,ok,0,1,1,1
+Shashwat Sachdev,465OXuCU8YZNmVG1leLwQ9,18449,Regional,1,0.6133,in,India,Asia,IN,Shashwat Sachdev,ok,1,1,1,1
+Luis Miguel,2nszmSgqreHSdJA3zWPyrW,18435,Regional,1,0.4659,mx,Mexico,Latin America,MX,Luis Miguel,ok,1,1,1,1
+Saran,3moR9d0X97NAtZRhHWOta5,18404,Single-market,1,1.0,th,Thailand,Asia,TH,SARAN,ok,1,1,1,1
+A Boogie Wit da Hoodie,31W5EY0aAly4Qieq6OFu6I,18352,Global,1,0.2028,ca,Canada,USA & Canada,US,A Boogie Wit da Hoodie,ok,0,1,1,1
+Natalia Lafourcade,1hcdI2N1023RvSwLzTtdsp,18349,Global,0,0.1431,mx,Mexico,Latin America,MX,Natalia Lafourcade,ok,1,1,1,1
+Lil Kleine,3AlRiyjMywTVNzTcHbf9QT,18324,Single-market,1,0.881,nl,Netherlands,Europe,NL,Lil’ Kleine,ok,1,1,1,1
+Childish Gambino,73sIBHcqh3Z3NyqHKZ7FOL,18307,Regional,1,0.2557,lt,Lithuania,Europe,US,Childish Gambino,ok,0,0,0,1
+Vishal-Shekhar,6Mv8GjQa7LKUGCAqa9qqdb,18294,Regional,1,0.8147,in,India,Asia,IN,Vishal-Shekhar,ok,1,1,1,1
+Israel & Rodolffo,41QLxRXlc2NwfJZkHGHKid,18268,Single-market,1,0.9394,br,Brazil,Latin America,BR,Israel & Rodolffo,ok,1,1,1,1
+LFERDA,0bmKQDkU4J3gUykZS8tb6v,18182,Single-market,1,1.0,ma,Morocco,Middle East & North Africa,MA,LFERDA,ok,1,1,1,1
+Number_i,4XFkDALFTsSHVnRtJSsaMN,18176,Single-market,1,1.0,jp,Japan,Asia,JP,Number_i,ok,1,1,1,1
+Jaxomy,1c3uso4iIeeX3P0bhKaQDq,18171,Global,0,0.0626,sk,Slovakia,Europe,DE,Jaxomy,ok,0,0,1,1
+Hawk,0vUcZVCNG7i5OV0zb8Icfw,18128,Single-market,1,1.0,gr,Greece,Europe,GR,Hawk,ok,1,1,1,1
+Miss Li,04HqRx07Bv9gh7rsrMTqs7,18126,Single-market,1,0.9542,se,Sweden,Europe,SE,Miss Li,ok,1,1,1,1
+Wang,3ef2an5giEP6Hc60lKEVEy,18125,Single-market,1,1.0,gr,Greece,Europe,GR,Wang,ok,1,1,1,1
+Mohammed Saeed,1ZpCdBZ3rL0mXxMhzhOBvi,18123,Single-market,1,0.9128,eg,Egypt,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+CRO,3utZ2yeQk0Z3BCOBWP7Vlu,18120,Regional,1,0.5558,at,Austria,Europe,DE,CRO,ok,0,1,1,1
+Monetochka,0yp6xP5xe1qarfugfTixOK,18090,Regional,1,0.6202,by,Belarus,Europe,LT,Монеточка,ok,0,0,1,1
+Arizona Zervas,0vRvGUQVUjytro0xpb26bs,18077,Global,0,0.0355,ca,Canada,USA & Canada,US,Arizona Zervas,ok,0,1,1,1
+Mirrr,5zSQoNQ9o2dnT1LPTzDxg7,18075,Single-market,1,1.0,th,Thailand,Asia,TH,Mirrr,ok,1,1,1,1
+El Jordan 23,1fIJZfSmqQkuqfKNRmrS1V,18061,Single-market,1,0.8852,cl,Chile,Latin America,,El Jordan 23,no country on record,0,0,0,0
+Kris R.,3i6lAgVHplDXb6zrjIeBeK,18001,Single-market,1,0.6441,co,Colombia,Latin America,,Kris R.,no country on record,0,0,0,0
+Trevor Daniel,7uaIm6Pw7xplS8Dy06V6pT,17999,Global,0,0.0532,my,Malaysia,Asia,US,Trevor Daniel,ok,0,0,0,1
+MOLIY,2hVWBpjLW4Q7fboYz2pVYK,17986,Global,0,0.0557,lu,Luxembourg,Europe,US,MOLIY,ok,0,0,0,1
+Niska,7CUFPNi1TU8RowpnFRSsZV,17957,Regional,1,0.6187,fr,France,Europe,FR,Niska,ok,1,1,1,1
+Edan 呂爵安,5jewGMrZtMNJk5OsZ61Cpo,17947,Single-market,1,1.0,hk,Hong Kong,Asia,HK,呂爵安,ok,1,1,1,1
+Coi Leray,6AMd49uBDJfhf30Ak2QR5s,17894,Global,0,0.0676,au,Australia,Australasia,US,Coi Leray,ok,0,1,0,1
+Carolina Gaitán - La Gaita,29PgYEggDV3cDP9QYTogwv,17890,Global,0,0.0554,gb,United Kingdom,Europe,CO,Carolina Gaitán,ok,0,0,0,1
+PNL,3NH8t45zOTqzlZgBvZRjvB,17884,Regional,1,0.8466,fr,France,Europe,FR,PNL,ok,1,1,1,1
+Shouse,2TcGJdSOiOvITBzhvfX8XB,17862,Global,0,0.1416,lt,Lithuania,Europe,AU,Shouse,ok,0,0,0,1
+Roc Boyz,09qHO1fFJ6iIeTuCjO7Bfa,17861,Single-market,1,0.9339,no,Norway,Europe,NO,Roc Boyz,ok,1,1,1,1
+For Revenge,0f6TyESD8E1mD2oLJ4TGv1,17856,Single-market,1,0.9425,id,Indonesia,Asia,ID,for Revenge,ok,1,1,1,1
+Maná,7okwEbXzyT2VffBmyQBWLz,17834,Regional,0,0.1687,ec,Ecuador,Latin America,MX,Maná,ok,0,1,1,1
+PARTYNEXTDOOR,2HPaUgqeutzr3jx5a9WyDV,17810,Regional,1,0.239,ca,Canada,USA & Canada,CA,PARTYNEXTDOOR,ok,1,1,1,1
+Only Monday,2zByTMDKM5g76Kbz4huf0A,17810,Single-market,1,1.0,th,Thailand,Asia,TH,Only Monday,ok,1,1,1,1
+Hamza,5gs4Sm2WQUkcGeikMcVHbh,17792,Regional,1,0.4964,fr,France,Europe,BE,Hamza,ok,0,1,1,1
+Laufey,7gW0r5CkdEUMm42w9XpyZO,17772,Regional,1,0.3443,is,Iceland,Europe,IS,Laufey,ok,1,1,1,1
+Gibbs,1T4HxOYolAEb5PadIVKdWZ,17760,Single-market,1,0.9986,pl,Poland,Europe,PL,Gibbs,ok,1,1,1,1
+Los Bukis,16kOCiqZ1auY4sokSeZuKf,17699,Regional,1,0.4364,ni,Nicaragua,Latin America,MX,Los Bukis,ok,0,1,1,1
+Zé Felipe,7cmuxPnXRJxwuYDHfbD8Eu,17694,Regional,1,0.7372,br,Brazil,Latin America,BR,Zé Felipe,ok,1,1,1,1
+Agust D,5RmQ8k4l3HZ8JoPb4mNsML,17683,Global,1,0.2012,th,Thailand,Asia,KR,Agust D,ok,0,0,1,1
+DMS,74T1WwwA8A9fXkT3jhk49D,17682,Single-market,1,0.9947,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+Ishay Ribo,3VTm1513t2LL1mSKzzyQuj,17673,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,ישי ריבו,ok,1,1,1,1
+Giveon,4fxd5Ee7UefO4CUXgwJ7IP,17641,Global,1,0.2871,za,South Africa,Sub-Saharan Africa,US,GIVĒON,ok,0,1,0,1
+Pailita,4yxLYO2imECxGYTTV7RQKb,17622,Single-market,1,1.0,cl,Chile,Latin America,CL,Pailita,ok,1,1,1,1
+Chris Rea,5KEG7G8LDYlHgFDqZyEEs2,17597,Global,0,0.1581,mt,Malta,Europe,GB,Chris Rea,ok,0,0,1,1
+Ed Maverick,3JSSjGYcIkgsrz7892CelT,17590,Regional,1,0.371,mx,Mexico,Latin America,MX,Ed Maverick,ok,1,1,1,1
+Irina Kairatovna,0AGZvVUGRD63ticvhaXZx1,17582,Single-market,1,0.9899,kz,Kazakhstan,Asia,KZ,Ирина Қайратовна,ok,1,1,1,1
+Żabson,0QR764k0D36npmTMWx5bft,17560,Single-market,1,1.0,pl,Poland,Europe,PL,Żabson,ok,1,1,1,1
+Saul,6xg3PSVEwviVyfnx3mtsPL,17535,Single-market,1,0.8736,sk,Slovakia,Europe,,,no musicbrainz link,0,0,0,0
+Bedoes,0LX2VNf5w4iOHW1yyIqb74,17444,Single-market,1,1.0,pl,Poland,Europe,PL,Bedoes,ok,1,1,1,1
+KayBlack,2h5Ha0ZiMFmOQD3iYcSXsy,17430,Single-market,1,0.8268,br,Brazil,Latin America,,,no musicbrainz link,0,0,0,0
+Portion Boys,04UpsyroM3wyQYwhYd9mSv,17372,Single-market,1,1.0,fi,Finland,Europe,FI,Portion Boys,ok,1,1,1,1
+JustaTee,3rjcQ5VIWCN4q7UFetzdeO,17353,Single-market,1,1.0,vn,Vietnam,Asia,VN,JustaTee,ok,1,1,1,1
+FLEMMING,0YLlTW9rW7ZCy2cA2u3RYk,17348,Single-market,1,0.9726,nl,Netherlands,Europe,NL,FLEMMING,ok,1,1,1,1
+Rvfv,2CCgb0KApjfQDuTppovpf8,17345,Single-market,1,0.9622,es,Spain,Europe,ES,Rvfv,ok,1,1,1,1
+L'morphine,4vyibjuGePnrB7BzbHkA6u,17331,Single-market,1,1.0,ma,Morocco,Middle East & North Africa,,,no musicbrainz link,0,0,0,0
+Victony,1E5hfn5BduN2nnoZCJmUVG,17316,Single-market,1,0.9516,ng,Nigeria,Sub-Saharan Africa,NG,Victony,ok,1,1,1,1
+Costi,5BTRN678gL6XT4kv3TBopQ,17308,Single-market,1,1.0,fi,Finland,Europe,FI,Costi,ok,1,1,1,1
+La Joaqui,60XHOAhvEBiV6BGBOv8ClM,17281,Regional,1,0.3704,ar,Argentina,Latin America,AR,La Joaqui,ok,1,1,1,1
+Klavdia Petrivna,5BwbVAdT6rFF2vGVE8su2y,17273,Single-market,1,1.0,ua,Ukraine,Europe,UA,Klavdia Petrivna,ok,1,1,1,1
+Lauren Spencer-Smith,79AyR6ATpj2LTPxfb6FX50,17254,Global,0,0.1095,no,Norway,Europe,CA,Lauren Spencer Smith,ok,0,0,0,1
+Yuridia,5B8ApeENp4bE4EE3LI8jK2,17225,Regional,1,0.3246,mx,Mexico,Latin America,MX,Yuridia,ok,1,1,1,1
+Clarent,78F6Xkd46aMHkr4AP60TXY,17221,Regional,1,0.4219,es,Spain,Europe,PR,Clarent,ok,0,0,0,0
+Ernia,3fhMfkPPzksWuw0hEm4ldm,17201,Single-market,1,1.0,it,Italy,Europe,IT,Ernia,ok,1,1,1,1
+Maanu,3scNK8e4mqnP6Rb8a3lwZY,17178,Regional,1,0.6826,pk,Pakistan,Asia,PK,Maanu,ok,1,1,1,1
+Yo Yo Honey Singh,7uIbLdzzSEqnX0Pkrb56cR,17174,Single-market,1,0.7169,in,India,Asia,IN,Yo Yo Honey Singh,ok,1,1,1,1
+Bernadya,47z98pKd71yIbgXwe9LPVC,17162,Single-market,1,0.9358,id,Indonesia,Asia,ID,Bernadya,ok,1,1,1,1
+LBI利比,1xMn0bhYRWHDV01mU8gP1J,17144,Regional,1,0.401,tw,Taiwan,Asia,CN,LBI利比,ok,0,0,0,0
+Last Child,1v1khTmozNfxB2ET1Ep288,17137,Single-market,1,0.9964,id,Indonesia,Asia,ID,Last Child,ok,1,1,1,1
+Heuss L'enfoiré,3YwqjMyrRfuixi2pbgTGCE,17122,Regional,1,0.7102,fr,France,Europe,FR,Heuss L’enfoiré,ok,1,1,1,1
+Sexmane,2JSX0lIYekUp6F301cTHkq,17098,Single-market,1,1.0,fi,Finland,Europe,FI,Sexmane,ok,1,1,1,1
+Clave Especial,0NlNru2YcUz6RbnpYGQz26,17087,Regional,1,0.4594,mx,Mexico,Latin America,US,Clave Especial,ok,0,0,0,1
+Anastasia,2FTua3TeIGnmQQrN80DinP,17074,Single-market,1,1.0,gr,Greece,Europe,,,no musicbrainz link,0,0,0,0
+Twenty One Pilots,3YQKmKGau1PzlVlkL1iodx,17067,Global,0,0.0949,lv,Latvia,Europe,US,twenty one pilots,ok,0,0,0,1
+THE ANXIETY,64H8UqGLbJFHwKtGxiV8OP,17054,Global,0,0.0724,nz,New Zealand,Australasia,US,THE ANXIETY,ok,0,1,0,1
+Soppgirobygget,03SBMfoHX3EUENFwFoLN5i,17043,Single-market,1,0.5742,no,Norway,Europe,,Soppgirobygget,no country on record,0,0,0,0
+Bella Kay,4Z8MrrKMBHMPa8d04Ivur8,17042,Global,0,0.1007,ie,Ireland,Europe,US,Bella Kay,ok,0,1,0,1
+Gesaffelstein,3hteYQFiMFbJY7wS0xDymP,17040,Global,0,0.135,bg,Bulgaria,Europe,FR,Gesaffelstein,ok,0,0,1,1
+blackbear,2cFrymmkijnjDg9SS92EPM,17036,Global,0,0.0866,sa,Saudi Arabia,Middle East & North Africa,US,blackbear,ok,0,0,0,1
+Lauri Haav,4cmLVUbkth6BauCptSGKsV,17035,Single-market,1,1.0,fi,Finland,Europe,FI,Lauri Haav,ok,1,1,1,1
+John Lennon,4x1nvY2FN8jxqAFA0DA02H,17029,Global,0,0.1444,mt,Malta,Europe,GB,John Lennon,ok,0,0,1,1
+Creeds,2gW0M5fn2r7Lo4Hn1r8HZ5,17015,Regional,1,0.247,be,Belgium,Europe,FR,Creeds,ok,0,1,1,1
+AHTI,2E93OTghhH2JKYUWt48gFK,17012,Single-market,1,1.0,fi,Finland,Europe,FI,AHTI,ok,1,1,1,1
+IDK,6nyKhzPeKV9pzpYN0malXP,16992,Single-market,1,1.0,ro,Romania,Europe,RO,IDK,ok,1,1,1,1
+Cheema Y,0uOUeC51AxGnP6hB8gurwt,16972,Single-market,1,0.8219,pk,Pakistan,Asia,IN,Cheema Y,ok,0,0,1,1
+Abdul Hannan,5mWQT8CLTa4mAQAJdFjHb1,16958,Single-market,1,0.9986,pk,Pakistan,Asia,PK,Abdul Hannan,ok,1,1,1,1
+Tobias Sten,2dy8l9ul5UQAvF3bL6Q3Mz,16949,Single-market,1,1.0,no,Norway,Europe,NO,Tobias Sten,ok,1,1,1,1
+Stefanie Sun,0SIXZXJCAhNU8sxK0qm7hn,16948,Regional,1,0.9221,tw,Taiwan,Asia,SG,孙燕姿,ok,0,0,1,1
+Gue Pequeno,7F2utINZ6tSokSiZTQBE27,16925,Single-market,1,0.9998,it,Italy,Europe,IT,Guè,ok,1,1,1,1
+Sofia Reyes,0haZhu4fFKt0Ag94kZDiz2,16923,Global,0,0.0934,uy,Uruguay,Latin America,MX,Sofía Reyes,ok,0,1,1,1
+Molec,7H9Le3C3Z6DHOLxZrA3lVr,16899,Single-market,1,1.0,bg,Bulgaria,Europe,BG,Молец,ok,1,1,1,1
+Billkin,2a727ekkPaUHk0bMifk7fj,16892,Single-market,1,1.0,th,Thailand,Asia,TH,Billkin,ok,1,1,1,1
+Mons,7douYKOyzk9ZRvGFu9UOnm,16877,Single-market,1,1.0,ma,Morocco,Middle East & North Africa,MA,Mons,ok,1,1,1,1
+Tan Bionica,37MCoi4pcUf9EKsPXeuCqU,16819,Regional,1,0.4948,ar,Argentina,Latin America,AR,Tan Biónica,ok,1,1,1,1
+Alemán,4QFG9KrGWEbr6hNA58CAqE,16799,Global,1,0.265,mx,Mexico,Latin America,MX,Alemán,ok,1,1,1,1
+ANNA,7K80yOTC0Id95gRaOxDG5u,16787,Single-market,1,0.8888,it,Italy,Europe,IT,ANNA,ok,1,1,1,1
+Zola,54kCbQZaZWHnwwj9VP2hn4,16784,Regional,1,0.6469,fr,France,Europe,FR,Zola,ok,1,1,1,1
+Ruger,0a1SidMjD8D6EHvJph4n2H,16740,Single-market,1,0.9877,ng,Nigeria,Sub-Saharan Africa,NG,Ruger,ok,1,1,1,1
+keshi,3pc0bOVB5whxmD50W79wwO,16728,Regional,1,0.2733,sg,Singapore,Asia,US,keshi,ok,0,0,0,1
+KRBK,0E56Ncr2I37JQhW71UJALE,16717,Regional,1,0.6257,ua,Ukraine,Europe,,,no musicbrainz link,0,0,0,0
+Khea,4m6ubhNsdwF4psNf3R8kwR,16712,Global,1,0.2952,ar,Argentina,Latin America,AR,KHEA,ok,1,1,1,1
+Eden Ben Zaken,2eUKkTNZsIuZzV95DM0cbt,16704,Single-market,1,1.0,il,Israel,Middle East & North Africa,IL,עדן בן זקן,ok,1,1,1,1
+KALUSH,46rVVJwHWNS7C7MaWXd842,16658,Single-market,1,0.8033,ua,Ukraine,Europe,UA,KALUSH,ok,1,1,1,1
+Zartmann,0pVHBkObr9UNIWpms1e4I0,16644,Regional,1,0.4024,de,Germany,Europe,DE,Zartmann,ok,1,1,1,1
+Rich Amiri,2sF5nNXnrrsCPZlt8ZpyGd,16613,Global,0,0.0792,ro,Romania,Europe,US,Rich Amiri,ok,0,0,0,1
+ICEGUYS,0OCQtSY66ZM9xUUsuvjDXw,16603,Single-market,1,1.0,is,Iceland,Europe,IS,ICEGUYS,ok,1,1,1,1
+Bebe Rexha,64M6ah0SkkRsnPGtGiRAbb,16590,Regional,0,0.0628,vn,Vietnam,Asia,US,Bebe Rexha,ok,0,0,0,1
+Sherine,2Wk167T0fY1fABsHM5qFcI,16583,Regional,1,0.7039,eg,Egypt,Middle East & North Africa,EG,شيرين,ok,1,1,1,1
+Bruce Springsteen,3eqjTLE0HfPfh78zjh6TqT,16570,Regional,1,0.2134,mt,Malta,Europe,US,Bruce Springsteen,ok,0,0,0,1
+Luche,3yiEJ9SByXZMXTwaKdVFN4,16551,Single-market,1,1.0,it,Italy,Europe,IT,Luchè,ok,1,1,1,1
+Jonas Blue,1HBjj22wzbscIZ9sEb5dyf,16545,Global,0,0.0914,hu,Hungary,Europe,GB,Jonas Blue,ok,0,0,1,1
+Ultimo,3hN3iJMbbBmqBSAMx5veDa,16542,Single-market,1,1.0,it,Italy,Europe,IT,Ultimo,ok,1,1,1,1
+Roi 6/12,1yBH6dqnD6xzSeCjXp9pKm,16482,Single-market,1,1.0,gr,Greece,Europe,,Roi 6/12,no country on record,0,0,0,0
+Surf Curse,1gl0S9pS0Zw0qfa14rDD3D,16476,Global,0,0.1669,lv,Latvia,Europe,US,Surf Curse,ok,0,0,0,1
+Maes,6L34dW6SKMSDaGIfYDU19j,16468,Single-market,1,0.8382,fr,France,Europe,FR,Maes,ok,1,1,1,1
+Imogen Heap,6Xb4ezwoAQC4516kI89nWz,16462,Global,0,0.1228,ee,Estonia,Europe,GB,Imogen Heap,ok,0,0,1,1
+Zerb,6mDl7lQiLxT0iQ8LYhAlWy,16453,Global,0,0.1717,ch,Switzerland,Europe,BR,Zerb,ok,0,0,0,1
+DVRST,0XFgyr4jwM0MGeZZW0VzA5,16436,Regional,1,0.2389,ru,Russia,Europe,RU,DVRST,ok,1,1,1,1
+villemdrillem,5nZADoZFWVB90dHpk5zvXy,16417,Single-market,1,1.0,ee,Estonia,Europe,EE,villemdrillem,ok,1,1,1,1
+DYSTINCT,1cKyknhftNKXCjMBd2hDrG,16407,Regional,1,0.5881,ma,Morocco,Middle East & North Africa,BE,Dystinct,ok,0,0,0,1
+Emma Steinbakken,3GIadM69XShFZNB3gP67Td,16393,Single-market,1,1.0,no,Norway,Europe,NO,Emma Steinbakken,ok,1,1,1,1

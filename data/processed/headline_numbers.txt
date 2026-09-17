@@ -1,0 +1,141 @@
+Global Repertoire Shift - headline numbers
+========================================================================
+
+Panel                 2019Q1 to 2026Q3 (28 quarters)
+Markets with a trend  72
+Distinct tracks       84,498
+Global repertoire     7,574 tracks (9.0%) have no single home market
+
+FASTEST LOCALISING MARKETS (local share of charted streams)
+  market                      now   then   pp/yr    r2 top50/yr   global
+  South Africa              84.9%  37.3%  +11.67  0.87   +12.12    12.4%
+  Romania                   79.0%  14.1%   +9.83  0.85   +11.41    18.8%
+  Mexico                    73.2%  19.7%   +9.71  0.89   +12.80    20.4%
+  Hungary                   73.7%  16.6%   +8.74  0.81   +10.70    23.7%
+  Bulgaria                  75.2%  21.2%   +8.41  0.90    +9.88    19.6%
+  Greece                    95.6%  45.4%   +7.46  0.77    +7.55     3.7%
+  Vietnam                   88.7%  33.1%   +7.30  0.80    +6.94    10.8%
+  Pakistan                  69.8%  51.1%   +6.66  0.89    +6.75     2.7%
+  Dominican Republic        48.8%  12.1%   +6.31  0.90    +7.14    43.3%
+  South Korea               69.2%  48.2%   +5.59  0.81    +5.46    21.0%
+  Kazakhstan                64.8%  50.0%   +5.58  0.68    +2.86    20.9%
+  Finland                   83.3%  52.9%   +5.50  0.79    +6.34    14.1%
+  Lithuania                 39.7%   5.3%   +5.44  0.81    +5.78    50.1%
+  Saudi Arabia              45.8%  30.1%   +5.23  0.45    +6.80    42.2%
+  Israel                    82.6%  47.2%   +5.11  0.89    +5.80    15.3%
+
+FASTEST OPENING MARKETS (local share falling)
+  market                      now   then   pp/yr    r2 top50/yr   global
+  Germany                   29.6%  54.5%   -2.24  0.33    -2.03    57.0%
+  United Kingdom             9.3%  21.3%   -2.01  0.67    -2.33    73.9%
+  Netherlands               35.8%  49.1%   -1.54  0.29    -0.33    52.6%
+  Austria                    9.0%  18.3%   -1.28  0.46    -1.34    65.9%
+  United States             14.8%  17.8%   -0.94  0.21    -0.62    66.6%
+  Sweden                    47.7%  57.2%   -0.78  0.04    -0.45    40.3%
+  Australia                  3.5%   8.1%   -0.77  0.56    -0.54    73.1%
+  Luxembourg                 6.3%  11.1%   -0.64  0.03    -1.06    66.1%
+  New Zealand               14.0%  12.9%   -0.57  0.05    -0.91    68.1%
+  Portugal                  30.4%  39.4%   -0.36  0.02    -0.92    47.6%
+
+MOST OPEN TO OUTSIDE CATALOG (lowest local share, latest year)
+  market                    local  import  global  eff.src  top source
+  El Salvador                0.2%   38.8%   61.1%      4.3  Mexico
+  Honduras                   1.0%   42.8%   56.2%      4.3  Mexico
+  Switzerland                2.4%   23.8%   73.8%     11.3  France
+  Australia                  3.5%   23.5%   73.1%      7.2  New Zealand
+  Costa Rica                 4.2%   34.1%   61.7%      8.0  Mexico
+  Singapore                  4.6%   22.5%   72.9%      5.8  Taiwan
+  Guatemala                  4.7%   62.1%   33.2%      2.4  Mexico
+  Nicaragua                  5.3%   42.4%   52.2%      4.2  Mexico
+  Belgium                    5.4%   33.0%   61.6%      5.5  France
+  Luxembourg                 6.3%   27.6%   66.1%      3.4  France
+  United Arab Emirates       7.1%   22.3%   70.6%      7.9  India
+  Peru                       7.2%   23.1%   69.7%     10.6  Chile
+  Ecuador                    7.3%   32.4%   60.3%      7.8  Colombia
+  Austria                    9.0%   25.1%   65.9%      7.4  Germany
+  United Kingdom             9.3%   16.8%   73.9%      8.7  New Zealand
+
+MOST CLOSED (highest local share, latest year)
+  Turkiye                   97.8%    0.6%    1.6%      2.7  Romania
+  Egypt                     97.3%    1.4%    1.3%      1.4  Saudi Arabia
+  Greece                    95.6%    0.7%    3.7%      2.6  United Kingdom
+  Japan                     91.5%    3.3%    5.2%      1.4  South Korea
+  Nigeria                   90.2%    4.2%    5.6%      3.6  South Africa
+  Brazil                    89.5%    3.0%    7.4%      1.8  Portugal
+  Vietnam                   88.7%    0.5%   10.8%      1.3  South Korea
+  Morocco                   88.3%    6.5%    5.1%      4.4  France
+  Thailand                  86.7%    3.0%   10.3%      1.4  South Korea
+  South Africa              84.9%    2.7%   12.4%      5.3  United Kingdom
+  Finland                   83.3%    2.6%   14.1%      4.6  Sweden
+  Israel                    82.6%    2.1%   15.3%      6.4  United Kingdom
+  Italy                     80.7%    3.1%   16.3%      5.9  Spain
+  Romania                   79.0%    2.2%   18.8%      6.8  United Kingdom
+  France                    76.9%    3.1%   20.0%      5.5  Belgium
+
+REGION ROLLUP (stream-weighted, first vs last quarter)
+  region                        local first  local last   change  global now
+  Asia                               45.3%       76.9%    +31.6        9.4%
+  Australasia                         8.3%        5.1%     -3.2       68.9%
+  Europe                             46.3%       60.6%    +14.3       30.8%
+  Latin America                      34.7%       68.3%    +33.6       20.9%
+  Middle East & North Africa         55.4%       85.4%    +30.0        9.8%
+  Sub-Saharan Africa                 71.1%       92.8%    +21.6        4.8%
+  USA & Canada                       15.2%       16.7%     +1.5       61.6%
+  (first quarter 2019Q1, last 2026Q3)
+
+SEGMENTS
+  Closing - local majority, still rising               28 markets
+  Localising - imports still lead, local gaining fast  19 markets
+  Open - import-led and stable                         17 markets
+  Settled local - local majority, flat                  4 markets
+  Opening - imports gaining                             4 markets
+
+EXPORT REACH, 2019 vs 2026 (foreign charts where a market holds 1%+ of
+streams). Counts only repertoire the rule could place; global repertoire
+belongs to no market by construction and is excluded.
+  origin market              2019   2026   change
+  Sweden                        2     20      +18
+  United Kingdom                1     18      +17
+  Dominican Republic            3     14      +11
+  Spain                         2     13      +11
+  New Zealand                   1     12      +11
+  South Korea                   1     11      +10
+  Mexico                        6     13       +7
+  Venezuela                     0      7       +7
+  Colombia                     10     16       +6
+  Australia                     1      7       +6
+  Chile                         0      6       +6
+  Ecuador                       0      5       +5
+  ...
+  Argentina                     9      6       -3
+  Singapore                     4      1       -3
+  Italy                         3      0       -3
+  United States                10      6       -4
+  Norway                        8      1       -7
+  Ireland                      34      3      -31
+
+ORIGIN-FREE CONTROL - share of charted streams going to tracks that
+reached 16+ markets. Uses no origin rule at all. The top-50 column
+holds chart depth fixed, so a chart filling out cannot cause the move.
+  region                          first     last   change  top50 first  top50 last
+  Asia                            38.6%     8.4%    -30.3        45.2%        7.1%
+  Australasia                     71.2%    62.5%     -8.7        89.2%       80.2%
+  Europe                          41.3%    27.7%    -13.6        44.4%       26.9%
+  Latin America                   51.8%    19.7%    -32.1        65.9%       19.3%
+  Middle East & North Africa      38.0%     9.5%    -28.5        41.9%        7.5%
+  Sub-Saharan Africa              23.6%     3.6%    -20.0        20.8%        1.4%
+  USA & Canada                    57.4%    55.9%     -1.5        80.3%       63.2%
+
+LANGUAGE-BLOC BIAS (largest gaps between local and bloc-local share)
+  Guatemala               local   4.7%   bloc-local  66.6%   gap +61.9 pp
+  Honduras                local   1.0%   bloc-local  43.3%   gap +42.3 pp
+  Nicaragua               local   5.3%   bloc-local  47.0%   gap +41.7 pp
+  El Salvador             local   0.2%   bloc-local  38.5%   gap +38.3 pp
+  Costa Rica              local   4.2%   bloc-local  37.1%   gap +32.9 pp
+  Ecuador                 local   7.3%   bloc-local  39.4%   gap +32.1 pp
+  Uruguay                 local  36.8%   bloc-local  64.2%   gap +27.5 pp
+  Bolivia                 local  13.2%   bloc-local  38.0%   gap +24.8 pp
+  Panama                  local  16.4%   bloc-local  39.0%   gap +22.7 pp
+  Peru                    local   7.2%   bloc-local  29.5%   gap +22.4 pp
+  Paraguay                local  11.4%   bloc-local  31.2%   gap +19.8 pp
+  Belgium                 local   5.4%   bloc-local  25.2%   gap +19.8 pp

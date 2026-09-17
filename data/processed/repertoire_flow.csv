@@ -1,0 +1,942 @@
+consuming_market_code,consuming_market,consuming_region,origin_market_code,origin_market,origin_region,flow_type,streams,share_of_consuming_market
+ar,Argentina,Latin America,ar,Argentina,Latin America,Local,57836728,0.42195174959744886
+ar,Argentina,Latin America,__global__,Global repertoire,No single market,Global repertoire,51888037,0.37855267323087777
+ar,Argentina,Latin America,uy,Uruguay,Latin America,Imported,13136830,0.0958406292047547
+ar,Argentina,Latin America,cl,Chile,Latin America,Imported,4381652,0.031966637661922384
+ar,Argentina,Latin America,co,Colombia,Latin America,Imported,2604603,0.019002056839328187
+ar,Argentina,Latin America,es,Spain,Europe,Imported,2186220,0.015949715447335377
+ar,Argentina,Latin America,ve,Venezuela,Latin America,Imported,960129,0.0070046858700106435
+ar,Argentina,Latin America,do,Dominican Republic,Latin America,Imported,928463,0.006773664431475033
+ar,Argentina,Latin America,mx,Mexico,Latin America,Imported,868288,0.006334653660809955
+ar,Argentina,Latin America,bo,Bolivia,Latin America,Imported,541859,0.003953168877138486
+ar,Argentina,Latin America,br,Brazil,Latin America,Imported,421269,0.0030733963996228777
+ar,Argentina,Latin America,pt,Portugal,Europe,Imported,397175,0.0028976169977383013
+ar,Argentina,Latin America,ec,Ecuador,Latin America,Imported,190039,0.0013864423406135557
+ar,Argentina,Latin America,pe,Peru,Latin America,Imported,189932,0.0013856617148975414
+ar,Argentina,Latin America,kr,South Korea,Asia,Imported,163622,0.0011937153355672848
+ar,Argentina,Latin America,gb,United Kingdom,Europe,Imported,160232,0.0011689833619477647
+au,Australia,Australasia,__global__,Global repertoire,No single market,Global repertoire,129356756,0.7381369905796213
+au,Australia,Australasia,nz,New Zealand,Australasia,Imported,11021171,0.06288913116067472
+au,Australia,Australasia,ca,Canada,USA & Canada,Imported,9377979,0.05351273030361775
+au,Australia,Australasia,au,Australia,Australasia,Local,6208879,0.03542917588264975
+au,Australia,Australasia,us,United States,USA & Canada,Imported,4913466,0.028037275506161346
+au,Australia,Australasia,gb,United Kingdom,Europe,Imported,4597491,0.026234255371686145
+au,Australia,Australasia,ie,Ireland,Europe,Imported,2973268,0.01696609563791697
+au,Australia,Australasia,mt,Malta,Europe,Imported,1945308,0.011100338608293965
+au,Australia,Australasia,se,Sweden,Europe,Imported,1780667,0.010160862263772621
+au,Australia,Australasia,at,Austria,Europe,Imported,1137305,0.006489702710781927
+au,Australia,Australasia,sa,Saudi Arabia,Middle East & North Africa,Imported,371341,0.002118950232632822
+au,Australia,Australasia,ph,Philippines,Asia,Imported,342139,0.0019523174484981757
+au,Australia,Australasia,is,Iceland,Europe,Imported,322708,0.0018414400555620647
+au,Australia,Australasia,za,South Africa,Sub-Saharan Africa,Imported,263832,0.0015054811555308535
+au,Australia,Australasia,ch,Switzerland,Europe,Imported,228516,0.0013039605951411827
+at,Austria,Europe,__global__,Global repertoire,No single market,Global repertoire,17132641,0.6597153095318711
+at,Austria,Europe,de,Germany,Europe,Imported,3266541,0.12578254029332359
+at,Austria,Europe,at,Austria,Europe,Local,2342486,0.09020056374052748
+at,Austria,Europe,se,Sweden,Europe,Imported,421469,0.016229228861626657
+at,Austria,Europe,nz,New Zealand,Australasia,Imported,408609,0.015734037321654515
+at,Austria,Europe,au,Australia,Australasia,Imported,338351,0.013028658844565652
+at,Austria,Europe,gb,United Kingdom,Europe,Imported,312094,0.012017597859725174
+at,Austria,Europe,mt,Malta,Europe,Imported,249784,0.009618267777636203
+at,Austria,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,244639,0.009420152655306758
+at,Austria,Europe,cz,Czechia,Europe,Imported,146584,0.005644413428870645
+at,Austria,Europe,ca,Canada,USA & Canada,Imported,140995,0.005429201491319766
+at,Austria,Europe,ie,Ireland,Europe,Imported,137726,0.0053033242639349346
+at,Austria,Europe,be,Belgium,Europe,Imported,135547,0.00521941894779191
+at,Austria,Europe,tr,Turkiye,Europe,Imported,135528,0.005218687327320722
+at,Austria,Europe,ch,Switzerland,Europe,Imported,95537,0.00367878026083348
+at,Austria,Europe,lv,Latvia,Europe,Imported,68577,0.0026406493185590664
+at,Austria,Europe,lt,Lithuania,Europe,Imported,41914,0.001613954759439531
+at,Austria,Europe,bg,Bulgaria,Europe,Imported,40361,0.0015541544125051035
+at,Austria,Europe,us,United States,USA & Canada,Imported,37295,0.0014360939722598011
+at,Austria,Europe,fr,France,Europe,Imported,34475,0.001327506091799347
+at,Austria,Europe,lu,Luxembourg,Europe,Imported,32915,0.0012674362004807978
+at,Austria,Europe,is,Iceland,Europe,Imported,32885,0.0012662810102631334
+at,Austria,Europe,ph,Philippines,Asia,Imported,31473,0.0012119100573517287
+at,Austria,Europe,nl,Netherlands,Europe,Imported,29616,0.001140403782878302
+by,Belarus,Europe,by,Belarus,Europe,Local,3420070,0.632583096504865
+by,Belarus,Europe,__global__,Global repertoire,No single market,Global repertoire,1059844,0.19603089975705237
+by,Belarus,Europe,ua,Ukraine,Europe,Imported,326234,0.06034090352102972
+by,Belarus,Europe,kr,South Korea,Asia,Imported,314878,0.05824047468655872
+by,Belarus,Europe,kz,Kazakhstan,Asia,Imported,137878,0.025502195036913797
+by,Belarus,Europe,ru,Russia,Europe,Imported,40744,0.007536093028503574
+by,Belarus,Europe,lt,Lithuania,Europe,Imported,26795,0.0049560576452668675
+by,Belarus,Europe,sk,Slovakia,Europe,Imported,24258,0.004486808970288624
+by,Belarus,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,20730,0.0038342629216787526
+by,Belarus,Europe,lv,Latvia,Europe,Imported,9122,0.0016872236551641862
+by,Belarus,Europe,sg,Singapore,Asia,Imported,7923,0.0014654541788934276
+by,Belarus,Europe,ee,Estonia,Europe,Imported,6489,0.0012002186251217281
+by,Belarus,Europe,us,United States,USA & Canada,Imported,6311,0.0011672953834401642
+be,Belgium,Europe,__global__,Global repertoire,No single market,Global repertoire,31440897,0.6100017764048732
+be,Belgium,Europe,fr,France,Europe,Imported,8431311,0.16358040571876648
+be,Belgium,Europe,be,Belgium,Europe,Local,2862177,0.055530637512828294
+be,Belgium,Europe,mt,Malta,Europe,Imported,2727171,0.052911313394139306
+be,Belgium,Europe,gb,United Kingdom,Europe,Imported,902927,0.017518173033165146
+be,Belgium,Europe,se,Sweden,Europe,Imported,847523,0.016443250189203805
+be,Belgium,Europe,nl,Netherlands,Europe,Imported,775197,0.015040014509246618
+be,Belgium,Europe,nz,New Zealand,Australasia,Imported,770042,0.01493999957782252
+be,Belgium,Europe,at,Austria,Europe,Imported,435292,0.008445334535297453
+be,Belgium,Europe,ie,Ireland,Europe,Imported,360842,0.007000889987378135
+be,Belgium,Europe,au,Australia,Australasia,Imported,329743,0.00639752153881208
+be,Belgium,Europe,us,United States,USA & Canada,Imported,251355,0.004876673731930959
+be,Belgium,Europe,ca,Canada,USA & Canada,Imported,239843,0.004653323219699298
+be,Belgium,Europe,no,Norway,Europe,Imported,151447,0.0029383048146237314
+be,Belgium,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,142642,0.0027674742673513392
+be,Belgium,Europe,ch,Switzerland,Europe,Imported,140611,0.002728069742477946
+be,Belgium,Europe,is,Iceland,Europe,Imported,130175,0.00252559528576759
+be,Belgium,Europe,de,Germany,Europe,Imported,96165,0.0018657489583701963
+be,Belgium,Europe,ma,Morocco,Middle East & North Africa,Imported,63433,0.0012306977972889998
+be,Belgium,Europe,pt,Portugal,Europe,Imported,62012,0.0012031282109546365
+be,Belgium,Europe,cz,Czechia,Europe,Imported,59771,0.0011596493629776425
+be,Belgium,Europe,bg,Bulgaria,Europe,Imported,57930,0.0011239311304360783
+be,Belgium,Europe,lu,Luxembourg,Europe,Imported,57795,0.0011213119227266209
+bo,Bolivia,Latin America,__global__,Global repertoire,No single market,Global repertoire,10685439,0.6020631464764244
+bo,Bolivia,Latin America,bo,Bolivia,Latin America,Local,2432944,0.13708242776370141
+bo,Bolivia,Latin America,mx,Mexico,Latin America,Imported,1283778,0.07233352060287006
+bo,Bolivia,Latin America,ar,Argentina,Latin America,Imported,815475,0.045947334908080256
+bo,Bolivia,Latin America,es,Spain,Europe,Imported,479132,0.02699633767948534
+bo,Bolivia,Latin America,co,Colombia,Latin America,Imported,473771,0.026694276105013754
+bo,Bolivia,Latin America,cl,Chile,Latin America,Imported,350484,0.019747761400317115
+bo,Bolivia,Latin America,do,Dominican Republic,Latin America,Imported,290333,0.016358597855075464
+bo,Bolivia,Latin America,uy,Uruguay,Latin America,Imported,278597,0.015697341627133186
+bo,Bolivia,Latin America,pe,Peru,Latin America,Imported,145614,0.00820451298360489
+bo,Bolivia,Latin America,pa,Panama,Latin America,Imported,96801,0.005454180651077074
+bo,Bolivia,Latin America,ve,Venezuela,Latin America,Imported,95005,0.0053529863612522335
+bo,Bolivia,Latin America,kr,South Korea,Asia,Imported,81546,0.004594648974418974
+bo,Bolivia,Latin America,mt,Malta,Europe,Imported,68526,0.0038610467174482453
+bo,Bolivia,Latin America,ec,Ecuador,Latin America,Imported,37906,0.00213578549560157
+bo,Bolivia,Latin America,br,Brazil,Latin America,Imported,30215,0.001702441796802655
+bo,Bolivia,Latin America,py,Paraguay,Latin America,Imported,29215,0.0016460975374347033
+bo,Bolivia,Latin America,gt,Guatemala,Latin America,Imported,21291,0.0011996256262030555
+br,Brazil,Latin America,br,Brazil,Latin America,Local,668964440,0.8945092646982742
+br,Brazil,Latin America,__global__,Global repertoire,No single market,Global repertoire,56078074,0.07498508700916211
+br,Brazil,Latin America,pt,Portugal,Europe,Imported,19555193,0.026148327572483282
+br,Brazil,Latin America,py,Paraguay,Latin America,Imported,1242940,0.0016620036566728014
+br,Brazil,Latin America,gb,United Kingdom,Europe,Imported,897858,0.0012005754736133104
+bg,Bulgaria,Europe,bg,Bulgaria,Europe,Local,4666607,0.7665190386874223
+bg,Bulgaria,Europe,__global__,Global repertoire,No single market,Global repertoire,1137422,0.1868285925988465
+bg,Bulgaria,Europe,kr,South Korea,Asia,Imported,138675,0.022778225740881605
+bg,Bulgaria,Europe,ro,Romania,Europe,Imported,49670,0.008158604453214995
+bg,Bulgaria,Europe,se,Sweden,Europe,Imported,18501,0.0030389035834292454
+bg,Bulgaria,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,18270,0.0030009604058835906
+bg,Bulgaria,Europe,gb,United Kingdom,Europe,Imported,15545,0.0025533623157887476
+bg,Bulgaria,Europe,mt,Malta,Europe,Imported,14170,0.0023275100684931843
+bg,Bulgaria,Europe,tr,Turkiye,Europe,Imported,6243,0.001025451330811782
+ca,Canada,USA & Canada,__global__,Global repertoire,No single market,Global repertoire,124055112,0.7055599254927571
+ca,Canada,USA & Canada,ca,Canada,USA & Canada,Local,16420350,0.09339027417560185
+ca,Canada,USA & Canada,us,United States,USA & Canada,Imported,15338259,0.08723591235183127
+ca,Canada,USA & Canada,nz,New Zealand,Australasia,Imported,6885923,0.03916349145554649
+ca,Canada,USA & Canada,au,Australia,Australasia,Imported,2312176,0.013150435318506997
+ca,Canada,USA & Canada,mt,Malta,Europe,Imported,1912987,0.010880059220684215
+ca,Canada,USA & Canada,se,Sweden,Europe,Imported,1717170,0.009766355595716182
+ca,Canada,USA & Canada,gb,United Kingdom,Europe,Imported,1549666,0.008813681353966768
+ca,Canada,USA & Canada,ie,Ireland,Europe,Imported,1340672,0.007625033915814978
+ca,Canada,USA & Canada,ph,Philippines,Asia,Imported,807282,0.004591393442711526
+ca,Canada,USA & Canada,sa,Saudi Arabia,Middle East & North Africa,Imported,720054,0.004095286670578813
+ca,Canada,USA & Canada,at,Austria,Europe,Imported,596598,0.0033931341775672082
+ca,Canada,USA & Canada,ua,Ukraine,Europe,Imported,490300,0.0027885673221519384
+ca,Canada,USA & Canada,is,Iceland,Europe,Imported,332842,0.001893029420027933
+ca,Canada,USA & Canada,za,South Africa,Sub-Saharan Africa,Imported,296333,0.001685385519631349
+ca,Canada,USA & Canada,jp,Japan,Asia,Imported,288537,0.0016410459910906668
+cl,Chile,Latin America,__global__,Global repertoire,No single market,Global repertoire,54179923,0.48856992727890514
+cl,Chile,Latin America,cl,Chile,Latin America,Local,36848914,0.33228676300050536
+cl,Chile,Latin America,ar,Argentina,Latin America,Imported,3875958,0.0349516280817913
+cl,Chile,Latin America,mx,Mexico,Latin America,Imported,2966065,0.026746626446008528
+cl,Chile,Latin America,kr,South Korea,Asia,Imported,2947462,0.026578873044860847
+cl,Chile,Latin America,co,Colombia,Latin America,Imported,2364059,0.021318009878180173
+cl,Chile,Latin America,es,Spain,Europe,Imported,1695667,0.015290754526898076
+cl,Chile,Latin America,do,Dominican Republic,Latin America,Imported,1451553,0.013089445395695311
+cl,Chile,Latin America,bo,Bolivia,Latin America,Imported,1259884,0.011361061444473741
+cl,Chile,Latin America,uy,Uruguay,Latin America,Imported,1170701,0.010556849673546814
+cl,Chile,Latin America,ve,Venezuela,Latin America,Imported,567922,0.005121262542955078
+cl,Chile,Latin America,ec,Ecuador,Latin America,Imported,526748,0.004749974119644074
+cl,Chile,Latin America,pa,Panama,Latin America,Imported,475489,0.004287743748766851
+cl,Chile,Latin America,gb,United Kingdom,Europe,Imported,238783,0.002153236595508613
+cl,Chile,Latin America,ni,Nicaragua,Latin America,Imported,191115,0.0017233882309487215
+co,Colombia,Latin America,__global__,Global repertoire,No single market,Global repertoire,63941137,0.4336549616000409
+co,Colombia,Latin America,co,Colombia,Latin America,Local,58901878,0.3994782207620157
+co,Colombia,Latin America,mx,Mexico,Latin America,Imported,9766744,0.06623900032114584
+co,Colombia,Latin America,do,Dominican Republic,Latin America,Imported,3865539,0.026216458531359246
+co,Colombia,Latin America,ec,Ecuador,Latin America,Imported,3497427,0.023719887423708876
+co,Colombia,Latin America,pa,Panama,Latin America,Imported,1457595,0.009885549951253004
+co,Colombia,Latin America,es,Spain,Europe,Imported,1432933,0.009718289887313568
+co,Colombia,Latin America,ve,Venezuela,Latin America,Imported,1300725,0.008821642472939028
+co,Colombia,Latin America,cr,Costa Rica,Latin America,Imported,1286166,0.008722901929962211
+co,Colombia,Latin America,ar,Argentina,Latin America,Imported,664807,0.004508785229396818
+co,Colombia,Latin America,py,Paraguay,Latin America,Imported,402371,0.00272891895172227
+co,Colombia,Latin America,cl,Chile,Latin America,Imported,310827,0.002108058709516784
+co,Colombia,Latin America,bo,Bolivia,Latin America,Imported,269012,0.0018244653442735966
+co,Colombia,Latin America,ni,Nicaragua,Latin America,Imported,244816,0.0016603657373042272
+cr,Costa Rica,Latin America,__global__,Global repertoire,No single market,Global repertoire,13512999,0.6194699421820371
+cr,Costa Rica,Latin America,mx,Mexico,Latin America,Imported,2152940,0.09869619744080459
+cr,Costa Rica,Latin America,co,Colombia,Latin America,Imported,1778195,0.08151694186008505
+cr,Costa Rica,Latin America,cr,Costa Rica,Latin America,Local,900467,0.04127967747402574
+cr,Costa Rica,Latin America,do,Dominican Republic,Latin America,Imported,816405,0.037426063462827605
+cr,Costa Rica,Latin America,ve,Venezuela,Latin America,Imported,627795,0.028779705552569933
+cr,Costa Rica,Latin America,pa,Panama,Latin America,Imported,532529,0.024412471934635534
+cr,Costa Rica,Latin America,es,Spain,Europe,Imported,320914,0.014711506825790947
+cr,Costa Rica,Latin America,ec,Ecuador,Latin America,Imported,256434,0.011755581063353034
+cr,Costa Rica,Latin America,kr,South Korea,Asia,Imported,204488,0.009374245460753782
+cr,Costa Rica,Latin America,ar,Argentina,Latin America,Imported,163107,0.007477236093888968
+cr,Costa Rica,Latin America,cl,Chile,Latin America,Imported,142971,0.006554151088422934
+cr,Costa Rica,Latin America,bo,Bolivia,Latin America,Imported,118554,0.005434814250000997
+cr,Costa Rica,Latin America,ni,Nicaragua,Latin America,Imported,118053,0.005411847146915057
+cr,Costa Rica,Latin America,gt,Guatemala,Latin America,Imported,76800,0.003520705622754834
+cr,Costa Rica,Latin America,uy,Uruguay,Latin America,Imported,31181,0.0014294156513426884
+cz,Czechia,Europe,cz,Czechia,Europe,Local,20883404,0.530837185194385
+cz,Czechia,Europe,__global__,Global repertoire,No single market,Global repertoire,13690027,0.34798806736273125
+cz,Czechia,Europe,sk,Slovakia,Europe,Imported,3244578,0.08247422942464874
+cz,Czechia,Europe,se,Sweden,Europe,Imported,347356,0.008829474414246873
+cz,Czechia,Europe,au,Australia,Australasia,Imported,227723,0.005788512079928202
+cz,Czechia,Europe,gb,United Kingdom,Europe,Imported,209111,0.0053154119238981844
+cz,Czechia,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,125453,0.0031889014546762195
+cz,Czechia,Europe,at,Austria,Europe,Imported,108651,0.0027618098566955427
+cz,Czechia,Europe,mt,Malta,Europe,Imported,96843,0.002461661208382495
+cz,Czechia,Europe,kr,South Korea,Asia,Imported,74003,0.0018810891278040723
+cz,Czechia,Europe,ua,Ukraine,Europe,Imported,63466,0.0016132481464969427
+cz,Czechia,Europe,ca,Canada,USA & Canada,Imported,51314,0.0013043553302452356
+cz,Czechia,Europe,lt,Lithuania,Europe,Imported,47157,0.0011986881612888211
+dk,Denmark,Europe,dk,Denmark,Europe,Local,32973609,0.6693773448100138
+dk,Denmark,Europe,__global__,Global repertoire,No single market,Global repertoire,14341174,0.2911315219871263
+dk,Denmark,Europe,se,Sweden,Europe,Imported,520248,0.010561240805721935
+dk,Denmark,Europe,gb,United Kingdom,Europe,Imported,480197,0.009748189615693393
+dk,Denmark,Europe,mt,Malta,Europe,Imported,311029,0.006314012099158262
+dk,Denmark,Europe,no,Norway,Europe,Imported,153565,0.003117430426125019
+dk,Denmark,Europe,nz,New Zealand,Australasia,Imported,97008,0.0019693008874257538
+dk,Denmark,Europe,nl,Netherlands,Europe,Imported,54001,0.0010962417246193935
+do,Dominican Republic,Latin America,do,Dominican Republic,Latin America,Local,5225903,0.5181805832366561
+do,Dominican Republic,Latin America,__global__,Global repertoire,No single market,Global repertoire,4069221,0.4034884136002618
+do,Dominican Republic,Latin America,ve,Venezuela,Latin America,Imported,235332,0.02333462236368504
+do,Dominican Republic,Latin America,co,Colombia,Latin America,Imported,158710,0.01573707747072414
+do,Dominican Republic,Latin America,ec,Ecuador,Latin America,Imported,114058,0.011309555681153384
+do,Dominican Republic,Latin America,ar,Argentina,Latin America,Imported,93671,0.009288058621134148
+do,Dominican Republic,Latin America,es,Spain,Europe,Imported,35311,0.003501303903778842
+do,Dominican Republic,Latin America,pa,Panama,Latin America,Imported,31582,0.003131550505200742
+do,Dominican Republic,Latin America,kr,South Korea,Asia,Imported,29724,0.002947318321087545
+do,Dominican Republic,Latin America,mx,Mexico,Latin America,Imported,22457,0.0022267503544833468
+do,Dominican Republic,Latin America,cl,Chile,Latin America,Imported,21555,0.002137311479311063
+do,Dominican Republic,Latin America,hn,Honduras,Latin America,Imported,13584,0.001346937561352887
+do,Dominican Republic,Latin America,gb,United Kingdom,Europe,Imported,12808,0.0012699923649740707
+do,Dominican Republic,Latin America,mt,Malta,Europe,Imported,12142,0.0012039543484943134
+ec,Ecuador,Latin America,__global__,Global repertoire,No single market,Global repertoire,25617551,0.6027966697876886
+ec,Ecuador,Latin America,co,Colombia,Latin America,Imported,4068699,0.0957389801846593
+ec,Ecuador,Latin America,ec,Ecuador,Latin America,Local,3135069,0.0737700942902239
+ec,Ecuador,Latin America,mx,Mexico,Latin America,Imported,2655708,0.06249043627661845
+ec,Ecuador,Latin America,do,Dominican Republic,Latin America,Imported,2255770,0.053079650112025714
+ec,Ecuador,Latin America,es,Spain,Europe,Imported,1039539,0.024460989550266696
+ec,Ecuador,Latin America,ar,Argentina,Latin America,Imported,769474,0.01810619464320426
+ec,Ecuador,Latin America,bo,Bolivia,Latin America,Imported,668255,0.0157244495607317
+ec,Ecuador,Latin America,cl,Chile,Latin America,Imported,568784,0.0133838359891826
+ec,Ecuador,Latin America,ve,Venezuela,Latin America,Imported,458814,0.010796174515353502
+ec,Ecuador,Latin America,pa,Panama,Latin America,Imported,442995,0.01042394375374122
+ec,Ecuador,Latin America,pe,Peru,Latin America,Imported,435920,0.010257464669196883
+ec,Ecuador,Latin America,cr,Costa Rica,Latin America,Imported,159253,0.003747320657376608
+ec,Ecuador,Latin America,uy,Uruguay,Latin America,Imported,67437,0.001586833925712585
+ec,Ecuador,Latin America,it,Italy,Europe,Imported,55868,0.0013146082678901895
+eg,Egypt,Middle East & North Africa,eg,Egypt,Middle East & North Africa,Local,46062447,0.9734831445571668
+eg,Egypt,Middle East & North Africa,__global__,Global repertoire,No single market,Global repertoire,601341,0.012708732726056677
+eg,Egypt,Middle East & North Africa,sa,Saudi Arabia,Middle East & North Africa,Imported,526555,0.01112820639299295
+eg,Egypt,Middle East & North Africa,ma,Morocco,Middle East & North Africa,Imported,81167,0.0017153823025136193
+sv,El Salvador,Latin America,__global__,Global repertoire,No single market,Global repertoire,8973978,0.6064588225681898
+sv,El Salvador,Latin America,mx,Mexico,Latin America,Imported,3712531,0.2508917649461481
+sv,El Salvador,Latin America,do,Dominican Republic,Latin America,Imported,626641,0.04234821648024466
+sv,El Salvador,Latin America,co,Colombia,Latin America,Imported,366924,0.024796617176018314
+sv,El Salvador,Latin America,ec,Ecuador,Latin America,Imported,187670,0.012682684003835555
+sv,El Salvador,Latin America,es,Spain,Europe,Imported,142581,0.009635582500937162
+sv,El Salvador,Latin America,ni,Nicaragua,Latin America,Imported,140352,0.009484947329388435
+sv,El Salvador,Latin America,bo,Bolivia,Latin America,Imported,138994,0.009393174084452064
+sv,El Salvador,Latin America,cl,Chile,Latin America,Imported,89328,0.0060367602530751975
+sv,El Salvador,Latin America,ve,Venezuela,Latin America,Imported,80629,0.005448884363751569
+sv,El Salvador,Latin America,gt,Guatemala,Latin America,Imported,61750,0.00417304703595058
+sv,El Salvador,Latin America,kr,South Korea,Asia,Imported,57991,0.003919014909502998
+sv,El Salvador,Latin America,pe,Peru,Latin America,Imported,56735,0.0038341347948932175
+sv,El Salvador,Latin America,pa,Panama,Latin America,Imported,46389,0.003134955124707878
+sv,El Salvador,Latin America,hn,Honduras,Latin America,Imported,45212,0.0030554138071157513
+sv,El Salvador,Latin America,ar,Argentina,Latin America,Imported,39097,0.0026421638860657467
+sv,El Salvador,Latin America,sv,El Salvador,Latin America,Local,23668,0.0015994765546053172
+ee,Estonia,Europe,ee,Estonia,Europe,Local,2321634,0.5386385608612523
+ee,Estonia,Europe,__global__,Global repertoire,No single market,Global repertoire,1632922,0.378851600243052
+ee,Estonia,Europe,lt,Lithuania,Europe,Imported,71509,0.01659068778654486
+ee,Estonia,Europe,by,Belarus,Europe,Imported,48712,0.011301592575174779
+ee,Estonia,Europe,se,Sweden,Europe,Imported,37154,0.008620039631672764
+ee,Estonia,Europe,gb,United Kingdom,Europe,Imported,27927,0.006479298239589958
+ee,Estonia,Europe,lu,Luxembourg,Europe,Imported,19467,0.004516507280771215
+ee,Estonia,Europe,kz,Kazakhstan,Asia,Imported,17370,0.004029985692042739
+ee,Estonia,Europe,us,United States,USA & Canada,Imported,12595,0.0029221456414092284
+ee,Estonia,Europe,sk,Slovakia,Europe,Imported,12131,0.0028144937495780346
+ee,Estonia,Europe,lv,Latvia,Europe,Imported,12120,0.002811941657314795
+ee,Estonia,Europe,ie,Ireland,Europe,Imported,10507,0.0024377121281688578
+ee,Estonia,Europe,mt,Malta,Europe,Imported,9715,0.0022539614852156134
+ee,Estonia,Europe,au,Australia,Australasia,Imported,9714,0.002253729476828046
+ee,Estonia,Europe,at,Austria,Europe,Imported,9537,0.002212663992228647
+ee,Estonia,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,9142,0.002121020679139592
+ee,Estonia,Europe,ca,Canada,USA & Canada,Imported,7756,0.0017994570539714152
+ee,Estonia,Europe,cz,Czechia,Europe,Imported,5681,0.0013180396497694184
+ee,Estonia,Europe,bg,Bulgaria,Europe,Imported,4924,0.0011424093003810274
+ee,Estonia,Europe,kr,South Korea,Asia,Imported,4521,0.0010489099201914348
+fi,Finland,Europe,fi,Finland,Europe,Local,25204336,0.828544577825939
+fi,Finland,Europe,__global__,Global repertoire,No single market,Global repertoire,4500708,0.14795220988078506
+fi,Finland,Europe,se,Sweden,Europe,Imported,315370,0.010367188546802677
+fi,Finland,Europe,mt,Malta,Europe,Imported,119467,0.003927250258809891
+fi,Finland,Europe,gb,United Kingdom,Europe,Imported,80433,0.0026440817972063916
+fr,France,Europe,fr,France,Europe,Local,176340682,0.7721342342599617
+fr,France,Europe,__global__,Global repertoire,No single market,Global repertoire,44870186,0.19647086716048914
+fr,France,Europe,ca,Canada,USA & Canada,Imported,1428981,0.006257008522894532
+fr,France,Europe,be,Belgium,Europe,Imported,1180291,0.005168081903465274
+fr,France,Europe,se,Sweden,Europe,Imported,1165124,0.005101670909710464
+fr,France,Europe,gb,United Kingdom,Europe,Imported,1136243,0.004975211101532667
+fr,France,Europe,ma,Morocco,Middle East & North Africa,Imported,809682,0.0035453145806937187
+fr,France,Europe,au,Australia,Australasia,Imported,588021,0.002574738508518284
+de,Germany,Europe,__global__,Global repertoire,No single market,Global repertoire,150688060,0.5706667291382279
+de,Germany,Europe,de,Germany,Europe,Local,80638251,0.3053829675794979
+de,Germany,Europe,at,Austria,Europe,Imported,9421827,0.035681149499145734
+de,Germany,Europe,se,Sweden,Europe,Imported,3184268,0.012059056333060009
+de,Germany,Europe,gb,United Kingdom,Europe,Imported,2471642,0.009360289433287998
+de,Germany,Europe,au,Australia,Australasia,Imported,1875497,0.007102644618946975
+de,Germany,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,1665703,0.006308139362373725
+de,Germany,Europe,tr,Turkiye,Europe,Imported,1642319,0.006219582440251506
+de,Germany,Europe,nz,New Zealand,Australasia,Imported,1596560,0.006046289752970004
+de,Germany,Europe,be,Belgium,Europe,Imported,1540266,0.005833100248439204
+de,Germany,Europe,cz,Czechia,Europe,Imported,1377355,0.005216144349540261
+de,Germany,Europe,ca,Canada,USA & Canada,Imported,1160965,0.00439665955745905
+de,Germany,Europe,mt,Malta,Europe,Imported,1096358,0.004151988112558681
+de,Germany,Europe,ch,Switzerland,Europe,Imported,1095009,0.004146879350672653
+de,Germany,Europe,ph,Philippines,Asia,Imported,1090854,0.004131144061097823
+de,Germany,Europe,fr,France,Europe,Imported,571716,0.0021651304006169506
+de,Germany,Europe,lu,Luxembourg,Europe,Imported,529809,0.002006425519699407
+de,Germany,Europe,pl,Poland,Europe,Imported,411284,0.0015575626564366606
+de,Germany,Europe,no,Norway,Europe,Imported,358846,0.0013589761065630316
+de,Germany,Europe,us,United States,USA & Canada,Imported,304130,0.0011517626037046947
+gr,Greece,Europe,gr,Greece,Europe,Local,51428966,0.9559020312127712
+gr,Greece,Europe,__global__,Global repertoire,No single market,Global repertoire,2003791,0.037244145391254216
+gr,Greece,Europe,gb,United Kingdom,Europe,Imported,170098,0.003161584537889211
+gr,Greece,Europe,ch,Switzerland,Europe,Imported,54750,0.0010176295632484467
+gt,Guatemala,Latin America,mx,Mexico,Latin America,Imported,22144591,0.4988449088552182
+gt,Guatemala,Latin America,__global__,Global repertoire,No single market,Global repertoire,14666194,0.3303811846957547
+gt,Guatemala,Latin America,gt,Guatemala,Latin America,Local,2028273,0.0456903295174203
+gt,Guatemala,Latin America,ni,Nicaragua,Latin America,Imported,1398399,0.03150133690426833
+gt,Guatemala,Latin America,do,Dominican Republic,Latin America,Imported,1246088,0.028070270287926344
+gt,Guatemala,Latin America,co,Colombia,Latin America,Imported,836415,0.018841683029509886
+gt,Guatemala,Latin America,pe,Peru,Latin America,Imported,509497,0.011477294140452047
+gt,Guatemala,Latin America,es,Spain,Europe,Imported,476586,0.010735917395434082
+gt,Guatemala,Latin America,bo,Bolivia,Latin America,Imported,344317,0.007756331217962082
+gt,Guatemala,Latin America,py,Paraguay,Latin America,Imported,184859,0.0041642661635099415
+gt,Guatemala,Latin America,cl,Chile,Latin America,Imported,141118,0.003178925085942237
+gt,Guatemala,Latin America,pa,Panama,Latin America,Imported,134815,0.0030369391960012376
+gt,Guatemala,Latin America,ve,Venezuela,Latin America,Imported,77942,0.001755777286019571
+gt,Guatemala,Latin America,ar,Argentina,Latin America,Imported,69257,0.0015601327589471329
+gt,Guatemala,Latin America,ec,Ecuador,Latin America,Imported,56721,0.001277737849173951
+hn,Honduras,Latin America,__global__,Global repertoire,No single market,Global repertoire,7714788,0.5604354532420175
+hn,Honduras,Latin America,mx,Mexico,Latin America,Imported,3675382,0.2669955904177215
+hn,Honduras,Latin America,do,Dominican Republic,Latin America,Imported,687278,0.04992683628289816
+hn,Honduras,Latin America,co,Colombia,Latin America,Imported,437468,0.03177956113102251
+hn,Honduras,Latin America,ni,Nicaragua,Latin America,Imported,249675,0.018137468169987396
+hn,Honduras,Latin America,gt,Guatemala,Latin America,Imported,180133,0.013085637544264903
+hn,Honduras,Latin America,hn,Honduras,Latin America,Local,153214,0.011130125355748269
+hn,Honduras,Latin America,ve,Venezuela,Latin America,Imported,123044,0.008938446514500566
+hn,Honduras,Latin America,bo,Bolivia,Latin America,Imported,93925,0.006823116843360634
+hn,Honduras,Latin America,es,Spain,Europe,Imported,90234,0.006554986694104907
+hn,Honduras,Latin America,cl,Chile,Latin America,Imported,84772,0.006158203471337425
+hn,Honduras,Latin America,pa,Panama,Latin America,Imported,80170,0.005823894355413596
+hn,Honduras,Latin America,ec,Ecuador,Latin America,Imported,45065,0.003273715842917721
+hn,Honduras,Latin America,cr,Costa Rica,Latin America,Imported,44247,0.003214292797105967
+hn,Honduras,Latin America,ar,Argentina,Latin America,Imported,25658,0.0018639077132493705
+hn,Honduras,Latin America,th,Thailand,Asia,Imported,21655,0.001573112539185249
+hn,Honduras,Latin America,kr,South Korea,Asia,Imported,16784,0.0012192621037952075
+hn,Honduras,Latin America,it,Italy,Europe,Imported,16507,0.0011991396298467285
+hn,Honduras,Latin America,pe,Peru,Latin America,Imported,14048,0.0010205072708600498
+hk,Hong Kong,Asia,hk,Hong Kong,Asia,Local,8534430,0.5544013867781217
+hk,Hong Kong,Asia,__global__,Global repertoire,No single market,Global repertoire,4835861,0.3141402583026909
+hk,Hong Kong,Asia,tw,Taiwan,Asia,Imported,1125454,0.0731101266698519
+hk,Hong Kong,Asia,kr,South Korea,Asia,Imported,661696,0.04298414539993134
+hk,Hong Kong,Asia,jp,Japan,Asia,Imported,116611,0.007575116336250171
+hk,Hong Kong,Asia,sg,Singapore,Asia,Imported,36385,0.0023635901235257604
+hk,Hong Kong,Asia,lv,Latvia,Europe,Imported,30296,0.0019680452489305054
+hk,Hong Kong,Asia,se,Sweden,Europe,Imported,17248,0.0011204398090029495
+hu,Hungary,Europe,hu,Hungary,Europe,Local,16276009,0.7212186887528321
+hu,Hungary,Europe,__global__,Global repertoire,No single market,Global repertoire,5697150,0.2524507729522758
+hu,Hungary,Europe,mt,Malta,Europe,Imported,146232,0.00647979804469905
+hu,Hungary,Europe,se,Sweden,Europe,Imported,143304,0.0063500531962740895
+hu,Hungary,Europe,gb,United Kingdom,Europe,Imported,112041,0.004964734481687498
+hu,Hungary,Europe,au,Australia,Australasia,Imported,52801,0.002339705512871017
+hu,Hungary,Europe,ro,Romania,Europe,Imported,29722,0.0013170342844558316
+hu,Hungary,Europe,kr,South Korea,Asia,Imported,25327,0.0011222840765228734
+is,Iceland,Europe,is,Iceland,Europe,Local,2115270,0.6043764987838297
+is,Iceland,Europe,__global__,Global repertoire,No single market,Global repertoire,1091485,0.31185989626623
+is,Iceland,Europe,nz,New Zealand,Australasia,Imported,68063,0.019447010375377043
+is,Iceland,Europe,lu,Luxembourg,Europe,Imported,61592,0.017598111500231006
+is,Iceland,Europe,mt,Malta,Europe,Imported,50454,0.014415753955589283
+is,Iceland,Europe,se,Sweden,Europe,Imported,38601,0.011029106085537359
+is,Iceland,Europe,gb,United Kingdom,Europe,Imported,27637,0.0078964639487577
+is,Iceland,Europe,ie,Ireland,Europe,Imported,15113,0.00431809746562851
+is,Iceland,Europe,us,United States,USA & Canada,Imported,14132,0.004037805424751016
+is,Iceland,Europe,au,Australia,Australasia,Imported,3709,0.001059738205519496
+in,India,Asia,in,India,Asia,Local,432141840,0.7574107508261744
+in,India,Asia,pk,Pakistan,Asia,Imported,118031268,0.2068722420324896
+in,India,Asia,__global__,Global repertoire,No single market,Global repertoire,13745342,0.024091325673493102
+in,India,Asia,ae,United Arab Emirates,Middle East & North Africa,Imported,6168654,0.010811739168155723
+id,Indonesia,Asia,id,Indonesia,Asia,Local,387256176,0.7451024231952879
+id,Indonesia,Asia,__global__,Global repertoire,No single market,Global repertoire,73167743,0.14077880738312631
+id,Indonesia,Asia,my,Malaysia,Asia,Imported,39275336,0.07556793109842908
+id,Indonesia,Asia,ph,Philippines,Asia,Imported,14506411,0.02791114166237798
+id,Indonesia,Asia,us,United States,USA & Canada,Imported,2289633,0.004405381249563071
+id,Indonesia,Asia,sa,Saudi Arabia,Middle East & North Africa,Imported,1138956,0.0021914146967995994
+id,Indonesia,Asia,sg,Singapore,Asia,Imported,708914,0.001363989968328005
+id,Indonesia,Asia,kr,South Korea,Asia,Imported,623872,0.0012003644299883047
+id,Indonesia,Asia,gb,United Kingdom,Europe,Imported,569394,0.0010955457277274198
+ie,Ireland,Europe,__global__,Global repertoire,No single market,Global repertoire,22185158,0.5833330944975792
+ie,Ireland,Europe,ie,Ireland,Europe,Local,6769210,0.17798855507830766
+ie,Ireland,Europe,ca,Canada,USA & Canada,Imported,2485043,0.06534133419962786
+ie,Ireland,Europe,gb,United Kingdom,Europe,Imported,1874176,0.04927929229591671
+ie,Ireland,Europe,nz,New Zealand,Australasia,Imported,1684204,0.044284198069952936
+ie,Ireland,Europe,mt,Malta,Europe,Imported,1156631,0.030412275649415232
+ie,Ireland,Europe,us,United States,USA & Canada,Imported,514446,0.013526763123882264
+ie,Ireland,Europe,se,Sweden,Europe,Imported,482587,0.01268906753218991
+ie,Ireland,Europe,au,Australia,Australasia,Imported,429360,0.011289525071377928
+ie,Ireland,Europe,ph,Philippines,Asia,Imported,132845,0.0034930057716303356
+ie,Ireland,Europe,is,Iceland,Europe,Imported,80227,0.002109476262114396
+ie,Ireland,Europe,at,Austria,Europe,Imported,66181,0.001740152922370185
+ie,Ireland,Europe,nl,Netherlands,Europe,Imported,53163,0.0013978596547644512
+il,Israel,Middle East & North Africa,il,Israel,Middle East & North Africa,Local,26233300,0.8253635051795821
+il,Israel,Middle East & North Africa,__global__,Global repertoire,No single market,Global repertoire,4869644,0.15321085951125937
+il,Israel,Middle East & North Africa,gb,United Kingdom,Europe,Imported,153671,0.00483486390215686
+il,Israel,Middle East & North Africa,nz,New Zealand,Australasia,Imported,124431,0.00391490229262047
+il,Israel,Middle East & North Africa,au,Australia,Australasia,Imported,109489,0.00344479058367065
+il,Israel,Middle East & North Africa,se,Sweden,Europe,Imported,102386,0.0032213129054033114
+il,Israel,Middle East & North Africa,ie,Ireland,Europe,Imported,51854,0.0016314531224657992
+il,Israel,Middle East & North Africa,pt,Portugal,Europe,Imported,50267,0.0015815222375706469
+it,Italy,Europe,it,Italy,Europe,Local,154571390,0.8098210623275164
+it,Italy,Europe,__global__,Global repertoire,No single market,Global repertoire,30682195,0.16074829727183026
+it,Italy,Europe,es,Spain,Europe,Imported,1140006,0.005972650371972088
+it,Italy,Europe,gb,United Kingdom,Europe,Imported,981933,0.005144483886665218
+it,Italy,Europe,ve,Venezuela,Latin America,Imported,811273,0.004250372353497185
+it,Italy,Europe,mt,Malta,Europe,Imported,506160,0.002651842808088196
+it,Italy,Europe,cl,Chile,Latin America,Imported,478938,0.0025092229548367008
+it,Italy,Europe,se,Sweden,Europe,Imported,408707,0.0021412729543332193
+it,Italy,Europe,au,Australia,Australasia,Imported,377923,0.001979991286472885
+it,Italy,Europe,do,Dominican Republic,Latin America,Imported,313336,0.001641610988847643
+it,Italy,Europe,no,Norway,Europe,Imported,275459,0.0014431681050916041
+jp,Japan,Asia,jp,Japan,Asia,Local,168062057,0.9174094885029244
+jp,Japan,Asia,__global__,Global repertoire,No single market,Global repertoire,9566422,0.052220747921841296
+jp,Japan,Asia,kr,South Korea,Asia,Imported,5128724,0.027996444560432057
+jp,Japan,Asia,tw,Taiwan,Asia,Imported,270826,0.0014783726116912458
+kz,Kazakhstan,Asia,kz,Kazakhstan,Asia,Local,8339290,0.6448179019163934
+kz,Kazakhstan,Asia,__global__,Global repertoire,No single market,Global repertoire,2728849,0.2110024578623178
+kz,Kazakhstan,Asia,by,Belarus,Europe,Imported,919596,0.07110580916729214
+kz,Kazakhstan,Asia,ua,Ukraine,Europe,Imported,366839,0.02836504718280667
+kz,Kazakhstan,Asia,sk,Slovakia,Europe,Imported,90557,0.0070021278482751935
+kz,Kazakhstan,Asia,sa,Saudi Arabia,Middle East & North Africa,Imported,88008,0.006805031832668962
+kz,Kazakhstan,Asia,kr,South Korea,Asia,Imported,85950,0.006645901350080644
+kz,Kazakhstan,Asia,lt,Lithuania,Europe,Imported,79506,0.006147632725299728
+kz,Kazakhstan,Asia,gb,United Kingdom,Europe,Imported,52139,0.004031537527537576
+kz,Kazakhstan,Asia,tr,Turkiye,Europe,Imported,46291,0.0035793533379474473
+kz,Kazakhstan,Asia,is,Iceland,Europe,Imported,40291,0.0031154160709261107
+kz,Kazakhstan,Asia,ru,Russia,Europe,Imported,25243,0.001951861405236599
+kz,Kazakhstan,Asia,ro,Romania,Europe,Imported,21992,0.0017004847293888717
+kz,Kazakhstan,Asia,lu,Luxembourg,Europe,Imported,18290,0.001414235435636707
+kz,Kazakhstan,Asia,se,Sweden,Europe,Imported,16109,0.0012455942390744512
+kz,Kazakhstan,Asia,us,United States,USA & Canada,Imported,13833,0.001069607369117691
+lv,Latvia,Europe,__global__,Global repertoire,No single market,Global repertoire,3044050,0.5753755047920394
+lv,Latvia,Europe,lv,Latvia,Europe,Local,1302883,0.24626631093772003
+lv,Latvia,Europe,by,Belarus,Europe,Imported,204992,0.03874685878297982
+lv,Latvia,Europe,lt,Lithuania,Europe,Imported,137950,0.026074818378824867
+lv,Latvia,Europe,kr,South Korea,Asia,Imported,95510,0.018052960517300203
+lv,Latvia,Europe,mt,Malta,Europe,Imported,64599,0.01221027323271988
+lv,Latvia,Europe,kz,Kazakhstan,Asia,Imported,48673,0.009199997353769791
+lv,Latvia,Europe,gb,United Kingdom,Europe,Imported,45107,0.008525964716300495
+lv,Latvia,Europe,se,Sweden,Europe,Imported,39182,0.007406042288648901
+lv,Latvia,Europe,au,Australia,Australasia,Imported,30087,0.005686937735148269
+lv,Latvia,Europe,nz,New Zealand,Australasia,Imported,25986,0.0049117813004142296
+lv,Latvia,Europe,sk,Slovakia,Europe,Imported,25049,0.004734672892868315
+lv,Latvia,Europe,us,United States,USA & Canada,Imported,24834,0.004694034357518933
+lv,Latvia,Europe,lu,Luxembourg,Europe,Imported,24628,0.0046550969701609195
+lv,Latvia,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,23385,0.004420149530908441
+lv,Latvia,Europe,za,South Africa,Sub-Saharan Africa,Imported,23129,0.004371761321376153
+lv,Latvia,Europe,at,Austria,Europe,Imported,17397,0.003288319067317261
+lv,Latvia,Europe,ie,Ireland,Europe,Imported,15470,0.0029240843807207006
+lv,Latvia,Europe,ca,Canada,USA & Canada,Imported,15356,0.0029025365061633537
+lv,Latvia,Europe,ee,Estonia,Europe,Imported,15214,0.0028756961711884125
+lv,Latvia,Europe,sg,Singapore,Asia,Imported,15018,0.002838648948265254
+lv,Latvia,Europe,ua,Ukraine,Europe,Imported,11014,0.002081827108549308
+lv,Latvia,Europe,cz,Czechia,Europe,Imported,8847,0.0016722284755162275
+lv,Latvia,Europe,be,Belgium,Europe,Imported,7291,0.001378118889452788
+lv,Latvia,Europe,is,Iceland,Europe,Imported,5671,0.0010719122510062763
+lt,Lithuania,Europe,__global__,Global repertoire,No single market,Global repertoire,3069035,0.506337561453979
+lt,Lithuania,Europe,lt,Lithuania,Europe,Local,2366560,0.3904413665645809
+lt,Lithuania,Europe,kz,Kazakhstan,Asia,Imported,93458,0.015418949545497516
+lt,Lithuania,Europe,gb,United Kingdom,Europe,Imported,70175,0.011577658246006636
+lt,Lithuania,Europe,se,Sweden,Europe,Imported,54056,0.008918302730974489
+lt,Lithuania,Europe,by,Belarus,Europe,Imported,42184,0.0069596285778346124
+lt,Lithuania,Europe,nz,New Zealand,Australasia,Imported,41995,0.006928446854877787
+lt,Lithuania,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,38572,0.006363711205770829
+lt,Lithuania,Europe,lv,Latvia,Europe,Imported,32870,0.005422980071909343
+lt,Lithuania,Europe,ee,Estonia,Europe,Imported,27071,0.0044662456199165744
+lt,Lithuania,Europe,za,South Africa,Sub-Saharan Africa,Imported,19167,0.0031622226662088946
+lt,Lithuania,Europe,mt,Malta,Europe,Imported,18820,0.003104973682790807
+lt,Lithuania,Europe,at,Austria,Europe,Imported,17931,0.0029583040970309225
+lt,Lithuania,Europe,au,Australia,Australasia,Imported,17692,0.0029188732410167354
+lt,Lithuania,Europe,sk,Slovakia,Europe,Imported,17574,0.0028994052870013626
+lt,Lithuania,Europe,be,Belgium,Europe,Imported,16443,0.002712809897243849
+lt,Lithuania,Europe,ca,Canada,USA & Canada,Imported,14965,0.002468965524068248
+lt,Lithuania,Europe,de,Germany,Europe,Imported,13589,0.002241949382329664
+lt,Lithuania,Europe,us,United States,USA & Canada,Imported,11567,0.0019083544414899717
+lt,Lithuania,Europe,ro,Romania,Europe,Imported,11535,0.0019030749963332603
+lt,Lithuania,Europe,bg,Bulgaria,Europe,Imported,10682,0.001762344786374676
+lt,Lithuania,Europe,ie,Ireland,Europe,Imported,10339,0.0017057557336011772
+lt,Lithuania,Europe,it,Italy,Europe,Imported,6782,0.0011189124079004917
+lt,Lithuania,Europe,in,India,Asia,Imported,6324,0.0010433503490950618
+lu,Luxembourg,Europe,__global__,Global repertoire,No single market,Global repertoire,925004,0.6508278142200689
+lu,Luxembourg,Europe,fr,France,Europe,Imported,262340,0.18458100590104787
+lu,Luxembourg,Europe,lu,Luxembourg,Europe,Local,115511,0.08127291519644712
+lu,Luxembourg,Europe,gb,United Kingdom,Europe,Imported,28691,0.020186832508603203
+lu,Luxembourg,Europe,de,Germany,Europe,Imported,18371,0.012925736294153198
+lu,Luxembourg,Europe,se,Sweden,Europe,Imported,16583,0.011667709159324071
+lu,Luxembourg,Europe,br,Brazil,Latin America,Imported,9236,0.006498399674094984
+lu,Luxembourg,Europe,au,Australia,Australasia,Imported,7369,0.005184788566306403
+lu,Luxembourg,Europe,mt,Malta,Europe,Imported,7364,0.005181270593334285
+lu,Luxembourg,Europe,be,Belgium,Europe,Imported,4070,0.0028636299993034416
+lu,Luxembourg,Europe,pt,Portugal,Europe,Imported,3569,0.0025111291074972927
+lu,Luxembourg,Europe,nl,Netherlands,Europe,Imported,3351,0.002357745485912981
+lu,Luxembourg,Europe,at,Austria,Europe,Imported,3292,0.002316233404841997
+lu,Luxembourg,Europe,us,United States,USA & Canada,Imported,2768,0.0019475498373641095
+lu,Luxembourg,Europe,it,Italy,Europe,Imported,2537,0.0017850194860522925
+lu,Luxembourg,Europe,nz,New Zealand,Australasia,Imported,2124,0.0014944349185554077
+lu,Luxembourg,Europe,ph,Philippines,Asia,Imported,1525,0.0010729817564957612
+lu,Luxembourg,Europe,ro,Romania,Europe,Imported,1523,0.0010715745673069144
+lu,Luxembourg,Europe,ma,Morocco,Middle East & North Africa,Imported,1456,0.0010244337294805432
+my,Malaysia,Asia,__global__,Global repertoire,No single market,Global repertoire,18635759,0.44247093534284915
+my,Malaysia,Asia,my,Malaysia,Asia,Local,13585530,0.3225627765538467
+my,Malaysia,Asia,id,Indonesia,Asia,Imported,6819998,0.1619279844784621
+my,Malaysia,Asia,ph,Philippines,Asia,Imported,1015068,0.024100874420869854
+my,Malaysia,Asia,kr,South Korea,Asia,Imported,504422,0.011976548642183591
+my,Malaysia,Asia,tw,Taiwan,Asia,Imported,399473,0.009484732655869502
+my,Malaysia,Asia,sa,Saudi Arabia,Middle East & North Africa,Imported,362117,0.008597784919495175
+my,Malaysia,Asia,us,United States,USA & Canada,Imported,199004,0.004724974497522121
+my,Malaysia,Asia,sg,Singapore,Asia,Imported,165456,0.003928440536180278
+my,Malaysia,Asia,gb,United Kingdom,Europe,Imported,152660,0.0036246236597843613
+my,Malaysia,Asia,ch,Switzerland,Europe,Imported,78683,0.0018681793752313173
+my,Malaysia,Asia,se,Sweden,Europe,Imported,67415,0.0016006419757917118
+my,Malaysia,Asia,in,India,Asia,Imported,55553,0.0013190011671164721
+mx,Mexico,Latin America,mx,Mexico,Latin America,Local,562947873,0.736362025397283
+mx,Mexico,Latin America,__global__,Global repertoire,No single market,Global repertoire,157834137,0.20645439901706894
+mx,Mexico,Latin America,gt,Guatemala,Latin America,Imported,12261388,0.01603846632148469
+mx,Mexico,Latin America,es,Spain,Europe,Imported,8186034,0.010707713565179458
+mx,Mexico,Latin America,bo,Bolivia,Latin America,Imported,7416739,0.009701439891368095
+mx,Mexico,Latin America,cl,Chile,Latin America,Imported,4892763,0.006399961782019002
+mx,Mexico,Latin America,co,Colombia,Latin America,Imported,3345855,0.004376534103159541
+mx,Mexico,Latin America,ni,Nicaragua,Latin America,Imported,2438191,0.003189267335708411
+mx,Mexico,Latin America,ar,Argentina,Latin America,Imported,1485779,0.0019434681010558677
+mx,Mexico,Latin America,pe,Peru,Latin America,Imported,1463221,0.001913961186889213
+ma,Morocco,Middle East & North Africa,ma,Morocco,Middle East & North Africa,Local,17449754,0.8829912339240198
+ma,Morocco,Middle East & North Africa,__global__,Global repertoire,No single market,Global repertoire,1046553,0.05295760185713132
+ma,Morocco,Middle East & North Africa,fr,France,Europe,Imported,713456,0.036102250713133
+ma,Morocco,Middle East & North Africa,gb,United Kingdom,Europe,Imported,127242,0.006438690802572926
+ma,Morocco,Middle East & North Africa,eg,Egypt,Middle East & North Africa,Imported,107082,0.0054185558897307026
+ma,Morocco,Middle East & North Africa,nl,Netherlands,Europe,Imported,78980,0.003996540447236052
+ma,Morocco,Middle East & North Africa,es,Spain,Europe,Imported,61216,0.003097647759154243
+ma,Morocco,Middle East & North Africa,pt,Portugal,Europe,Imported,45061,0.002280173576765051
+ma,Morocco,Middle East & North Africa,ng,Nigeria,Sub-Saharan Africa,Imported,35024,0.001772282003342561
+ma,Morocco,Middle East & North Africa,ch,Switzerland,Europe,Imported,35002,0.00177116876087815
+ma,Morocco,Middle East & North Africa,sa,Saudi Arabia,Middle East & North Africa,Imported,20517,0.0010381998019238043
+nl,Netherlands,Europe,__global__,Global repertoire,No single market,Global repertoire,67989026,0.5286487894818984
+nl,Netherlands,Europe,nl,Netherlands,Europe,Local,45407624,0.3530670590993493
+nl,Netherlands,Europe,nz,New Zealand,Australasia,Imported,3019871,0.023481012193666224
+nl,Netherlands,Europe,gb,United Kingdom,Europe,Imported,2589246,0.020132686759931632
+nl,Netherlands,Europe,se,Sweden,Europe,Imported,2111695,0.01641948813187848
+nl,Netherlands,Europe,mt,Malta,Europe,Imported,1315012,0.010224878084798128
+nl,Netherlands,Europe,be,Belgium,Europe,Imported,1014023,0.007884537593711124
+nl,Netherlands,Europe,ie,Ireland,Europe,Imported,960311,0.0074668998446330345
+nl,Netherlands,Europe,no,Norway,Europe,Imported,727493,0.005656623082180273
+nl,Netherlands,Europe,au,Australia,Australasia,Imported,713904,0.005550961789131752
+nl,Netherlands,Europe,at,Austria,Europe,Imported,421761,0.003279403386374074
+nl,Netherlands,Europe,ca,Canada,USA & Canada,Imported,352080,0.002737598650123136
+nl,Netherlands,Europe,us,United States,USA & Canada,Imported,338949,0.002635498536868288
+nl,Netherlands,Europe,lt,Lithuania,Europe,Imported,328079,0.0025509788330315506
+nl,Netherlands,Europe,fr,France,Europe,Imported,251506,0.001955585338837393
+nl,Netherlands,Europe,ch,Switzerland,Europe,Imported,213258,0.0016581879485570317
+nl,Netherlands,Europe,ma,Morocco,Middle East & North Africa,Imported,189832,0.00147603904496187
+nz,New Zealand,Australasia,__global__,Global repertoire,No single market,Global repertoire,20392835,0.6863085502359173
+nz,New Zealand,Australasia,nz,New Zealand,Australasia,Local,4302814,0.144808607448391
+nz,New Zealand,Australasia,ca,Canada,USA & Canada,Imported,944971,0.03180242850123512
+nz,New Zealand,Australasia,gb,United Kingdom,Europe,Imported,810631,0.027281296905814805
+nz,New Zealand,Australasia,us,United States,USA & Canada,Imported,704087,0.023695622909220632
+nz,New Zealand,Australasia,au,Australia,Australasia,Imported,578182,0.0194583661463697
+nz,New Zealand,Australasia,mt,Malta,Europe,Imported,464809,0.015642866277621847
+nz,New Zealand,Australasia,ie,Ireland,Europe,Imported,448228,0.015084842733006212
+nz,New Zealand,Australasia,se,Sweden,Europe,Imported,291254,0.009801977532325047
+nz,New Zealand,Australasia,at,Austria,Europe,Imported,158269,0.005326447643855717
+nz,New Zealand,Australasia,za,South Africa,Sub-Saharan Africa,Imported,152060,0.0051174874973917844
+nz,New Zealand,Australasia,ph,Philippines,Asia,Imported,132513,0.004459645013428104
+nz,New Zealand,Australasia,is,Iceland,Europe,Imported,85472,0.0028765085583129725
+nz,New Zealand,Australasia,ch,Switzerland,Europe,Imported,57425,0.0019326037060221177
+nz,New Zealand,Australasia,nl,Netherlands,Europe,Imported,45708,0.0015382751448821759
+nz,New Zealand,Australasia,jp,Japan,Asia,Imported,37666,0.001267626490048395
+ni,Nicaragua,Latin America,__global__,Global repertoire,No single market,Global repertoire,4416465,0.5219850647147237
+ni,Nicaragua,Latin America,mx,Mexico,Latin America,Imported,2237130,0.26440794794598166
+ni,Nicaragua,Latin America,do,Dominican Republic,Latin America,Imported,555179,0.06561699147242321
+ni,Nicaragua,Latin America,ni,Nicaragua,Latin America,Local,468019,0.055315490556977195
+ni,Nicaragua,Latin America,co,Colombia,Latin America,Imported,211657,0.025015887784081675
+ni,Nicaragua,Latin America,ve,Venezuela,Latin America,Imported,108053,0.012770859091517773
+ni,Nicaragua,Latin America,gt,Guatemala,Latin America,Imported,68337,0.0080767974765814
+ni,Nicaragua,Latin America,bo,Bolivia,Latin America,Imported,63314,0.007483125619097631
+ni,Nicaragua,Latin America,cl,Chile,Latin America,Imported,61925,0.007318958744710819
+ni,Nicaragua,Latin America,es,Spain,Europe,Imported,44253,0.005230292794988904
+ni,Nicaragua,Latin America,pa,Panama,Latin America,Imported,39527,0.0046717235737131135
+ni,Nicaragua,Latin America,cr,Costa Rica,Latin America,Imported,39336,0.004649149151101248
+ni,Nicaragua,Latin America,ar,Argentina,Latin America,Imported,29584,0.0034965535002587783
+ni,Nicaragua,Latin America,kr,South Korea,Asia,Imported,24057,0.0028433135328463166
+ni,Nicaragua,Latin America,it,Italy,Europe,Imported,22253,0.0026300975203237763
+ni,Nicaragua,Latin America,ec,Ecuador,Latin America,Imported,20971,0.0024785770502273813
+ni,Nicaragua,Latin America,hn,Honduras,Latin America,Imported,19653,0.0023228017151360795
+ni,Nicaragua,Latin America,pe,Peru,Latin America,Imported,12915,0.0015264328169227327
+ng,Nigeria,Sub-Saharan Africa,ng,Nigeria,Sub-Saharan Africa,Local,118252751,0.8985347416245384
+ng,Nigeria,Sub-Saharan Africa,__global__,Global repertoire,No single market,Global repertoire,7585879,0.05764073790773808
+ng,Nigeria,Sub-Saharan Africa,za,South Africa,Sub-Saharan Africa,Imported,3016552,0.022921046225106295
+ng,Nigeria,Sub-Saharan Africa,gb,United Kingdom,Europe,Imported,1483946,0.011275653415409906
+ng,Nigeria,Sub-Saharan Africa,us,United States,USA & Canada,Imported,837912,0.006366812070394035
+no,Norway,Europe,no,Norway,Europe,Local,19432350,0.4479056523744035
+no,Norway,Europe,__global__,Global repertoire,No single market,Global repertoire,19374420,0.4465703957306085
+no,Norway,Europe,se,Sweden,Europe,Imported,1388013,0.031992984290070574
+no,Norway,Europe,ca,Canada,USA & Canada,Imported,524700,0.012094064577925443
+no,Norway,Europe,nz,New Zealand,Australasia,Imported,469830,0.01082933935705491
+no,Norway,Europe,gb,United Kingdom,Europe,Imported,435228,0.010031781090377997
+no,Norway,Europe,us,United States,USA & Canada,Imported,362430,0.008353824709314882
+no,Norway,Europe,au,Australia,Australasia,Imported,297945,0.006867478693863153
+no,Norway,Europe,ie,Ireland,Europe,Imported,289192,0.006665726555020802
+no,Norway,Europe,mt,Malta,Europe,Imported,284613,0.006560182964964922
+no,Norway,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,97269,0.002242000319097065
+no,Norway,Europe,at,Austria,Europe,Imported,87914,0.0020263723905159852
+no,Norway,Europe,ch,Switzerland,Europe,Imported,77013,0.0017751099587188341
+pk,Pakistan,Asia,pk,Pakistan,Asia,Local,21561089,0.6983036321517084
+pk,Pakistan,Asia,in,India,Asia,Imported,8299599,0.26880089995002976
+pk,Pakistan,Asia,__global__,Global repertoire,No single market,Global repertoire,892080,0.028891987049907177
+pk,Pakistan,Asia,eg,Egypt,Middle East & North Africa,Imported,30979,0.001003323543649756
+pa,Panama,Latin America,__global__,Global repertoire,No single market,Global repertoire,6589543,0.6075831450832142
+pa,Panama,Latin America,pa,Panama,Latin America,Local,1787993,0.16486035683002168
+pa,Panama,Latin America,do,Dominican Republic,Latin America,Imported,620579,0.05721995297588862
+pa,Panama,Latin America,co,Colombia,Latin America,Imported,560763,0.051704670139689275
+pa,Panama,Latin America,ve,Venezuela,Latin America,Imported,503016,0.04638015766907934
+pa,Panama,Latin America,es,Spain,Europe,Imported,156886,0.01446553870268775
+pa,Panama,Latin America,mx,Mexico,Latin America,Imported,144179,0.013293900696141257
+pa,Panama,Latin America,ec,Ecuador,Latin America,Imported,136545,0.012590014291641695
+pa,Panama,Latin America,ar,Argentina,Latin America,Imported,104592,0.009643815407311788
+pa,Panama,Latin America,cr,Costa Rica,Latin America,Imported,101819,0.00938813332718639
+pa,Panama,Latin America,cl,Chile,Latin America,Imported,66533,0.006134618044350192
+pa,Panama,Latin America,gb,United Kingdom,Europe,Imported,26945,0.002484440551380757
+pa,Panama,Latin America,lu,Luxembourg,Europe,Imported,19220,0.0017721635701442994
+pa,Panama,Latin America,kr,South Korea,Asia,Imported,17981,0.0016579226407265686
+py,Paraguay,Latin America,__global__,Global repertoire,No single market,Global repertoire,8232434,0.636177700906065
+py,Paraguay,Latin America,py,Paraguay,Latin America,Local,1453564,0.11232704733980538
+py,Paraguay,Latin America,ar,Argentina,Latin America,Imported,495192,0.03826694608995057
+py,Paraguay,Latin America,mx,Mexico,Latin America,Imported,481131,0.03718035436599139
+py,Paraguay,Latin America,br,Brazil,Latin America,Imported,437257,0.03378990380792403
+py,Paraguay,Latin America,uy,Uruguay,Latin America,Imported,361052,0.027901010960736102
+py,Paraguay,Latin America,co,Colombia,Latin America,Imported,325018,0.025116411986186273
+py,Paraguay,Latin America,cl,Chile,Latin America,Imported,243304,0.018801800213794514
+py,Paraguay,Latin America,es,Spain,Europe,Imported,209252,0.016170364228853325
+py,Paraguay,Latin America,do,Dominican Republic,Latin America,Imported,132212,0.010216945096941276
+py,Paraguay,Latin America,kr,South Korea,Asia,Imported,131626,0.010171660782152848
+py,Paraguay,Latin America,ve,Venezuela,Latin America,Imported,109110,0.008431692127244598
+py,Paraguay,Latin America,pt,Portugal,Europe,Imported,76193,0.0058879655233356025
+py,Paraguay,Latin America,bo,Bolivia,Latin America,Imported,70307,0.005433113173771294
+py,Paraguay,Latin America,pa,Panama,Latin America,Imported,66507,0.005139460620535757
+py,Paraguay,Latin America,pe,Peru,Latin America,Imported,24481,0.001891817935726102
+py,Paraguay,Latin America,ec,Ecuador,Latin America,Imported,23065,0.0017823937211520176
+py,Paraguay,Latin America,ni,Nicaragua,Latin America,Imported,19122,0.0014776905586763008
+py,Paraguay,Latin America,gt,Guatemala,Latin America,Imported,17645,0.0013635524478529091
+py,Paraguay,Latin America,sa,Saudi Arabia,Middle East & North Africa,Imported,15313,0.0011833425125515216
+pe,Peru,Latin America,__global__,Global repertoire,No single market,Global repertoire,50682694,0.6976837415181144
+pe,Peru,Latin America,pe,Peru,Latin America,Local,5364897,0.07385166644494681
+pe,Peru,Latin America,co,Colombia,Latin America,Imported,2448522,0.03370566667488939
+pe,Peru,Latin America,cl,Chile,Latin America,Imported,2334849,0.032140876059189506
+pe,Peru,Latin America,ar,Argentina,Latin America,Imported,1931815,0.02659282312658471
+pe,Peru,Latin America,ec,Ecuador,Latin America,Imported,1708773,0.023522489551268386
+pe,Peru,Latin America,es,Spain,Europe,Imported,1701723,0.02342544122984919
+pe,Peru,Latin America,do,Dominican Republic,Latin America,Imported,1524358,0.020983884417293795
+pe,Peru,Latin America,mx,Mexico,Latin America,Imported,1289944,0.017757007081526537
+pe,Peru,Latin America,bo,Bolivia,Latin America,Imported,1213078,0.016698891297950956
+pe,Peru,Latin America,ve,Venezuela,Latin America,Imported,757753,0.010431015134802733
+pe,Peru,Latin America,pa,Panama,Latin America,Imported,659194,0.009074279601362388
+pe,Peru,Latin America,uy,Uruguay,Latin America,Imported,398449,0.005484937109383948
+pe,Peru,Latin America,kr,South Korea,Asia,Imported,308900,0.004252230707289268
+pe,Peru,Latin America,gb,United Kingdom,Europe,Imported,122553,0.001687030203530015
+ph,Philippines,Asia,ph,Philippines,Asia,Local,162633731,0.6977514940862295
+ph,Philippines,Asia,__global__,Global repertoire,No single market,Global repertoire,66377945,0.2847829291828985
+ph,Philippines,Asia,us,United States,USA & Canada,Imported,1015628,0.004357373775282872
+ph,Philippines,Asia,ch,Switzerland,Europe,Imported,809558,0.0034732665885249827
+ph,Philippines,Asia,kr,South Korea,Asia,Imported,609426,0.002614635349139192
+ph,Philippines,Asia,se,Sweden,Europe,Imported,527528,0.00226326634646487
+ph,Philippines,Asia,au,Australia,Australasia,Imported,384332,0.0016489090275199352
+ph,Philippines,Asia,gb,United Kingdom,Europe,Imported,271290,0.001163922156041868
+pl,Poland,Europe,pl,Poland,Europe,Local,115397734,0.7268102541059162
+pl,Poland,Europe,__global__,Global repertoire,No single market,Global repertoire,37928482,0.23888519024361143
+pl,Poland,Europe,mt,Malta,Europe,Imported,1146302,0.007219760900176081
+pl,Poland,Europe,se,Sweden,Europe,Imported,990661,0.0062394862375964935
+pl,Poland,Europe,gb,United Kingdom,Europe,Imported,610707,0.0038464196346720443
+pl,Poland,Europe,au,Australia,Australasia,Imported,425539,0.002680174887333381
+pl,Poland,Europe,nl,Netherlands,Europe,Imported,380555,0.00239685188490163
+pl,Poland,Europe,ua,Ukraine,Europe,Imported,226963,0.0014294824515587198
+pl,Poland,Europe,sk,Slovakia,Europe,Imported,184180,0.001160022020893648
+pl,Poland,Europe,uy,Uruguay,Latin America,Imported,174259,0.0010975365258926388
+pt,Portugal,Europe,__global__,Global repertoire,No single market,Global repertoire,17851794,0.47482647235475023
+pt,Portugal,Europe,pt,Portugal,Europe,Local,11439633,0.30427421369656116
+pt,Portugal,Europe,br,Brazil,Latin America,Imported,6673487,0.17750307282927894
+pt,Portugal,Europe,gb,United Kingdom,Europe,Imported,447033,0.011890295306800037
+pt,Portugal,Europe,se,Sweden,Europe,Imported,188980,0.005026537206602356
+pt,Portugal,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,166454,0.004427385036447183
+pt,Portugal,Europe,ve,Venezuela,Latin America,Imported,133843,0.0035599895192257335
+pt,Portugal,Europe,nz,New Zealand,Australasia,Imported,119017,0.003165643870876244
+pt,Portugal,Europe,au,Australia,Australasia,Imported,89566,0.0023822988223438806
+pt,Portugal,Europe,py,Paraguay,Latin America,Imported,78893,0.002098415704521535
+pt,Portugal,Europe,fr,France,Europe,Imported,77169,0.0020525603222367296
+pt,Portugal,Europe,be,Belgium,Europe,Imported,62404,0.0016598371671119347
+pt,Portugal,Europe,mt,Malta,Europe,Imported,50526,0.0013439031585394784
+pt,Portugal,Europe,ch,Switzerland,Europe,Imported,47264,0.0012571396683927068
+ro,Romania,Europe,ro,Romania,Europe,Local,18589063,0.7896430565509779
+ro,Romania,Europe,__global__,Global repertoire,No single market,Global repertoire,4444743,0.18880781931308552
+ro,Romania,Europe,gb,United Kingdom,Europe,Imported,88179,0.003745747436737865
+ro,Romania,Europe,se,Sweden,Europe,Imported,79448,0.003374864109980266
+ro,Romania,Europe,ca,Canada,USA & Canada,Imported,72840,0.0030941635002890264
+ro,Romania,Europe,kr,South Korea,Asia,Imported,46482,0.0019745045005551145
+ro,Romania,Europe,za,South Africa,Sub-Saharan Africa,Imported,46121,0.001959169615552309
+ro,Romania,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,37114,0.0015765621107870253
+ro,Romania,Europe,mt,Malta,Europe,Imported,30490,0.0012951818386025867
+sa,Saudi Arabia,Middle East & North Africa,sa,Saudi Arabia,Middle East & North Africa,Local,5290145,0.45417534963460493
+sa,Saudi Arabia,Middle East & North Africa,__global__,Global repertoire,No single market,Global repertoire,4978978,0.4274606979530818
+sa,Saudi Arabia,Middle East & North Africa,eg,Egypt,Middle East & North Africa,Imported,716543,0.06151743809540735
+sa,Saudi Arabia,Middle East & North Africa,kr,South Korea,Asia,Imported,98321,0.008441162681065262
+sa,Saudi Arabia,Middle East & North Africa,gb,United Kingdom,Europe,Imported,86233,0.0074033704038435405
+sa,Saudi Arabia,Middle East & North Africa,se,Sweden,Europe,Imported,68271,0.005861277015073143
+sa,Saudi Arabia,Middle East & North Africa,is,Iceland,Europe,Imported,48533,0.004166708520053095
+sa,Saudi Arabia,Middle East & North Africa,ca,Canada,USA & Canada,Imported,48460,0.004160441243726392
+sa,Saudi Arabia,Middle East & North Africa,fi,Finland,Europe,Imported,44635,0.003832053134827229
+sa,Saudi Arabia,Middle East & North Africa,lt,Lithuania,Europe,Imported,43215,0.003710141732307801
+sa,Saudi Arabia,Middle East & North Africa,us,United States,USA & Canada,Imported,33174,0.00284809075153486
+sa,Saudi Arabia,Middle East & North Africa,kz,Kazakhstan,Asia,Imported,31871,0.0027362241617582303
+sa,Saudi Arabia,Middle East & North Africa,ie,Ireland,Europe,Imported,30989,0.0026605017272356
+sa,Saudi Arabia,Middle East & North Africa,no,Norway,Europe,Imported,28348,0.002433763689169537
+sa,Saudi Arabia,Middle East & North Africa,sg,Singapore,Asia,Imported,21258,0.0018250652075760554
+sa,Saudi Arabia,Middle East & North Africa,sk,Slovakia,Europe,Imported,17715,0.001520887672980046
+sa,Saudi Arabia,Middle East & North Africa,ae,United Arab Emirates,Middle East & North Africa,Imported,14170,0.0012165384321833053
+sg,Singapore,Asia,__global__,Global repertoire,No single market,Global repertoire,19622325,0.724031972887662
+sg,Singapore,Asia,tw,Taiwan,Asia,Imported,2828485,0.10436650982149967
+sg,Singapore,Asia,sg,Singapore,Asia,Local,1252709,0.046222930703886014
+sg,Singapore,Asia,kr,South Korea,Asia,Imported,1132077,0.04177180552104532
+sg,Singapore,Asia,ph,Philippines,Asia,Imported,769067,0.0283773251789885
+sg,Singapore,Asia,my,Malaysia,Asia,Imported,334923,0.012358115588007762
+sg,Singapore,Asia,sa,Saudi Arabia,Middle East & North Africa,Imported,192070,0.007087071538797427
+sg,Singapore,Asia,gb,United Kingdom,Europe,Imported,165502,0.006106755421534086
+sg,Singapore,Asia,us,United States,USA & Canada,Imported,149163,0.005503872816898217
+sg,Singapore,Asia,se,Sweden,Europe,Imported,137847,0.00508633076695272
+sg,Singapore,Asia,jp,Japan,Asia,Imported,126823,0.0046795630434992765
+sg,Singapore,Asia,is,Iceland,Europe,Imported,100246,0.0036989148408303582
+sg,Singapore,Asia,id,Indonesia,Asia,Imported,65378,0.002412342182868216
+sg,Singapore,Asia,hk,Hong Kong,Asia,Imported,54503,0.002011072317795992
+sg,Singapore,Asia,ie,Ireland,Europe,Imported,51702,0.0019077199599047462
+sg,Singapore,Asia,ch,Switzerland,Europe,Imported,41069,0.0015153795024047043
+sg,Singapore,Asia,in,India,Asia,Imported,34081,0.0012575336341633526
+sk,Slovakia,Europe,__global__,Global repertoire,No single market,Global repertoire,5730252,0.40002641594048427
+sk,Slovakia,Europe,sk,Slovakia,Europe,Local,5488296,0.38313557213548305
+sk,Slovakia,Europe,cz,Czechia,Europe,Imported,2504745,0.1748551660895277
+sk,Slovakia,Europe,gb,United Kingdom,Europe,Imported,95833,0.006690060318259028
+sk,Slovakia,Europe,se,Sweden,Europe,Imported,92033,0.006424783960330294
+sk,Slovakia,Europe,au,Australia,Australasia,Imported,67849,0.0047365093708175345
+sk,Slovakia,Europe,mt,Malta,Europe,Imported,50675,0.0035375998521154114
+sk,Slovakia,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,33895,0.0023661953031564255
+sk,Slovakia,Europe,ro,Romania,Europe,Imported,30607,0.0021366614439801953
+sk,Slovakia,Europe,at,Austria,Europe,Imported,28011,0.0019554358057741446
+sk,Slovakia,Europe,lu,Luxembourg,Europe,Imported,27871,0.0019456624662715072
+sk,Slovakia,Europe,lt,Lithuania,Europe,Imported,27233,0.0019011239619666305
+sk,Slovakia,Europe,kz,Kazakhstan,Asia,Imported,27223,0.0019004258662878707
+sk,Slovakia,Europe,de,Germany,Europe,Imported,19910,0.001389908496410811
+za,South Africa,Sub-Saharan Africa,za,South Africa,Sub-Saharan Africa,Local,53155192,0.8465616224798558
+za,South Africa,Sub-Saharan Africa,__global__,Global repertoire,No single market,Global repertoire,7931444,0.1263179728755023
+za,South Africa,Sub-Saharan Africa,gb,United Kingdom,Europe,Imported,563869,0.008980305357679713
+za,South Africa,Sub-Saharan Africa,us,United States,USA & Canada,Imported,363710,0.005792527806355179
+za,South Africa,Sub-Saharan Africa,ng,Nigeria,Sub-Saharan Africa,Imported,263215,0.004192021683620957
+za,South Africa,Sub-Saharan Africa,at,Austria,Europe,Imported,215508,0.003432229200439889
+za,South Africa,Sub-Saharan Africa,se,Sweden,Europe,Imported,91056,0.0014501784716820466
+za,South Africa,Sub-Saharan Africa,ph,Philippines,Asia,Imported,87936,0.0014004886452933629
+kr,South Korea,Asia,kr,South Korea,Asia,Local,30966482,0.6956722852685543
+kr,South Korea,Asia,__global__,Global repertoire,No single market,Global repertoire,9377299,0.21066413113948587
+kr,South Korea,Asia,jp,Japan,Asia,Imported,2729797,0.06132579468695358
+kr,South Korea,Asia,tw,Taiwan,Asia,Imported,574835,0.01291385886528374
+kr,South Korea,Asia,sg,Singapore,Asia,Imported,292563,0.006572524796165869
+kr,South Korea,Asia,id,Indonesia,Asia,Imported,141376,0.0031760587141324973
+kr,South Korea,Asia,th,Thailand,Asia,Imported,114122,0.002563788567891501
+kr,South Korea,Asia,sa,Saudi Arabia,Middle East & North Africa,Imported,92597,0.002080222306137724
+kr,South Korea,Asia,ph,Philippines,Asia,Imported,79500,0.0017859938587421738
+kr,South Korea,Asia,vn,Vietnam,Asia,Imported,47493,0.0010669459916131077
+es,Spain,Europe,__global__,Global repertoire,No single market,Global repertoire,106220777,0.470413255420501
+es,Spain,Europe,es,Spain,Europe,Local,95357206,0.422302443732485
+es,Spain,Europe,cl,Chile,Latin America,Imported,4955637,0.021946717014245578
+es,Spain,Europe,do,Dominican Republic,Latin America,Imported,4796942,0.021243914477139712
+es,Spain,Europe,co,Colombia,Latin America,Imported,4283291,0.01896914069102821
+es,Spain,Europe,ve,Venezuela,Latin America,Imported,3632746,0.016088113081453012
+es,Spain,Europe,ar,Argentina,Latin America,Imported,1920618,0.008505719797165594
+es,Spain,Europe,cr,Costa Rica,Latin America,Imported,1540904,0.006824104355125097
+es,Spain,Europe,pa,Panama,Latin America,Imported,938850,0.004157825778769604
+es,Spain,Europe,ec,Ecuador,Latin America,Imported,604885,0.002678816047495395
+es,Spain,Europe,se,Sweden,Europe,Imported,547746,0.002425768162132327
+es,Spain,Europe,uy,Uruguay,Latin America,Imported,414091,0.0018338586936746913
+se,Sweden,Europe,se,Sweden,Europe,Local,35566845,0.45885355648211684
+se,Sweden,Europe,__global__,Global repertoire,No single market,Global repertoire,32268678,0.41630337645288024
+se,Sweden,Europe,mt,Malta,Europe,Imported,1926510,0.02485421366720503
+se,Sweden,Europe,nz,New Zealand,Australasia,Imported,1586056,0.020461962155479362
+se,Sweden,Europe,no,Norway,Europe,Imported,1483475,0.019138548266013144
+se,Sweden,Europe,ca,Canada,USA & Canada,Imported,880777,0.011363044962735644
+se,Sweden,Europe,gb,United Kingdom,Europe,Imported,823941,0.01062979463546547
+se,Sweden,Europe,au,Australia,Australasia,Imported,659891,0.008513359344652038
+se,Sweden,Europe,ie,Ireland,Europe,Imported,448248,0.005782919148043519
+se,Sweden,Europe,at,Austria,Europe,Imported,348870,0.00450082767391699
+se,Sweden,Europe,fi,Finland,Europe,Imported,321216,0.004144058996488433
+se,Sweden,Europe,us,United States,USA & Canada,Imported,232683,0.003001880602086814
+se,Sweden,Europe,be,Belgium,Europe,Imported,189363,0.0024430023527845413
+se,Sweden,Europe,bg,Bulgaria,Europe,Imported,96536,0.00124542637753103
+se,Sweden,Europe,nl,Netherlands,Europe,Imported,94067,0.0012135734135991902
+se,Sweden,Europe,lu,Luxembourg,Europe,Imported,87482,0.0011286192752876605
+se,Sweden,Europe,is,Iceland,Europe,Imported,80781,0.0010421686024212123
+ch,Switzerland,Europe,__global__,Global repertoire,No single market,Global repertoire,21170545,0.7391690689624892
+ch,Switzerland,Europe,fr,France,Europe,Imported,2043159,0.07133684729289352
+ch,Switzerland,Europe,de,Germany,Europe,Imported,915480,0.03196396215845079
+ch,Switzerland,Europe,ch,Switzerland,Europe,Local,692491,0.024178306592244233
+ch,Switzerland,Europe,at,Austria,Europe,Imported,423746,0.014795081387681753
+ch,Switzerland,Europe,se,Sweden,Europe,Imported,411296,0.014360389937434109
+ch,Switzerland,Europe,nz,New Zealand,Australasia,Imported,405754,0.014166891140866042
+ch,Switzerland,Europe,gb,United Kingdom,Europe,Imported,399047,0.01393271639734709
+ch,Switzerland,Europe,au,Australia,Australasia,Imported,389428,0.013596869243938891
+ch,Switzerland,Europe,be,Belgium,Europe,Imported,316904,0.01106469553006258
+ch,Switzerland,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,241424,0.008429313147356387
+ch,Switzerland,Europe,mt,Malta,Europe,Imported,175801,0.0061380876823281865
+ch,Switzerland,Europe,ca,Canada,USA & Canada,Imported,161002,0.005621380953636229
+ch,Switzerland,Europe,ie,Ireland,Europe,Imported,126078,0.004402010334483723
+ch,Switzerland,Europe,cl,Chile,Latin America,Imported,106985,0.0037353786991762335
+ch,Switzerland,Europe,cz,Czechia,Europe,Imported,95531,0.003335462564948402
+ch,Switzerland,Europe,lv,Latvia,Europe,Imported,67909,0.0023710410999893336
+ch,Switzerland,Europe,lu,Luxembourg,Europe,Imported,65530,0.0022879783722673137
+ch,Switzerland,Europe,lt,Lithuania,Europe,Imported,61681,0.0021535906299377412
+ch,Switzerland,Europe,ph,Philippines,Asia,Imported,56954,0.001988547538747331
+ch,Switzerland,Europe,is,Iceland,Europe,Imported,54839,0.0019147023646691168
+ch,Switzerland,Europe,it,Italy,Europe,Imported,54838,0.0019146674496931934
+ch,Switzerland,Europe,no,Norway,Europe,Imported,45495,0.0015884568296398818
+ch,Switzerland,Europe,nl,Netherlands,Europe,Imported,37106,0.0012955550966175942
+ch,Switzerland,Europe,us,United States,USA & Canada,Imported,29665,0.00103575276077079
+tw,Taiwan,Asia,tw,Taiwan,Asia,Local,23774382,0.559879655361388
+tw,Taiwan,Asia,__global__,Global repertoire,No single market,Global repertoire,11731411,0.27627125481464865
+tw,Taiwan,Asia,kr,South Korea,Asia,Imported,3742936,0.08814503433652796
+tw,Taiwan,Asia,hk,Hong Kong,Asia,Imported,1224916,0.028846409043425395
+tw,Taiwan,Asia,jp,Japan,Asia,Imported,1027239,0.024191174235097965
+tw,Taiwan,Asia,sg,Singapore,Asia,Imported,868921,0.02046283222067655
+tw,Taiwan,Asia,mx,Mexico,Latin America,Imported,77809,0.0018323789070106738
+th,Thailand,Asia,th,Thailand,Asia,Local,124391224,0.8679835664604654
+th,Thailand,Asia,__global__,Global repertoire,No single market,Global repertoire,14689358,0.1025001679045667
+th,Thailand,Asia,kr,South Korea,Asia,Imported,3738778,0.026088640004410003
+th,Thailand,Asia,sg,Singapore,Asia,Imported,247802,0.0017291257117627223
+th,Thailand,Asia,tw,Taiwan,Asia,Imported,210893,0.0014715801677580318
+tr,Turkiye,Europe,tr,Turkiye,Europe,Local,351101861,0.9786032256414203
+tr,Turkiye,Europe,__global__,Global repertoire,No single market,Global repertoire,5571503,0.015529085468079733
+tr,Turkiye,Europe,de,Germany,Europe,Imported,872500,0.0024318621152855107
+tr,Turkiye,Europe,ro,Romania,Europe,Imported,653226,0.0018206940540051494
+ua,Ukraine,Europe,ua,Ukraine,Europe,Local,8597104,0.4879643075766937
+ua,Ukraine,Europe,by,Belarus,Europe,Imported,4544381,0.2579351986470889
+ua,Ukraine,Europe,__global__,Global repertoire,No single market,Global repertoire,3489982,0.19808840861819568
+ua,Ukraine,Europe,kz,Kazakhstan,Asia,Imported,352448,0.020004648574309503
+ua,Ukraine,Europe,lt,Lithuania,Europe,Imported,145537,0.00826055627939237
+ua,Ukraine,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,104279,0.005918787306724455
+ua,Ukraine,Europe,sk,Slovakia,Europe,Imported,84339,0.00478700987410537
+ua,Ukraine,Europe,kr,South Korea,Asia,Imported,58198,0.0033032689580524345
+ua,Ukraine,Europe,ro,Romania,Europe,Imported,34766,0.0019732885768523134
+ua,Ukraine,Europe,ee,Estonia,Europe,Imported,27412,0.0015558817945313128
+ua,Ukraine,Europe,se,Sweden,Europe,Imported,25575,0.00145161523767468
+ua,Ukraine,Europe,mt,Malta,Europe,Imported,21265,0.0012069833051476858
+ua,Ukraine,Europe,gr,Greece,Europe,Imported,19248,0.001092500101456979
+ae,United Arab Emirates,Middle East & North Africa,__global__,Global repertoire,No single market,Global repertoire,6200218,0.7087781950911977
+ae,United Arab Emirates,Middle East & North Africa,in,India,Asia,Imported,668480,0.07641732078687617
+ae,United Arab Emirates,Middle East & North Africa,ae,United Arab Emirates,Middle East & North Africa,Local,574705,0.0656974275114015
+ae,United Arab Emirates,Middle East & North Africa,pk,Pakistan,Asia,Imported,475109,0.05431210636328978
+ae,United Arab Emirates,Middle East & North Africa,ph,Philippines,Asia,Imported,217218,0.02483128528405288
+ae,United Arab Emirates,Middle East & North Africa,gb,United Kingdom,Europe,Imported,104216,0.01191345665259258
+ae,United Arab Emirates,Middle East & North Africa,sa,Saudi Arabia,Middle East & North Africa,Imported,103851,0.011871731661437707
+ae,United Arab Emirates,Middle East & North Africa,se,Sweden,Europe,Imported,64821,0.007410015483972745
+ae,United Arab Emirates,Middle East & North Africa,ca,Canada,USA & Canada,Imported,63226,0.007227682988378161
+ae,United Arab Emirates,Middle East & North Africa,us,United States,USA & Canada,Imported,62298,0.007121598627304948
+ae,United Arab Emirates,Middle East & North Africa,eg,Egypt,Middle East & North Africa,Imported,45843,0.005240544574007845
+ae,United Arab Emirates,Middle East & North Africa,is,Iceland,Europe,Imported,32679,0.0037357013313701628
+ae,United Arab Emirates,Middle East & North Africa,lt,Lithuania,Europe,Imported,26880,0.003072788389706845
+ae,United Arab Emirates,Middle East & North Africa,mt,Malta,Europe,Imported,24229,0.0027697392073737777
+ae,United Arab Emirates,Middle East & North Africa,lu,Luxembourg,Europe,Imported,19717,0.002253949727672986
+ae,United Arab Emirates,Middle East & North Africa,kr,South Korea,Asia,Imported,14699,0.0016803168355766708
+ae,United Arab Emirates,Middle East & North Africa,ma,Morocco,Middle East & North Africa,Imported,11950,0.0013660647789061307
+ae,United Arab Emirates,Middle East & North Africa,ng,Nigeria,Sub-Saharan Africa,Imported,9967,0.001139378046138695
+gb,United Kingdom,Europe,__global__,Global repertoire,No single market,Global repertoire,216016695,0.7412152934619766
+gb,United Kingdom,Europe,gb,United Kingdom,Europe,Local,26815807,0.09201273195539227
+gb,United Kingdom,Europe,nz,New Zealand,Australasia,Imported,12202618,0.04187068542028382
+gb,United Kingdom,Europe,ie,Ireland,Europe,Imported,9135253,0.03134567554255194
+gb,United Kingdom,Europe,mt,Malta,Europe,Imported,5298050,0.01817913048584613
+gb,United Kingdom,Europe,ca,Canada,USA & Canada,Imported,5210313,0.017878079651777616
+gb,United Kingdom,Europe,se,Sweden,Europe,Imported,3303114,0.0113339323742934
+gb,United Kingdom,Europe,au,Australia,Australasia,Imported,3294855,0.011305593374343871
+gb,United Kingdom,Europe,us,United States,USA & Canada,Imported,2705471,0.009283247673138723
+gb,United Kingdom,Europe,at,Austria,Europe,Imported,1708324,0.005861750060513321
+gb,United Kingdom,Europe,sa,Saudi Arabia,Middle East & North Africa,Imported,1446831,0.004964492509502032
+gb,United Kingdom,Europe,ph,Philippines,Asia,Imported,1210189,0.004152505873582854
+gb,United Kingdom,Europe,nl,Netherlands,Europe,Imported,665163,0.002282365204435003
+gb,United Kingdom,Europe,is,Iceland,Europe,Imported,462880,0.0015882741611137033
+gb,United Kingdom,Europe,za,South Africa,Sub-Saharan Africa,Imported,417253,0.0014317148257586762
+gb,United Kingdom,Europe,jp,Japan,Asia,Imported,384564,0.0013195494825754628
+gb,United Kingdom,Europe,lt,Lithuania,Europe,Imported,352155,0.001208344899773151
+us,United States,USA & Canada,__global__,Global repertoire,No single market,Global repertoire,841175581,0.6800867862823671
+us,United States,USA & Canada,us,United States,USA & Canada,Local,174665202,0.14121605356437525
+us,United States,USA & Canada,ca,Canada,USA & Canada,Imported,73255877,0.05922705686011393
+us,United States,USA & Canada,nz,New Zealand,Australasia,Imported,40595788,0.032821517434800905
+us,United States,USA & Canada,mt,Malta,Europe,Imported,20027811,0.016192397790563823
+us,United States,USA & Canada,za,South Africa,Sub-Saharan Africa,Imported,10578052,0.00855230887855239
+us,United States,USA & Canada,gb,United Kingdom,Europe,Imported,9702760,0.007844639116395248
+us,United States,USA & Canada,sa,Saudi Arabia,Middle East & North Africa,Imported,8983927,0.007263465772938774
+us,United States,USA & Canada,se,Sweden,Europe,Imported,8898816,0.007194653900869845
+us,United States,USA & Canada,au,Australia,Australasia,Imported,7883822,0.006374035681383176
+us,United States,USA & Canada,lt,Lithuania,Europe,Imported,6493446,0.005249922753092962
+us,United States,USA & Canada,is,Iceland,Europe,Imported,6451844,0.005216287717647349
+us,United States,USA & Canada,ph,Philippines,Asia,Imported,6174181,0.004991798393890433
+us,United States,USA & Canada,ie,Ireland,Europe,Imported,6119286,0.0049474160259565135
+us,United States,USA & Canada,mx,Mexico,Latin America,Imported,3331331,0.0026933665753105405
+us,United States,USA & Canada,kr,South Korea,Asia,Imported,3058702,0.0024729472185848543
+us,United States,USA & Canada,at,Austria,Europe,Imported,2532039,0.0020471424814834448
+us,United States,USA & Canada,jp,Japan,Asia,Imported,1726516,0.0013958806513489214
+us,United States,USA & Canada,ua,Ukraine,Europe,Imported,1624698,0.0013135612426906497
+uy,Uruguay,Latin America,uy,Uruguay,Latin America,Local,4579247,0.3762162182590336
+uy,Uruguay,Latin America,__global__,Global repertoire,No single market,Global repertoire,4024028,0.33060120939719184
+uy,Uruguay,Latin America,ar,Argentina,Latin America,Imported,2078616,0.17077241099523993
+uy,Uruguay,Latin America,cl,Chile,Latin America,Imported,379919,0.031212924182677588
+uy,Uruguay,Latin America,es,Spain,Europe,Imported,339950,0.027929199581756232
+uy,Uruguay,Latin America,co,Colombia,Latin America,Imported,282084,0.023175114972260994
+uy,Uruguay,Latin America,ve,Venezuela,Latin America,Imported,101580,0.008345486375981167
+uy,Uruguay,Latin America,br,Brazil,Latin America,Imported,56319,0.004626988060729311
+uy,Uruguay,Latin America,pa,Panama,Latin America,Imported,54892,0.004509750326347295
+uy,Uruguay,Latin America,do,Dominican Republic,Latin America,Imported,45504,0.003738462414379278
+uy,Uruguay,Latin America,ec,Ecuador,Latin America,Imported,43226,0.003551309254658023
+uy,Uruguay,Latin America,kr,South Korea,Asia,Imported,40567,0.0033328543592678482
+uy,Uruguay,Latin America,py,Paraguay,Latin America,Imported,39153,0.0032166846631107564
+uy,Uruguay,Latin America,pt,Portugal,Europe,Imported,32613,0.0026793792791875745
+uy,Uruguay,Latin America,mx,Mexico,Latin America,Imported,26008,0.002136733704139774
+uy,Uruguay,Latin America,bo,Bolivia,Latin America,Imported,16936,0.0013914073367160568
+uy,Uruguay,Latin America,cr,Costa Rica,Latin America,Imported,13624,0.0011193040597200967
+uy,Uruguay,Latin America,gb,United Kingdom,Europe,Imported,12736,0.0010463488332791509
+ve,Venezuela,Latin America,__global__,Global repertoire,No single market,Global repertoire,12232076,0.6552157463349498
+ve,Venezuela,Latin America,ve,Venezuela,Latin America,Local,2739495,0.1467420788593746
+ve,Venezuela,Latin America,co,Colombia,Latin America,Imported,982899,0.052649354194404606
+ve,Venezuela,Latin America,kr,South Korea,Asia,Imported,657006,0.03519277321662652
+ve,Venezuela,Latin America,es,Spain,Europe,Imported,539913,0.028920642681662688
+ve,Venezuela,Latin America,do,Dominican Republic,Latin America,Imported,523042,0.02801694122849832
+ve,Venezuela,Latin America,mx,Mexico,Latin America,Imported,198981,0.010658492018973285
+ve,Venezuela,Latin America,ar,Argentina,Latin America,Imported,184732,0.009895238980852306
+ve,Venezuela,Latin America,cl,Chile,Latin America,Imported,177655,0.009516156817136806
+ve,Venezuela,Latin America,pa,Panama,Latin America,Imported,155727,0.008341575259138574
+ve,Venezuela,Latin America,ec,Ecuador,Latin America,Imported,141235,0.00756530583472639
+ve,Venezuela,Latin America,th,Thailand,Asia,Imported,47827,0.0025618712228375334
+ve,Venezuela,Latin America,cr,Costa Rica,Latin America,Imported,45477,0.0024359925899801894
+ve,Venezuela,Latin America,bo,Bolivia,Latin America,Imported,22042,0.0011806880108262052
+vn,Vietnam,Asia,vn,Vietnam,Asia,Local,74898670,0.8846790045868645
+vn,Vietnam,Asia,__global__,Global repertoire,No single market,Global repertoire,9381181,0.11080749322957545
+vn,Vietnam,Asia,kr,South Korea,Asia,Imported,212279,0.002507371284626216
+vn,Vietnam,Asia,tw,Taiwan,Asia,Imported,137012,0.0016183416845246448

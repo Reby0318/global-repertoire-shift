@@ -1,0 +1,98 @@
+<section id="findings">
+  <div class="wrap">
+    <h2>What {{n_slots}} chart slots show</h2>
+    <p class="lede">Local repertoire is not gaining ground evenly. It is gaining ground
+      fastest in exactly the markets the industry's growth now depends on — and the
+      globally-travelling hit is losing share everywhere, including at home.</p>
+
+    <h3>1. Every growth region has localised, and fast</h3>
+    <p>Stream-weighted across the markets in each IFPI reporting region, the share of the
+      chart held by repertoire from that same market has moved a long way in seven years.
+      Latin America and Asia have each gained more than thirty points.</p>
+    <figure>
+      <h4>Local repertoire share of charted streams, by region</h4>
+      <p class="fsub">{{period}} · stream-weighted within region · calendar-year means</p>
+      {{regions}}
+      <figcaption>The dashed line marks 50%. Every region except the United States,
+        Canada and Australasia now sits above it. Hover any point for its value.</figcaption>
+    </figure>
+
+    <div class="tw"><table>
+      <thead><tr><th>Region</th><th>Local share, first quarter</th>
+        <th>Latest quarter</th><th>Change</th></tr></thead>
+      <tbody>
+        <tr><td>Latin America</td><td class="num">{{latin_america_local_first}}</td>
+            <td class="num"><strong>{{latin_america_local_now}}</strong></td>
+            <td class="num">{{latin_america_local_change}} pp</td></tr>
+        <tr><td>Asia</td><td class="num">{{asia_local_first}}</td>
+            <td class="num"><strong>{{asia_local_now}}</strong></td>
+            <td class="num">{{asia_local_change}} pp</td></tr>
+        <tr><td>Middle East &amp; North Africa</td><td class="num">{{middle_east_north_africa_local_first}}</td>
+            <td class="num"><strong>{{middle_east_north_africa_local_now}}</strong></td>
+            <td class="num">{{middle_east_north_africa_local_change}} pp</td></tr>
+        <tr><td>Sub-Saharan Africa</td><td class="num">{{sub_saharan_africa_local_first}}</td>
+            <td class="num"><strong>{{sub_saharan_africa_local_now}}</strong></td>
+            <td class="num">{{sub_saharan_africa_local_change}} pp</td></tr>
+        <tr><td>Europe</td><td class="num">{{europe_local_first}}</td>
+            <td class="num"><strong>{{europe_local_now}}</strong></td>
+            <td class="num">{{europe_local_change}} pp</td></tr>
+        <tr><td>USA &amp; Canada</td><td class="num">{{usa_canada_local_first}}</td>
+            <td class="num">{{usa_canada_local_now}}</td>
+            <td class="num">{{usa_canada_local_change}} pp</td></tr>
+        <tr><td>Australasia</td><td class="num">{{australasia_local_first}}</td>
+            <td class="num">{{australasia_local_now}}</td>
+            <td class="num">{{australasia_local_change}} pp</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>2. The fastest-moving markets are moving very fast</h3>
+    <p>Local share is rising in <strong>{{n_rising}} of {{n_markets_with_trend}} markets</strong>
+      with enough history to carry a trend, at a median of {{median_trend}} points a year.
+      At the top of the range the moves are large enough to change a catalog strategy
+      inside a single planning cycle.</p>
+    <figure>
+      <h4>Local repertoire share: first year against latest year</h4>
+      <p class="fsub">Twelve fastest-localising markets · share of charted streams</p>
+      {{fastest}}
+      <figcaption>The hollow dot is the market's first observed year, the solid dot its
+        latest. South Africa moved from roughly a third of its own chart to more than four
+        fifths. Fitted slopes for these markets carry r² between 0.68 and 0.90 — these are
+        trends, not noise.</figcaption>
+    </figure>
+
+    <h3>3. The finding that needs no assumptions at all</h3>
+    <p>Every number above depends on a rule for deciding where a track comes from. This one
+      does not. Classify each track purely by <strong>how many markets' charts it ever
+      reached</strong> — one or two, three to fifteen, or sixteen and above — and ask what
+      share of charted streams each band takes. Nothing here can be wrong about origin,
+      because origin is never used.</p>
+    <figure>
+      <h4>Where charted streams go, by how far a track travelled</h4>
+      <p class="fsub">All markets, stream-weighted · calendar-year means</p>
+      <div class="keys">{{reach_legend}}</div>
+      {{reach}}
+      <figcaption>Music that reaches sixteen or more charts has gone from taking the
+        largest share of charted streams to the smallest.</figcaption>
+    </figure>
+
+    <div class="box">
+      <p><strong>The globally-travelling hit is losing share in every region — including
+        the one that makes most of it.</strong></p>
+      <p>Share of charted streams going to tracks that reached 16+ markets:
+        Latin America <strong>{{latin_america_reach_first}} → {{latin_america_reach_now}}</strong>,
+        Asia <strong>{{asia_reach_first}} → {{asia_reach_now}}</strong>,
+        MENA <strong>{{middle_east_north_africa_reach_first}} → {{middle_east_north_africa_reach_now}}</strong>,
+        Sub-Saharan Africa <strong>{{sub_saharan_africa_reach_first}} → {{sub_saharan_africa_reach_now}}</strong>.
+        In the United States and Canada it falls from
+        {{usa_canada_reach_first}} to {{usa_canada_reach_now}}.</p>
+    </div>
+
+    <p><strong>And it is not an artefact of charts getting deeper.</strong> Spotify lists
+      only tracks above a stream floor, so a growing market's Top 200 fills out over time,
+      and a fuller chart mechanically holds more niche local music. Holding depth fixed at
+      the top 50 removes that: median chart depth across the panel is 200 then and 200 now,
+      only eight of {{n_markets_with_trend}} markets deepened materially, and the localising
+      trend is <em>stronger</em> at fixed depth, not weaker. {{n_rising_both}} markets rise
+      on both measures.</p>
+  </div>
+</section>

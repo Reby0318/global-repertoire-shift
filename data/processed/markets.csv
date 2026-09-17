@@ -1,0 +1,76 @@
+country_code,market,region,is_aggregate,language_bloc,chart_days,chart_slots
+ae,United Arab Emirates,Middle East & North Africa,0,Arabic,57,11398
+ar,Argentina,Latin America,0,Spanish,65,12998
+at,Austria,Europe,0,German,69,13797
+au,Australia,Australasia,0,English,72,14398
+be,Belgium,Europe,0,French|Dutch,71,14197
+bg,Bulgaria,Europe,0,,66,11479
+bo,Bolivia,Latin America,0,Spanish,63,12598
+br,Brazil,Latin America,0,Portuguese,69,13796
+by,Belarus,Europe,0,Russian,37,7399
+ca,Canada,USA & Canada,0,English,72,14399
+ch,Switzerland,Europe,0,German|French,70,13997
+cl,Chile,Latin America,0,Spanish,66,13198
+co,Colombia,Latin America,0,Spanish,60,11996
+cr,Costa Rica,Latin America,0,Spanish,66,13195
+cz,Czechia,Europe,0,,72,14399
+de,Germany,Europe,0,German,70,13995
+dk,Denmark,Europe,0,,69,13799
+do,Dominican Republic,Latin America,0,Spanish,59,11798
+ec,Ecuador,Latin America,0,Spanish,64,12796
+ee,Estonia,Europe,0,,68,10048
+eg,Egypt,Middle East & North Africa,0,Arabic,48,9598
+es,Spain,Europe,0,Spanish,68,13599
+fi,Finland,Europe,0,,68,13599
+fr,France,Europe,0,French,68,13595
+gb,United Kingdom,Europe,0,English,69,13800
+global,Global (aggregate),Aggregate,1,,75,14998
+gr,Greece,Europe,0,,68,13534
+gt,Guatemala,Latin America,0,Spanish,63,12600
+hk,Hong Kong,Asia,0,,68,13599
+hn,Honduras,Latin America,0,Spanish,62,12254
+hu,Hungary,Europe,0,,70,13999
+id,Indonesia,Asia,0,,59,11800
+ie,Ireland,Europe,0,English,68,13599
+il,Israel,Middle East & North Africa,0,,68,13595
+in,India,Asia,0,,61,12196
+is,Iceland,Europe,0,,68,9558
+it,Italy,Europe,0,,68,13595
+jp,Japan,Asia,0,,61,12183
+kr,South Korea,Asia,0,,59,11782
+kz,Kazakhstan,Asia,0,Russian,43,8599
+lt,Lithuania,Europe,0,,70,12637
+lu,Luxembourg,Europe,0,French,51,3870
+lv,Latvia,Europe,0,,71,12349
+ma,Morocco,Middle East & North Africa,0,Arabic,55,10995
+mt,Malta,Europe,0,,2,129
+mx,Mexico,Latin America,0,Spanish,66,13199
+my,Malaysia,Asia,0,,65,12981
+ng,Nigeria,Sub-Saharan Africa,0,,42,8396
+ni,Nicaragua,Latin America,0,Spanish,58,10488
+nl,Netherlands,Europe,0,Dutch,70,13996
+no,Norway,Europe,0,,68,13597
+nz,New Zealand,Australasia,0,English,70,14000
+pa,Panama,Latin America,0,Spanish,64,12797
+pe,Peru,Latin America,0,Spanish,60,11998
+ph,Philippines,Asia,0,,65,12996
+pk,Pakistan,Asia,0,,40,7998
+pl,Poland,Europe,0,,68,13599
+pt,Portugal,Europe,0,Portuguese,68,13600
+py,Paraguay,Latin America,0,Spanish,60,11999
+ro,Romania,Europe,0,,67,13400
+ru,Russia,Europe,0,Russian,7,1400
+sa,Saudi Arabia,Middle East & North Africa,0,Arabic,58,11571
+se,Sweden,Europe,0,,68,13597
+sg,Singapore,Asia,0,,67,13397
+sk,Slovakia,Europe,0,,70,13892
+sv,El Salvador,Latin America,0,Spanish,62,12393
+th,Thailand,Asia,0,,64,12796
+tr,Turkiye,Europe,0,,63,12597
+tw,Taiwan,Asia,0,,68,13595
+ua,Ukraine,Europe,0,,54,10799
+us,United States,USA & Canada,0,English,80,15997
+uy,Uruguay,Latin America,0,Spanish,60,11993
+ve,Venezuela,Latin America,0,Spanish,38,7595
+vn,Vietnam,Asia,0,,64,12788
+za,South Africa,Sub-Saharan Africa,0,English,59,11797

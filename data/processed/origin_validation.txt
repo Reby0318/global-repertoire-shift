@@ -1,0 +1,61 @@
+Origin rule - validation against MusicBrainz
+================================================================
+
+artists checked                  1,000
+resolved to a MusicBrainz country    847  (85%)
+
+exact agreement     60.7%   inferred market == MusicBrainz country
+bloc agreement      75.2%   same chart language
+region agreement    76.3%   same IFPI reporting region
+
+BY WHETHER THE RULE WOULD PLACE THE ARTIST AT ALL
+  (artists below the home-share floor are counted as global
+   repertoire; the market tested for them is their strongest one,
+   which is what the upper bound on local share rests on)
+                       n    exact     bloc   region
+  placed             533    83.3%    91.9%    93.8%
+  global repertoire   314    22.3%    46.8%    46.5%
+
+BY HOW WIDELY THE ARTIST TRAVELS
+  reach                n    exact     bloc   region
+  Single-market      298    98.7%    99.0%    99.7%
+  Regional           192    59.4%    78.1%    84.9%
+  Global             357    29.7%    53.8%    52.1%
+
+BY INFERRED REGION
+  region                             n    exact     bloc
+  Asia                             163    60.1%    62.0%
+  Australasia                       30    26.7%   100.0%
+  Europe                           393    59.8%    70.2%
+  Latin America                    143    67.8%    89.5%
+  Middle East & North Africa        43    62.8%    62.8%
+  Sub-Saharan Africa                23    78.3%   100.0%
+  USA & Canada                      52    59.6%   100.0%
+
+WHERE THE RULE DISAGREES MOST (inferred -> MusicBrainz, top pairs)
+  Canada                   -> United States             20
+  Malta                    -> United States             13
+  Singapore                -> United States             12
+  Ireland                  -> United Kingdom            11
+  New Zealand              -> United States             10
+  Saudi Arabia             -> United States              9
+  Ireland                  -> United States              8
+  Australia                -> United States              8
+  Malaysia                 -> United States              7
+  Czechia                  -> United States              6
+  Bolivia                  -> Mexico                     6
+  Latvia                   -> United States              5
+  Norway                   -> United States              5
+  Netherlands              -> United States              5
+  Taiwan                   -> South Korea                5
+  South Africa             -> United States              5
+  Pakistan                 -> India                      5
+  Bolivia                  -> Colombia                   4
+  Slovakia                 -> United States              4
+  Mexico                   -> United States              4
+
+UNRESOLVED
+  ok                                 906
+  no musicbrainz link                 62
+  no country on record                31
+  not found                            1

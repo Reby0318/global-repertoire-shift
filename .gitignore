@@ -1,13 +1,29 @@
-# Cached source pages - re-fetchable in one command:
-#   python3 scripts/01_fetch_charts.py
+# Archived chart pages - re-downloadable in one command:
+#   python3 scripts/01_download_data.py
 data/raw/*
 !data/raw/.gitkeep
 
+# Full chart-slot panel (~90 MB, too large for Git).
+# Regenerate in about a minute with: python3 scripts/02_clean_data.py
+data/processed/chart_slots.csv
+
+# Tableau working files
 *.twbx
 *.hyper
+*.tde
+
+# Excel / Word temp files
 ~$*
 *.tmp
+
+# OS + editor noise
 .DS_Store
+Thumbs.db
+.ipynb_checkpoints/
 __pycache__/
 *.pyc
 .venv/
+
+# Run logs
+data/processed/validation_run.log
+data/raw/*.log
