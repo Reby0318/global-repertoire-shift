@@ -1,6 +1,5 @@
 # Archived chart pages - re-downloadable in one command:
-#   python3 scripts/01_download_data.py
-data/raw/*
+#   python3 data/raw/*
 !data/raw/.gitkeep
 
 # Full chart-slot panel (~90 MB, too large for Git).
@@ -27,4 +26,3 @@ __pycache__/
 # Run logs
 data/processed/validation_run.log
 data/raw/*.log
-scripts/01_download_data.py
