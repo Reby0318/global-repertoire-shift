@@ -73,7 +73,7 @@ measured.
 
 ### Earlier research
 
-Earlier work found the same direction in smaller samples: Page and Dalla Riva (2023) documented rising domestic shares in ten European markets, and WIPO economists found mixed national trends in iTunes downloads across 17 countries (2013–2022). This project adds 72 markets over seven years, chart data rebuilt from a public archive, and an origin rule tested against MusicBrainz.
+Earlier work found the same direction in smaller samples: Page and Dalla Riva (2023) documented rising domestic shares in ten European markets, and WIPO economists found mixed national trends in iTunes downloads across 17 countries (2013–2022). Over a longer period, Ferreira and Waldfogel (2013) found that the domestic share of music consumption had risen since the 1980s across 22 countries. Bello and Garcia (2021) found that Spotify charts in 39 countries grew more different from one another after 2017. This project adds 72 markets over seven years, chart data rebuilt from a public archive, and an origin rule tested against MusicBrainz.
 
 ---
 
@@ -411,6 +411,8 @@ across markets.
 
 ## References
 
+- Bello, P. and Garcia, D. (2021). Cultural Divergence in popular music: the increasing diversity of music consumption on Spotify across countries. Humanities and Social Sciences Communications, 8. https://doi.org/10.1057/s41599-021-00855-1
+- Ferreira, F. and Waldfogel, J. (2013). Pop Internationalism: Has Half a Century of World Music Trade Displaced Local Culture? The Economic Journal, 123(569), 634–664.
 - IFPI, *Global Music Report 2026*. Regional revenue growth figures.
 - kworb.net, Spotify country charts, 2017–present. Retrieved via the Internet Archive
   Wayback Machine.

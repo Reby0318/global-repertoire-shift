@@ -20,8 +20,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NOTE ON DATA: The Billboard Hot 100 chart data used in this project is
-sourced from the public archive at https://github.com/utdata/rwd-billboard-data
-and remains subject to its own terms. Chart data is used here for
-non-commercial research and educational analysis. Billboard is a trademark of
-Billboard Media, LLC, which is not affiliated with this project.
+NOTE ON DATA: Spotify chart data used in this project is read from Internet
+Archive captures of kworb.net and remains subject to its own terms. Artist
+country data is from MusicBrainz (CC0). Chart data is used here for
+non-commercial research and educational analysis. Spotify is a trademark of
+Spotify AB, which is not affiliated with this project.

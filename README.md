@@ -88,6 +88,8 @@ markets deepened materially; and the localising trend is *stronger* at fixed top
 
 ### What this adds to earlier research
 
+Over a longer period, Ferreira and Waldfogel (2013) found that the domestic share of music consumption had risen since the 1980s across 22 countries. Bello and Garcia (2021) found that Spotify charts in 39 countries grew more different from one another after 2017.
+
 Earlier work found the same direction in smaller samples: Page and Dalla Riva (2023) documented rising domestic shares in ten European markets, and WIPO economists found mixed national trends in iTunes downloads across 17 countries (2013–2022). This project adds 72 markets over seven years, chart data rebuilt from a public archive, and an origin rule tested against MusicBrainz. Sources are in the paper.
 
 ### Low local share is not the same as an open market
