@@ -173,7 +173,6 @@ footer a{color:var(--text-secondary)}
       still open to catalog from somewhere else.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Read the paper</a>
-      <span class="btn pending" title="Dashboards in progress">Tableau dashboards — in progress</span>
       <a class="btn" href="https://github.com/Reby0318/global-repertoire-shift">Code &amp; data</a>
     </div>
     <div class="meta">
@@ -378,7 +377,7 @@ footer a{color:var(--text-secondary)}
 
     <h3>2. The fastest-moving markets are moving very fast</h3>
     <p>Local share is rising in <strong>55 of 72 markets</strong>
-      with enough history to carry a trend, at a median of +2.1 points a year.
+      with enough history to carry a trend (45 of them with r² of 0.3 or more), at a median of +2.1 points a year.
       At the top of the range the moves are large enough to change a catalog strategy
       inside a single planning cycle.</p>
     <figure>
@@ -462,7 +461,7 @@ footer a{color:var(--text-secondary)}
         trends, not noise.</figcaption>
     </figure>
 
-    <h3>3. The finding that needs no assumptions at all</h3>
+    <h3>3. The finding that needs no origin rule</h3>
     <p>Every number above depends on a rule for deciding where a track comes from. This one
       does not. Classify each track purely by <strong>how many markets' charts it ever
       reached</strong> — one or two, three to fifteen, or sixteen and above — and ask what
@@ -517,6 +516,21 @@ footer a{color:var(--text-secondary)}
         In the United States and Canada it falls from
         57.4% to 55.9%.</p>
     </div>
+
+    <p><strong>It also holds when older tracks get no head start.</strong> The figures above
+      count every market a track ever reached. Counting reach within each year instead, in the
+      60 markets observed throughout, the share still falls in all six testable regions.</p>
+    <div class="tw"><table>
+      <thead><tr><th>Region</th><th>2019</th><th>2026</th></tr></thead>
+      <tbody>
+        <tr><td>Middle East &amp; North Africa</td><td class="num">47.7%</td><td class="num">15.3%</td></tr>
+        <tr><td>Latin America</td><td class="num">46.1%</td><td class="num">18.5%</td></tr>
+        <tr><td>Asia</td><td class="num">35.5%</td><td class="num">7.7%</td></tr>
+        <tr><td>Europe</td><td class="num">38.8%</td><td class="num">28.3%</td></tr>
+        <tr><td>Australasia</td><td class="num">71.3%</td><td class="num">54.1%</td></tr>
+        <tr><td>USA &amp; Canada</td><td class="num">60.1%</td><td class="num">47.4%</td></tr>
+      </tbody>
+    </table></div>
 
     <p><strong>And it is not an artefact of charts getting deeper.</strong> Spotify lists
       only tracks above a stream floor, so a growing market's Top 200 fills out over time,
@@ -889,7 +903,8 @@ footer a{color:var(--text-secondary)}
       </tbody>
     </table></div>
     <p>The third is the control. Reach counts markets a track actually reached — directly
-      observed, and incapable of being wrong about where a track came from. Every headline
+      observed, and incapable of being wrong about where a track came from. It favours older tracks, so it is
+      also tested within each year. Every headline
       claim here is reported on both, and they agree.</p>
 
     <h3>Limitations</h3>
@@ -927,8 +942,7 @@ footer a{color:var(--text-secondary)}
       <a href="https://github.com/Reby0318/global-repertoire-shift">Repository</a> ·
       <a href="https://github.com/Reby0318/global-repertoire-shift/blob/main/paper/Global-Repertoire-Shift.md">Full paper</a> ·
       <a href="https://reby0318.github.io">Portfolio</a> ·
-      <a href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a> ·
-      <span>Tableau Public — in progress</span>
+      <a href="https://www.linkedin.com/in/tingyun-wu/">LinkedIn</a>
     </p>
     <p class="small">Chart data read from Internet Archive captures of kworb.net, used for
       non-commercial research. Spotify is a trademark of Spotify AB, which is not affiliated

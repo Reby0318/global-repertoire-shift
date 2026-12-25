@@ -121,14 +121,14 @@ reached, which is directly observed. Headline trends are reported on both.
 
 ---
 
-## `market_month_kpis.csv` — the time series
+## `market_quarter_kpis.csv` — the time series
 
-One row per market per month.
+One row per market per quarter.
 
 | Column | Description |
 |---|---|
-| `chart_days`, `chart_slots` | Observations behind the row. Months with fewer than 150 slots are dropped |
-| `total_streams` | Charted streams that month — the market-size proxy |
+| `chart_days`, `chart_slots` | Observations behind the row. Quarters with fewer than 150 slots are dropped |
+| `total_streams` | Charted streams that quarter — the market-size proxy |
 | `local_share_slots` | Share of the 200 slots held by tracks whose origin is this market |
 | `local_share_streams` | Same, weighted by streams. **The headline measure** |
 | `local_share_top10` | Local share of the top 10 only — where the biggest money is |
@@ -189,10 +189,23 @@ holding at least 0.1% of the consuming market's charted streams.
 
 ---
 
-## `region_month_kpis.csv`
+## `yearly_reach.csv`
 
-IFPI region × month, stream-weighted across the markets in the region.
-Regions with fewer than two markets reporting in a month are dropped.
+IFPI region × year, for the 60 markets observed in every year compared. Produced by
+`06_yearly_reach.py`.
+
+| Column | Description |
+|---|---|
+| `markets` | Markets in the region that are in the panel |
+| `share_16plus_within_year` | Share of streams to tracks that charted in 16+ panel markets that year |
+| `share_16plus_all_time` | The same streams, using every market the track ever reached |
+
+---
+
+## `region_quarter_kpis.csv`
+
+IFPI region × quarter, stream-weighted across the markets in the region.
+Regions with fewer than two markets reporting in a quarter are dropped.
 
 ---
 

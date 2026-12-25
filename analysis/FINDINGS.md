@@ -24,7 +24,7 @@ run; this file is the readable one.
 | USA & Canada | 15.2% | 16.7% | +1.5 pp |
 | Australasia | 8.3% | 5.1% | −3.2 pp |
 
-Rising in **55 of 72** markets. Median **+2.03 pp/year**. Markets with a local
+Rising in **55 of 72** markets (45 with r² of 0.3 or more). Median **+2.03 pp/year**. Markets with a local
 majority of charted streams: **18 → 32**.
 
 ## 2. Segments
@@ -58,6 +58,19 @@ without any origin rule.
 | Europe | 41.3% | 27.7% | 44.4% → 26.9% |
 | USA & Canada | 57.4% | 55.9% | 80.3% → 63.2% |
 | Australasia | 71.2% | 62.5% | 89.2% → 80.2% |
+
+### Within-year reach
+
+`yearly_reach.csv`, from `06_yearly_reach.py`. The table above counts every market a track *ever* reached, so newer tracks have had less time to spread. A fairer test counts reach **within each calendar year**, using only the 60 markets observed in every year compared. The fall holds in all six regions that can be tested (no Sub-Saharan African market has data for every year):
+
+| Region | 2019 | 2026 |
+|---|---|---|
+| Middle East & North Africa | 47.7% | **15.3%** |
+| Latin America | 46.1% | **18.5%** |
+| Asia | 35.5% | **7.7%** |
+| Europe | 38.8% | **28.3%** |
+| Australasia | 71.3% | **54.1%** |
+| USA & Canada | 60.1% | **47.4%** |
 
 ## 4. Robustness: it is not chart deepening
 

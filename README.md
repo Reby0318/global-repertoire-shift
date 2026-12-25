@@ -7,7 +7,6 @@ catalog from somewhere else.
 
 **[Read the full paper →](paper/Global-Repertoire-Shift.md)** ·
 **[Live project site →](https://Reby0318.github.io/global-repertoire-shift/)** ·
-**[Tableau dashboards →](YOUR_TABLEAU_URL)**
 
 ---
 
@@ -44,12 +43,13 @@ an opening?**
 | USA & Canada | 15.2% | 16.7% | +1.5 pp |
 | Australasia | 8.3% | 5.1% | −3.2 pp |
 
-Local repertoire share is rising in **55 of 72 markets**, median **+2.0 pp/year**. Markets
+Local repertoire share is rising in **55 of 72 markets** (45 of them with a reasonably clear
+trend, r² of 0.3 or more), median **+2.0 pp/year**. Markets
 where local repertoire holds a majority of charted streams have gone from **18 to 32**.
 Fastest: South Africa +11.7 pp/yr (r²=0.87), Romania +9.8, Mexico +9.7, Hungary +8.7,
 Bulgaria +8.4.
 
-### The finding that needs no assumptions
+### The finding that needs no origin rule
 
 Classify tracks only by how many markets' charts they ever reached — no origin rule
 involved. The share of charted streams going to tracks that reached **16+ markets** has
@@ -64,12 +64,29 @@ fallen in every region measured:
 | Europe | 41.3% | **27.7%** |
 | USA & Canada (at fixed top-50 depth) | 80.3% | **63.2%** |
 
+The table above counts every market a track *ever* reached, so newer tracks have had less time to spread. A fairer test counts reach **within each calendar year**, using only the 60 markets observed in every year compared. The fall holds in all six regions that can be tested (no Sub-Saharan African market has data for every year):
+
+| Region | 2019 | 2026 |
+|---|---|---|
+| Middle East & North Africa | 47.7% | **15.3%** |
+| Latin America | 46.1% | **18.5%** |
+| Asia | 35.5% | **7.7%** |
+| Europe | 38.8% | **28.3%** |
+| Australasia | 71.3% | **54.1%** |
+| USA & Canada | 60.1% | **47.4%** |
+
+Reproduce it with `python3 scripts/06_yearly_reach.py`.
+
 > **The globally-travelling hit is losing share everywhere — including in the market that
 > makes most of them.**
 
 **It is not chart deepening.** Median chart depth is 200 then and 200 now; only 8 of 72
 markets deepened materially; and the localising trend is *stronger* at fixed top-50 depth
 (+2.42 vs +2.03 pp/yr median). 53 of 72 markets rise on both measures.
+
+### What this adds to earlier research
+
+Earlier work found the same direction in smaller samples: Page and Dalla Riva (2023) documented rising domestic shares in ten European markets, and WIPO economists found mixed national trends in iTunes downloads across 17 countries (2013–2022). This project adds 72 markets over seven years, chart data rebuilt from a public archive, and an origin rule tested against MusicBrainz. Sources are in the paper.
 
 ### Low local share is not the same as an open market
 
@@ -161,7 +178,7 @@ counted as **global**: it belongs to no single market. 9.0% of tracks land there
 | **Repertoire reach mix** | Share of streams going to tracks that charted in 1–2, 3–15 or 16+ markets | **No** |
 
 Reach counts markets a track actually reached. It is directly observed and cannot be wrong
-about origin. Every headline claim is reported on both, and they agree.
+about origin, though it favours older tracks; the within-year version corrects for that. Every headline claim is reported on both, and they agree.
 
 ---
 
@@ -170,7 +187,7 @@ about origin. Every headline claim is reported on both, and they agree.
 ```
 global-repertoire-shift/
 ├── paper/          Full research paper (Markdown, Word, HTML)
-├── scripts/        5-step Python pipeline (standard library only)
+├── scripts/        6-step Python pipeline (standard library only)
 ├── data/           Data dictionary + cleaned, analysis-ready CSVs
 ├── analysis/       Findings summary and full results tables
 └── docs/           Project website (GitHub Pages)
@@ -180,11 +197,12 @@ global-repertoire-shift/
 
 | File | One row per | Use it for |
 |---|---|---|
-| `market_month_kpis.csv` | market × month | Trend lines, small multiples |
+| `market_quarter_kpis.csv` | market × quarter | Trend lines, small multiples |
 | `market_summary.csv` | market | Ranked bars, the level-vs-trend map, segments |
 | `repertoire_flow.csv` | origin → consuming market | Corridor and geographic views |
 | `export_reach.csv` | origin market × year | How far each market's repertoire travels |
-| `region_month_kpis.csv` | IFPI region × month | Regional rollups |
+| `region_quarter_kpis.csv` | IFPI region × quarter | Regional rollups |
+| `yearly_reach.csv` | IFPI region × year | The within-year reach test |
 | `track_origins.csv` | track | Drill-down, reach classes |
 | `origin_validation.csv` | artist | The MusicBrainz check |
 
@@ -203,6 +221,7 @@ python3 scripts/02_clean_data.py         # parse + validate  -> the chart-slot p
 python3 scripts/03_build_kpis.py         # build the analysis tables
 python3 scripts/04_validate_origins.py   # check the origin rule against MusicBrainz
 python3 scripts/05_build_site.py         # regenerate docs/index.html from the data
+python3 scripts/06_yearly_reach.py       # the within-year reach test
 ```
 
 Step 1 takes about 40 minutes on a first run and is **resumable** — it caches every

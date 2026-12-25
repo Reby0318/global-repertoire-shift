@@ -17,7 +17,7 @@ much of its chart is its own music, and which way that is moving. It uses Spotif
 Top 200 for 72 markets, sampled quarterly from 2019Q1 to 2026Q3 — **886,825 chart slots,
 84,498 tracks, 18,557 artists** — read out of the Internet Archive.
 
-Local repertoire share is rising in **55 of 72 markets**, at a median of **+2.0 percentage
+Local repertoire share is rising in **55 of 72 markets** (45 with r² of 0.3 or more), at a median of **+2.0 percentage
 points a year**. The number of markets where local repertoire holds a majority of charted
 streams has risen from **18 to 32**. Latin America moved from 34.7% to 68.3%, Asia from
 45.3% to 76.9%, MENA from 55.4% to 85.4%, Sub-Saharan Africa from 71.1% to 92.8%.
@@ -26,7 +26,9 @@ A second measure, which uses no assumption about where music comes from, points 
 way and is the more striking result: the share of charted streams going to tracks that
 reach sixteen or more markets has fallen in **every region measured** — Latin America 51.8%
 to 19.7%, Asia 38.6% to 8.4%, MENA 38.0% to 9.5%, Sub-Saharan Africa 23.6% to 3.6%. In the
-United States and Canada it falls from 80.3% to 63.2% at fixed chart depth.
+United States and Canada it falls from 80.3% to 63.2% at fixed chart depth. The fall holds in
+all six testable regions when reach is counted within each year, which gives older tracks no
+head start.
 
 **The globally-travelling hit is losing share everywhere, including in the market that
 makes most of them.** In 2026Q3, **81.2% of charting tracks appear in exactly one country's
@@ -66,6 +68,10 @@ how early commercial signals stopped predicting durable demand, using 68 years o
 Billboard Hot 100. That paper's stated limitation was that the Hot 100 is a US chart and
 says nothing about the markets now driving the industry's growth. This is that gap,
 measured.
+
+### Earlier research
+
+Earlier work found the same direction in smaller samples: Page and Dalla Riva (2023) documented rising domestic shares in ten European markets, and WIPO economists found mixed national trends in iTunes downloads across 17 countries (2013–2022). This project adds 72 markets over seven years, chart data rebuilt from a public archive, and an origin rule tested against MusicBrainz.
 
 ---
 
@@ -143,7 +149,8 @@ three things: **local** (origin is this market), **imported** (origin is another
 | **Repertoire reach mix** | Share of streams going to tracks that charted in 1–2, 3–15 or 16+ markets | **No** |
 
 The third is the control. Reach counts markets a track actually reached — directly
-observed, and incapable of being wrong about where a track came from.
+observed, and incapable of being wrong about where a track came from. It does favour older
+tracks, which have had longer to spread; §3.3 corrects for that.
 
 ### 2.5 Validation
 
@@ -194,7 +201,8 @@ fastest-localising regions in its charts.
 
 ### 3.2 The fastest markets move faster than a licensing term
 
-Local share is rising in **55 of 72 markets**, median **+2.0 pp/year**. Markets where local
+Local share is rising in **55 of 72 markets**, 45 of them with a reasonably clear trend (r² of
+0.3 or more), median **+2.0 pp/year**. Markets where local
 repertoire holds a majority of charted streams have gone from **18 to 32**.
 
 | Market | Then | Now | pp/year | r² |
@@ -215,7 +223,7 @@ three-year licensing term.
 Moving the other way, and much more slowly: Germany (−2.24 pp/yr), the United Kingdom
 (−2.01), the Netherlands (−1.54), Austria (−1.28), the United States (−0.94).
 
-### 3.3 The result that needs no assumptions
+### 3.3 The result that needs no origin rule
 
 Classify each track only by how many markets' charts it ever reached. Share of charted
 streams going to tracks that reached **16 or more markets**:
@@ -232,6 +240,17 @@ streams going to tracks that reached **16 or more markets**:
 
 Origin is never used to compute this. It falls in every region, and it falls in the United
 States and Canada too once chart depth is held fixed.
+
+The table above counts every market a track *ever* reached, so newer tracks have had less time to spread. A fairer test counts reach **within each calendar year**, using only the 60 markets observed in every year compared. The fall holds in all six regions that can be tested (no Sub-Saharan African market has data for every year):
+
+| Region | 2019 | 2026 |
+|---|---|---|
+| Middle East & North Africa | 47.7% | **15.3%** |
+| Latin America | 46.1% | **18.5%** |
+| Asia | 35.5% | **7.7%** |
+| Europe | 38.8% | **28.3%** |
+| Australasia | 71.3% | **54.1%** |
+| USA & Canada | 60.1% | **47.4%** |
 
 ### 3.4 It is not chart deepening
 
@@ -391,6 +410,10 @@ across markets.
 - IFPI, *Global Music Report 2026*. Regional revenue growth figures.
 - kworb.net, Spotify country charts, 2017–present. Retrieved via the Internet Archive
   Wayback Machine.
+- Page, W. and Dalla Riva, C. (2023). *'Glocalisation' of Music Streaming within and across
+  Europe.* LSE European Institute, EIQ Paper 182.
+- WIPO (2025, April 17). *The Sound of Diversity: How Local Music is Reshaping the Charts.*
+  Creative Industries Insights Series.
 - MusicBrainz, artist country data (CC0), accessed through the MusicBrainz Web Service by
   Spotify artist URL relationship.
 - Wu, R. (2026). *Signal vs. Noise: Quantifying the Discovery Bottleneck in the Streaming
@@ -400,7 +423,7 @@ across markets.
 
 ## Reproducibility
 
-Every figure in this paper is produced by a five-script Python pipeline using only the
+Every figure in this paper is produced by a six-script Python pipeline using only the
 standard library, from sources that are free and need no account:
 
 ```bash
@@ -409,6 +432,7 @@ python3 scripts/02_clean_data.py         # parse + validate  -> the chart-slot p
 python3 scripts/03_build_kpis.py         # build the analysis tables
 python3 scripts/04_validate_origins.py   # check the origin rule against MusicBrainz
 python3 scripts/05_build_site.py         # regenerate the project site from the data
+python3 scripts/06_yearly_reach.py       # the within-year reach test
 ```
 
 Code and data: https://github.com/Reby0318/global-repertoire-shift
