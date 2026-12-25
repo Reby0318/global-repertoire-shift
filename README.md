@@ -33,15 +33,17 @@ an opening?**
 
 **886,825 chart slots · 72 markets · 84,498 tracks · 2019Q1–2026Q3**
 
-| Region | Local share of charted streams, 2019Q1 | 2026Q3 | Change |
+| Region | Local share of charted streams, 2019Q1, unless noted | 2026Q3 | Change |
 |---|---|---|---|
 | Latin America | 34.7% | **68.3%** | +33.6 pp |
 | Asia | 45.3% | **76.9%** | +31.6 pp |
-| Middle East & North Africa | 55.4% | **85.4%** | +30.0 pp |
-| Sub-Saharan Africa | 71.1% | **92.8%** | +21.6 pp |
+| Middle East & North Africa | 55.4% (2021Q4) | **85.4%** | +30.0 pp |
+| Sub-Saharan Africa | 71.1% (2023Q1) | **92.8%** | +21.6 pp |
 | Europe | 46.3% | **60.6%** | +14.3 pp |
 | USA & Canada | 15.2% | 16.7% | +1.5 pp |
 | Australasia | 8.3% | 5.1% | −3.2 pp |
+
+The Middle East & North Africa starts in 2021Q4 and Sub-Saharan Africa in 2023Q1, the first quarters with at least two markets reporting, so their changes cover fewer years.
 
 Local repertoire share is rising in **55 of 72 markets** (45 of them with a reasonably clear
 trend, r² of 0.3 or more), median **+2.0 pp/year**. Markets
@@ -55,12 +57,12 @@ Classify tracks only by how many markets' charts they ever reached — no origin
 involved. The share of charted streams going to tracks that reached **16+ markets** has
 fallen in every region measured:
 
-| Region | 2019Q1 | 2026Q3 |
+| Region | 2019Q1, unless noted | 2026Q3 |
 |---|---|---|
 | Latin America | 51.8% | **19.7%** |
 | Asia | 38.6% | **8.4%** |
-| Middle East & North Africa | 38.0% | **9.5%** |
-| Sub-Saharan Africa | 23.6% | **3.6%** |
+| Middle East & North Africa | 38.0% (2021Q4) | **9.5%** |
+| Sub-Saharan Africa | 23.6% (2023Q1) | **3.6%** |
 | Europe | 41.3% | **27.7%** |
 | USA & Canada (at fixed top-50 depth) | 80.3% | **63.2%** |
 

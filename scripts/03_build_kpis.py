@@ -747,8 +747,8 @@ def write_headlines(summary, region, tracks, exports, quarters, quarter_kpis,
             w(f"  {reg:<28}{a['local_share_streams']*100:>11.1f}% "
               f"{b['local_share_streams']*100:>10.1f}% "
               f"{(b['local_share_streams']-a['local_share_streams'])*100:>+8.1f}"
-              f"{b['global_share_streams']*100:>11.1f}%\n")
-        w(f"  (first quarter {region[0]['chart_quarter']}, "
+              f"{b['global_share_streams']*100:>11.1f}%  from {a['chart_quarter']}\n")
+        w(f"  (each region starts in the quarter shown; "
           f"last {max(r['chart_quarter'] for r in region)})\n")
 
         w("\nSEGMENTS\n")
@@ -788,7 +788,7 @@ def write_headlines(summary, region, tracks, exports, quarters, quarter_kpis,
               f"{b['global_reach_share']*100:>8.1f}%"
               f"{(b['global_reach_share']-a['global_reach_share'])*100:>+9.1f}"
               f"{a['global_reach_share_top50']*100:>12.1f}%"
-              f"{b['global_reach_share_top50']*100:>11.1f}%\n")
+              f"{b['global_reach_share_top50']*100:>11.1f}%  from {a['chart_quarter']}\n")
 
         w("\nLANGUAGE-BLOC BIAS (largest gaps between local and bloc-local share)\n")
         for r in sorted(summary, key=lambda r: -r["bloc_bias_pp"])[:12]:

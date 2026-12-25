@@ -20,12 +20,14 @@ Top 200 for 72 markets, sampled quarterly from 2019Q1 to 2026Q3 — **886,825 ch
 Local repertoire share is rising in **55 of 72 markets** (45 with r² of 0.3 or more), at a median of **+2.0 percentage
 points a year**. The number of markets where local repertoire holds a majority of charted
 streams has risen from **18 to 32**. Latin America moved from 34.7% to 68.3%, Asia from
-45.3% to 76.9%, MENA from 55.4% to 85.4%, Sub-Saharan Africa from 71.1% to 92.8%.
+45.3% to 76.9%, MENA from 55.4% to 85.4% (since 2021Q4), Sub-Saharan Africa from 71.1%
+to 92.8% (since 2023Q1).
 
 A second measure, which uses no assumption about where music comes from, points the same
 way and is the more striking result: the share of charted streams going to tracks that
 reach sixteen or more markets has fallen in **every region measured** — Latin America 51.8%
-to 19.7%, Asia 38.6% to 8.4%, MENA 38.0% to 9.5%, Sub-Saharan Africa 23.6% to 3.6%. In the
+to 19.7%, Asia 38.6% to 8.4%, MENA 38.0% to 9.5% (since 2021Q4), Sub-Saharan
+Africa 23.6% to 3.6% (since 2023Q1). In the
 United States and Canada it falls from 80.3% to 63.2% at fixed chart depth. The fall holds in
 all six testable regions when reach is counted within each year, which gives older tracks no
 head start.
@@ -186,15 +188,17 @@ large one absorb its repertoire, and a "strongest market" rule books it locally.
 
 Stream-weighted across the markets in each IFPI reporting region:
 
-| Region | 2019Q1 | 2026Q3 | Change |
+| Region | 2019Q1, unless noted | 2026Q3 | Change |
 |---|---|---|---|
 | Latin America | 34.7% | **68.3%** | +33.6 pp |
 | Asia | 45.3% | **76.9%** | +31.6 pp |
-| Middle East & North Africa | 55.4% | **85.4%** | +30.0 pp |
-| Sub-Saharan Africa | 71.1% | **92.8%** | +21.6 pp |
+| Middle East & North Africa | 55.4% (2021Q4) | **85.4%** | +30.0 pp |
+| Sub-Saharan Africa | 71.1% (2023Q1) | **92.8%** | +21.6 pp |
 | Europe | 46.3% | **60.6%** | +14.3 pp |
 | USA & Canada | 15.2% | 16.7% | +1.5 pp |
 | Australasia | 8.3% | 5.1% | −3.2 pp |
+
+The Middle East & North Africa starts in 2021Q4 and Sub-Saharan Africa in 2023Q1, the first quarters with at least two markets reporting, so their changes cover fewer years.
 
 The three fastest-growing regions in the industry's revenue tables are three of the four
 fastest-localising regions in its charts.
@@ -228,12 +232,12 @@ Moving the other way, and much more slowly: Germany (−2.24 pp/yr), the United 
 Classify each track only by how many markets' charts it ever reached. Share of charted
 streams going to tracks that reached **16 or more markets**:
 
-| Region | 2019Q1 | 2026Q3 | At fixed top-50 depth |
+| Region | 2019Q1, unless noted | 2026Q3 | At fixed top-50 depth |
 |---|---|---|---|
 | Latin America | 51.8% | **19.7%** | 65.9% → 19.3% |
 | Asia | 38.6% | **8.4%** | 45.2% → 7.1% |
-| Middle East & North Africa | 38.0% | **9.5%** | 41.9% → 7.5% |
-| Sub-Saharan Africa | 23.6% | **3.6%** | 20.8% → 1.4% |
+| Middle East & North Africa | 38.0% (2021Q4) | **9.5%** | 41.9% → 7.5% |
+| Sub-Saharan Africa | 23.6% (2023Q1) | **3.6%** | 20.8% → 1.4% |
 | Europe | 41.3% | **27.7%** | 44.4% → 26.9% |
 | USA & Canada | 57.4% | 55.9% | **80.3% → 63.2%** |
 | Australasia | 71.2% | 62.5% | 89.2% → 80.2% |
