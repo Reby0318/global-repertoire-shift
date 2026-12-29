@@ -8,13 +8,14 @@
 ## Abstract
 
 The recorded music industry's growth has moved outside the markets it was built to serve.
-Latin America grew 17.1% in 2025; the Middle East, North Africa and Sub-Saharan Africa grew
-15.2% each. Yet the industry's working picture of what those markets listen to still rests
+Latin America grew 17.1% in 2025; the Middle East and North Africa (MENA) and Sub-Saharan
+Africa each grew 15.2%. Yet the industry's working picture of what those markets listen to still rests
 on charts and metrics designed for the United States and Western Europe.
 
 This paper measures the thing that actually decides catalog value in a growth market: how
 much of its chart is its own music, and which way that is moving. It uses Spotify's daily
-Top 200 for 72 markets, sampled quarterly from 2019Q1 to 2026Q3 — **886,825 chart slots,
+Top 200 for 74 markets (72 with enough history for a trend), sampled one chart day a month
+and grouped into quarters from 2019Q1 to 2026Q3 — **886,825 chart slots,
 84,498 tracks, 18,557 artists** — read out of the Internet Archive.
 
 Local repertoire share is rising in **55 of 72 markets** (45 with r² of 0.3 or more), at a median of **+2.0 percentage
@@ -81,10 +82,11 @@ Earlier work found the same direction in smaller samples: Page and Dalla Riva (2
 
 ### 2.1 Data
 
-Spotify's daily Top 200 for 72 markets, sampled one chart day per month and aggregated to
-quarters, 2019Q1 to 2026Q3. Spotify closed its public chart downloads in 2021 and its
-charts site now requires a logged-in session, so there is no longer a direct free feed of
-historical country charts. kworb.net has published the daily Top 200 for every Spotify
+Spotify's daily Top 200 for 74 markets (72 with enough history for a trend; Malta and Russia
+have too few quarters), sampled one chart day per month and aggregated to quarters, 2019Q1
+to 2026Q3. In November 2021 Spotify relaunched its charts site. The weekly Top 50 stayed
+open to everyone, but the full Top 200 needs a free Spotify login, so there is no longer an
+open feed of historical country charts. kworb.net has published the daily Top 200 for every Spotify
 chart market since 2017, and the Internet Archive has been crawling those pages throughout.
 This project reads them back out of the Archive: free, public, no account, no API key, and
 every row traceable to a permanent `web.archive.org` URL that anyone can open and check.
@@ -413,7 +415,8 @@ across markets.
 
 - Bello, P. and Garcia, D. (2021). Cultural Divergence in popular music: the increasing diversity of music consumption on Spotify across countries. Humanities and Social Sciences Communications, 8. https://doi.org/10.1057/s41599-021-00855-1
 - Ferreira, F. and Waldfogel, J. (2013). Pop Internationalism: Has Half a Century of World Music Trade Displaced Local Culture? The Economic Journal, 123(569), 634–664.
-- IFPI, *Global Music Report 2026*. Regional revenue growth figures.
+- IFPI, *Global Music Report 2026* press release (18 Mar 2026). Regional revenue growth figures. https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6-4-as-record-companies-drive-innovation/
+- Spotify for Artists, "Celebrating artist success with Spotify Charts" (Nov 2021). Charts relaunch and login requirement. https://artists.spotify.com/en/blog/celebrating-artist-success-with-spotify-charts
 - kworb.net, Spotify country charts, 2017–present. Retrieved via the Internet Archive
   Wayback Machine.
 - Page, W. and Dalla Riva, C. (2023). *'Glocalisation' of Music Streaming within and across

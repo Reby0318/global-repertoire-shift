@@ -1,7 +1,7 @@
 # Global Repertoire Shift
 ### Where local music is winning, and what that means for catalog strategy
 
-Daily Spotify chart data across **76 markets**, measuring how fast local repertoire is
+Daily Spotify chart data across **74 markets** (72 with enough history for a trend), measuring how fast local repertoire is
 displacing international repertoire market by market — and which markets remain open to
 catalog from somewhere else.
 
@@ -31,7 +31,7 @@ an opening?**
 
 ## What the data shows
 
-**886,825 chart slots · 72 markets · 84,498 tracks · 2019Q1–2026Q3**
+**886,825 chart slots · 74 markets (72 with a trend) · 84,498 tracks · 2019Q1–2026Q3**
 
 | Region | Local share of charted streams, 2019Q1, unless noted | 2026Q3 | Change |
 |---|---|---|---|
@@ -238,8 +238,9 @@ honours that. Everything after step 1 re-runs in seconds from cache.
 
 ## Where the data comes from
 
-Spotify closed its public chart downloads in 2021 and its charts site now requires a
-logged-in session, so there is no longer a direct free feed of historical country charts.
+In November 2021 Spotify relaunched its charts site. The weekly Top 50 stayed open to
+everyone, but the full Top 200 needs a free Spotify login, so there is no longer an open
+feed of historical country charts.
 kworb.net has published the daily Top 200 for every Spotify chart market since 2017, and
 the Internet Archive has been crawling those pages throughout.
 

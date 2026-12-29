@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.14" />
+  <meta name="generator" content="pandoc 3.15" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Global Repertoire Shift</title>
   <style>
@@ -11,7 +11,10 @@
     */
     html {
       color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
       background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
     }
     body {
       margin: 0 auto;
@@ -34,31 +37,11 @@
         font-size: 1.8em;
       }
     }
-    @media print {
-      html {
-        background-color: white;
-      }
-      body {
-        background-color: transparent;
-        color: black;
-        font-size: 12pt;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }
     p {
       margin: 1em 0;
     }
-    a {
-      color: #1a1a1a;
-    }
-    a:visited {
-      color: #1a1a1a;
+    a, a:visited {
+      color: inherit;
     }
     img {
       max-width: 100%;
@@ -87,8 +70,11 @@
     blockquote {
       margin: 1em 0 1em 1.7em;
       padding-left: 1em;
-      border-left: 2px solid #e6e6e6;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
       color: #606060;
+      color: light-dark(#606060, #b6b6b6);
     }
     code {
       white-space: pre-wrap;
@@ -112,7 +98,7 @@
     }
     hr {
       border: none;
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       height: 1px;
       margin: 1em 0;
     }
@@ -129,11 +115,11 @@
     }
     tbody {
       margin-top: 0.5em;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
     }
     th {
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       padding: 0.25em 0.5em 0.25em 0.5em;
     }
     td {
@@ -155,9 +141,40 @@
     #TOC a:not(:hover) {
       text-decoration: none;
     }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -168,7 +185,6 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
     /* CSS for syntax highlighting */
     html { -webkit-text-size-adjust: 100%; }
     pre > code.sourceCode { white-space: pre; position: relative; }
@@ -200,7 +216,7 @@
         color: #aaaaaa;
       }
     pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-    div.sourceCode
+    div.sourceCode, :not(pre) > code.sourceCode
       {   }
     @media screen {
     pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
@@ -248,31 +264,34 @@ local music is winning, and what that means for catalog strategy</h2>
 <hr />
 <h2 id="abstract">Abstract</h2>
 <p>The recorded music industry's growth has moved outside the markets it
-was built to serve. Latin America grew 17.1% in 2025; the Middle East,
-North Africa and Sub-Saharan Africa grew 15.2% each. Yet the industry's
-working picture of what those markets listen to still rests on charts
-and metrics designed for the United States and Western Europe.</p>
+was built to serve. Latin America grew 17.1% in 2025; the Middle East
+and North Africa (MENA) and Sub-Saharan Africa each grew 15.2%. Yet the
+industry's working picture of what those markets listen to still rests
+on charts and metrics designed for the United States and Western
+Europe.</p>
 <p>This paper measures the thing that actually decides catalog value in
 a growth market: how much of its chart is its own music, and which way
-that is moving. It uses Spotify's daily Top 200 for 72 markets, sampled
-quarterly from 2019Q1 to 2026Q3 — <strong>886,825 chart slots, 84,498
-tracks, 18,557 artists</strong> — read out of the Internet Archive.</p>
+that is moving. It uses Spotify's daily Top 200 for 74 markets (72 with
+enough history for a trend), sampled one chart day a month and grouped
+into quarters from 2019Q1 to 2026Q3 — <strong>886,825 chart slots,
+84,498 tracks, 18,557 artists</strong> — read out of the Internet
+Archive.</p>
 <p>Local repertoire share is rising in <strong>55 of 72 markets</strong>
 (45 with r² of 0.3 or more), at a median of <strong>+2.0 percentage
 points a year</strong>. The number of markets where local repertoire
 holds a majority of charted streams has risen from <strong>18 to
 32</strong>. Latin America moved from 34.7% to 68.3%, Asia from 45.3% to
-76.9%, MENA from 55.4% to 85.4% (since 2021Q4), Sub-Saharan Africa
-from 71.1% to 92.8% (since 2023Q1).</p>
+76.9%, MENA from 55.4% to 85.4% (since 2021Q4), Sub-Saharan Africa from
+71.1% to 92.8% (since 2023Q1).</p>
 <p>A second measure, which uses no assumption about where music comes
 from, points the same way and is the more striking result: the share of
 charted streams going to tracks that reach sixteen or more markets has
 fallen in <strong>every region measured</strong> — Latin America 51.8%
 to 19.7%, Asia 38.6% to 8.4%, MENA 38.0% to 9.5% (since 2021Q4),
-Sub-Saharan Africa 23.6% to 3.6% (since 2023Q1). In the United States and Canada it falls from 80.3% to
-63.2% at fixed chart depth. The fall holds in all six testable regions
-when reach is counted within each year, which gives older tracks no head
-start.</p>
+Sub-Saharan Africa 23.6% to 3.6% (since 2023Q1). In the United States
+and Canada it falls from 80.3% to 63.2% at fixed chart depth. The fall
+holds in all six testable regions when reach is counted within each
+year, which gives older tracks no head start.</p>
 <p><strong>The globally-travelling hit is losing share everywhere,
 including in the market that makes most of them.</strong> In 2026Q3,
 <strong>81.2% of charting tracks appear in exactly one country's Top
@@ -280,7 +299,7 @@ including in the market that makes most of them.</strong> In 2026Q3,
 more — down from 107 in 2019, while the number of tracks charting
 anywhere more than doubled.</p>
 <hr />
-<h2 id="1-the-question-worth-asking">1. The question worth asking</h2>
+<h2 id="the-question-worth-asking">1. The question worth asking</h2>
 <p>Global recorded music revenue grew 6.4% to US$31.7 billion in 2025 —
 an eleventh consecutive year of growth (IFPI, <em>Global Music Report
 2026</em>). The regional composition of that growth is the part worth
@@ -333,22 +352,27 @@ that gap, measured.</p>
 <p>Earlier work found the same direction in smaller samples: Page and
 Dalla Riva (2023) documented rising domestic shares in ten European
 markets, and WIPO economists found mixed national trends in iTunes
-downloads across 17 countries (2013–2022). Over a longer period, Ferreira and Waldfogel (2013) found that the domestic share of music consumption had risen since the 1980s across 22 countries. Bello and Garcia (2021) found that Spotify charts in 39 countries grew more different from one another after 2017. This project adds 72 markets
-over seven years, chart data rebuilt from a public archive, and an
-origin rule tested against MusicBrainz.</p>
+downloads across 17 countries (2013–2022). Over a longer period,
+Ferreira and Waldfogel (2013) found that the domestic share of music
+consumption had risen since the 1980s across 22 countries. Bello and
+Garcia (2021) found that Spotify charts in 39 countries grew more
+different from one another after 2017. This project adds 72 markets over
+seven years, chart data rebuilt from a public archive, and an origin
+rule tested against MusicBrainz.</p>
 <hr />
-<h2 id="2-method">2. Method</h2>
-<h3 id="21-data">2.1 Data</h3>
-<p>Spotify's daily Top 200 for 72 markets, sampled one chart day per
-month and aggregated to quarters, 2019Q1 to 2026Q3. Spotify closed its
-public chart downloads in 2021 and its charts site now requires a
-logged-in session, so there is no longer a direct free feed of
-historical country charts. kworb.net has published the daily Top 200 for
-every Spotify chart market since 2017, and the Internet Archive has been
-crawling those pages throughout. This project reads them back out of the
-Archive: free, public, no account, no API key, and every row traceable
-to a permanent <code>web.archive.org</code> URL that anyone can open and
-check.</p>
+<h2 id="method">2. Method</h2>
+<h3 id="data">2.1 Data</h3>
+<p>Spotify's daily Top 200 for 74 markets (72 with enough history for a
+trend; Malta and Russia have too few quarters), sampled one chart day
+per month and aggregated to quarters, 2019Q1 to 2026Q3. In November 2021
+Spotify relaunched its charts site. The weekly Top 50 stayed open to
+everyone, but the full Top 200 needs a free Spotify login, so there is
+no longer an open feed of historical country charts. kworb.net has
+published the daily Top 200 for every Spotify chart market since 2017,
+and the Internet Archive has been crawling those pages throughout. This
+project reads them back out of the Archive: free, public, no account, no
+API key, and every row traceable to a permanent
+<code>web.archive.org</code> URL that anyone can open and check.</p>
 <p>A five-script Python pipeline using <strong>only the standard
 library</strong> downloads, parses, validates, measures and publishes
 the whole thing.</p>
@@ -358,7 +382,7 @@ markets, so any cross-market average is really an average over whichever
 markets happened to be captured that month. Quarterly, coverage is 60–72
 of 72 markets. Six quarters that fell below 50 markets are dropped,
 leaving 28.</p>
-<h3 id="22-defining-local-repertoire">2.2 Defining local repertoire</h3>
+<h3 id="defining-local-repertoire">2.2 Defining local repertoire</h3>
 <p>Nationality is not in the data. Spotify's charts carry no country of
 origin, and artist-nationality lookups cover famous acts well and
 regional acts badly — exactly backwards for this question.</p>
@@ -380,8 +404,8 @@ Brazilian act's one crossover single that peaked in Portugal is still
 Brazilian repertoire, and five tracks' worth of evidence is far steadier
 than one. The two rules agree on 85% of tracks; where they differ, the
 artist-level rule is the one used.</p>
-<h3 id="23-repertoire-with-no-home-and-why-the-floor-exists">2.3
-Repertoire with no home, and why the floor exists</h3>
+<h3 id="repertoire-with-no-home-and-why-the-floor-exists">2.3 Repertoire
+with no home, and why the floor exists</h3>
 <p>An artist is given a home market only if that market holds at least
 <strong>20%</strong> of their chart intensity. Below that, their
 repertoire is classed <strong>global</strong>: it belongs to no single
@@ -398,9 +422,14 @@ repertoire. A chart slot is therefore one of three things:
 <strong>local</strong> (origin is this market),
 <strong>imported</strong> (origin is another market), or
 <strong>global</strong> (no single origin).</p>
-<h3 id="24-three-measures-one-of-which-cannot-be-wrong-about-origin">2.4
+<h3 id="three-measures-one-of-which-cannot-be-wrong-about-origin">2.4
 Three measures, one of which cannot be wrong about origin</h3>
 <table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
 <thead>
 <tr>
 <th>Measure</th>
@@ -431,7 +460,7 @@ markets</td>
 reached — directly observed, and incapable of being wrong about where a
 track came from. It does favour older tracks, which have had longer to
 spread; §3.3 corrects for that.</p>
-<h3 id="25-validation">2.5 Validation</h3>
+<h3 id="validation">2.5 Validation</h3>
 <p>The top 1,000 charted artists were matched to MusicBrainz <strong>by
 Spotify artist ID</strong>, through MusicBrainz's stored Spotify URL
 relationship — never by name, which fails on precisely the regional acts
@@ -493,8 +522,8 @@ United States (12), Ireland → United Kingdom (11), New Zealand → United
 States (10). Small markets that share a language with a large one absorb
 its repertoire, and a "strongest market" rule books it locally.</p>
 <hr />
-<h2 id="3-findings">3. Findings</h2>
-<h3 id="31-every-growth-region-has-localised-and-fast">3.1 Every growth
+<h2 id="findings">3. Findings</h2>
+<h3 id="every-growth-region-has-localised-and-fast">3.1 Every growth
 region has localised, and fast</h3>
 <p>Stream-weighted across the markets in each IFPI reporting region:</p>
 <table>
@@ -551,11 +580,13 @@ region has localised, and fast</h3>
 </tr>
 </tbody>
 </table>
-<p>The Middle East &amp; North Africa starts in 2021Q4 and Sub-Saharan Africa in 2023Q1, the first quarters with at least two markets reporting, so their changes cover fewer years.</p>
+<p>The Middle East &amp; North Africa starts in 2021Q4 and Sub-Saharan
+Africa in 2023Q1, the first quarters with at least two markets
+reporting, so their changes cover fewer years.</p>
 <p>The three fastest-growing regions in the industry's revenue tables
 are three of the four fastest-localising regions in its charts.</p>
-<h3 id="32-the-fastest-markets-move-faster-than-a-licensing-term">3.2
-The fastest markets move faster than a licensing term</h3>
+<h3 id="the-fastest-markets-move-faster-than-a-licensing-term">3.2 The
+fastest markets move faster than a licensing term</h3>
 <p>Local share is rising in <strong>55 of 72 markets</strong>, 45 of
 them with a reasonably clear trend (r² of 0.3 or more), median
 <strong>+2.0 pp/year</strong>. Markets where local repertoire holds a
@@ -642,12 +673,18 @@ local-majority inside a normal three-year licensing term.</p>
 <p>Moving the other way, and much more slowly: Germany (−2.24 pp/yr),
 the United Kingdom (−2.01), the Netherlands (−1.54), Austria (−1.28),
 the United States (−0.94).</p>
-<h3 id="33-the-result-that-needs-no-origin-rule">3.3 The result that
-needs no origin rule</h3>
+<h3 id="the-result-that-needs-no-origin-rule">3.3 The result that needs
+no origin rule</h3>
 <p>Classify each track only by how many markets' charts it ever reached.
 Share of charted streams going to tracks that reached <strong>16 or more
 markets</strong>:</p>
 <table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
 <thead>
 <tr>
 <th>Region</th>
@@ -751,7 +788,7 @@ year):</p>
 </tr>
 </tbody>
 </table>
-<h3 id="34-it-is-not-chart-deepening">3.4 It is not chart deepening</h3>
+<h3 id="it-is-not-chart-deepening">3.4 It is not chart deepening</h3>
 <p>Spotify lists only tracks above a stream floor, so a growing market's
 Top 200 fills out over time, and a fuller chart mechanically holds more
 niche local music. This is the obvious confound and it does not
@@ -764,12 +801,20 @@ depth: median +2.42 pp/yr against +2.03 on the full chart.</li>
 <li><strong>53 of 72 markets rise on both measures</strong>; the signs
 disagree in 4.</li>
 </ul>
-<h3 id="35-there-is-barely-a-global-chart-left">3.5 There is barely a
+<h3 id="there-is-barely-a-global-chart-left">3.5 There is barely a
 global chart left</h3>
 <p>A cross-section of the panel makes the same point without any time
 series at all. Take one quarter, count the distinct tracks charting
 anywhere in it, and ask how many markets each one reached:</p>
-<table>
+<table style="width:99%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
 <thead>
 <tr>
 <th>Quarter</th>
@@ -816,7 +861,7 @@ charting somewhere more than doubled.</p>
 charts in a single market has gone from a quarter of charted streams to
 well over two fifths. Music that crosses twenty borders has gone from
 37.9% to 15.0%.</p>
-<h3 id="36-the-corridors-validate-the-method">3.6 The corridors validate
+<h3 id="the-corridors-validate-the-method">3.6 The corridors validate
 the method</h3>
 <p>Nothing in the method knows about borders, languages or diasporas.
 These corridors fall out of chart behaviour alone, as a share of the
@@ -887,10 +932,10 @@ consuming market's charted streams over the latest four quarters:</p>
 industry person would name is the strongest single check on it, and it
 is independent of the MusicBrainz test.</p>
 <hr />
-<h2 id="4-what-this-means-for-catalog-strategy">4. What this means for
+<h2 id="what-this-means-for-catalog-strategy">4. What this means for
 catalog strategy</h2>
-<h3 id="41-low-local-share-is-not-the-same-as-an-open-market">4.1 Low
-local share is not the same as an open market</h3>
+<h3 id="low-local-share-is-not-the-same-as-an-open-market">4.1 Low local
+share is not the same as an open market</h3>
 <p>Rank markets by how little of their own chart they hold and two very
 different situations land in the same bucket. Separating them takes one
 more number: the <strong>effective number of source markets</strong> —
@@ -1033,7 +1078,7 @@ against a neighbour's entire repertoire on its own linguistic ground — a
 different and much harder proposition than the local-share column
 suggests. Germany imports from a genuinely wide field, and catalog from
 outside competes on its merits.</p>
-<h3 id="42-three-recommendations">4.2 Three recommendations</h3>
+<h3 id="three-recommendations">4.2 Three recommendations</h3>
 <p><strong>1. Price the trend, not the level.</strong> A market at 40%
 local and gaining nine points a year is a different asset from one at
 40% and flat. On the observed slopes, several markets cross from
@@ -1049,7 +1094,7 @@ has fallen in every region measured, including the United States at
 fixed chart depth. A valuation that assumes a recording earns by
 crossing borders is pricing a mechanism that is shrinking.</p>
 <hr />
-<h2 id="5-limitations">5. Limitations</h2>
+<h2 id="limitations">5. Limitations</h2>
 <p><strong>The origin rule books small-market repertoire to its larger
 neighbour.</strong> Austrian records peak in Germany, Uruguayan records
 in Argentina, Irish records in the UK. The MusicBrainz disagreement
@@ -1079,10 +1124,19 @@ here is a share; no raw stream count is compared across markets.</p>
 <hr />
 <h2 id="references">References</h2>
 <ul>
-<li>Bello, P. and Garcia, D. (2021). Cultural Divergence in popular music: the increasing diversity of music consumption on Spotify across countries. Humanities and Social Sciences Communications, 8. https://doi.org/10.1057/s41599-021-00855-1</li>
-<li>Ferreira, F. and Waldfogel, J. (2013). Pop Internationalism: Has Half a Century of World Music Trade Displaced Local Culture? The Economic Journal, 123(569), 634–664.</li>
-<li>IFPI, <em>Global Music Report 2026</em>. Regional revenue growth
-figures.</li>
+<li>Bello, P. and Garcia, D. (2021). Cultural Divergence in popular
+music: the increasing diversity of music consumption on Spotify across
+countries. Humanities and Social Sciences Communications, 8.
+https://doi.org/10.1057/s41599-021-00855-1</li>
+<li>Ferreira, F. and Waldfogel, J. (2013). Pop Internationalism: Has
+Half a Century of World Music Trade Displaced Local Culture? The
+Economic Journal, 123(569), 634–664.</li>
+<li>IFPI, <em>Global Music Report 2026</em> press release (18 Mar 2026).
+Regional revenue growth figures.
+https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6-4-as-record-companies-drive-innovation/</li>
+<li>Spotify for Artists, "Celebrating artist success with Spotify
+Charts" (Nov 2021). Charts relaunch and login requirement.
+https://artists.spotify.com/en/blog/celebrating-artist-success-with-spotify-charts</li>
 <li>kworb.net, Spotify country charts, 2017–present. Retrieved via the
 Internet Archive Wayback Machine.</li>
 <li>Page, W. and Dalla Riva, C. (2023). <em>'Glocalisation' of Music
@@ -1093,8 +1147,8 @@ is Reshaping the Charts.</em> Creative Industries Insights Series.</li>
 <li>MusicBrainz, artist country data (CC0), accessed through the
 MusicBrainz Web Service by Spotify artist URL relationship.</li>
 <li>Wu, R. (2026). <em>Signal vs. Noise: Quantifying the Discovery
-Bottleneck in the Streaming Era.</em> <a
-href="https://github.com/Reby0318/music-market-intelligence">https://github.com/Reby0318/music-market-intelligence</a></li>
+Bottleneck in the Streaming Era.</em>
+https://github.com/Reby0318/music-market-intelligence</li>
 </ul>
 <hr />
 <h2 id="reproducibility">Reproducibility</h2>
@@ -1108,7 +1162,7 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/04_validate_origins.py   <span class="co"># check the origin rule against MusicBrainz</span></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/05_build_site.py         <span class="co"># regenerate the project site from the data</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> scripts/06_yearly_reach.py       <span class="co"># the within-year reach test</span></span></code></pre></div>
-<p>Code and data: <a
-href="https://github.com/Reby0318/global-repertoire-shift">https://github.com/Reby0318/global-repertoire-shift</a></p>
+<p>Code and data:
+https://github.com/Reby0318/global-repertoire-shift</p>
 </body>
 </html>
