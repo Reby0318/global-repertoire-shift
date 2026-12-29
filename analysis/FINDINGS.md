@@ -5,7 +5,7 @@ Every figure below is produced by `scripts/03_build_kpis.py` and written to
 of this summary is `data/processed/headline_numbers.txt`, regenerated on every
 run; this file is the readable one.
 
-**Panel:** 886,825 chart slots · 72 markets · 84,498 tracks · 18,557 artists ·
+**Panel:** 886,825 chart slots · 74 markets (72 with a trend) · 84,498 tracks · 18,557 artists ·
 28 quarters, 2019Q1–2026Q3.
 
 ---
